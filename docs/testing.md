@@ -126,6 +126,23 @@ git diff --cached --check
 - 分别核对图片、品牌、角色、校准样张、字体与生成服务的展示和再分发权限。未获相应授权的内容不纳入发布包；替换或移除后重新检查引用、拼图与预览。
 - 检查待发布文件，不包含 `output/` 下的实验、备份和日志，也不包含私人档案、参考图路径或密钥。运行 `sh tests/validate.sh`；通过技术检查不代表获得发布授权。
 
+### 独立安装包与 Release 草稿
+
+在 Git 工作区根目录运行以下命令。版本号仅作示例，本地打包不创建标签、不上传文件。
+
+```sh
+sh tests/validate.sh
+python3 -I tests/package.py
+python3 -I scripts/package-skill.py v1.0.0
+(cd output/releases && shasum -a 256 -c wild-designer-v1.0.0.zip.sha256)
+```
+
+- `output/releases/` 下生成 ZIP 和 `.zip.sha256`。同名文件不覆盖，可用 `--output-dir` 指定空目录。解压后只有 `wild-designer/`，含许可证、脚本和校准图。按上面的安装检查试用解压目录。
+- 文件清单来自 Git 跟踪的 `skills/wild-designer/`，读取工作区当前内容。请在干净的待发布提交上打包。新增文件类型或目录时先审查打包脚本的允许清单。`Validate` 工作流在临时目录检查包内文件、校验值与重复构建，不上传附件。
+- 完成上述许可与隐私检查后，在 GitHub 仓库 Settings → Secrets and variables → Actions → Variables 将 `SKILL_RELEASE_APPROVED_TAG` 设为本次完整标签（如 `v1.0.0`）。仅在确认授权后创建并推送对应标签。正式版本只接受 `v主版本.次版本.修订号`，各段不带多余前导零。不要移动已推送的标签。
+- 新标签触发 `Draft Skill Release`，项目校验、打包和压缩包检查通过后才检查授权变量。未匹配时停止，不上传；确认授权并设置变量后可重新运行。若上传中断，先检查是否已有部分附件或草稿，再人工处理，工作流不覆盖已有发布。
+- 在 Releases 核对草稿、版本说明、附件和摘要，清除授权变量，最后由维护者手动发布。GitHub Pages 仍按 `main` 的独立部署结果判断。
+
 ## 风格册与 GitHub Pages 预检
 
 1. 直接打开 `showcase/index.html`。默认每套六张，点击任一图片、拼图间隙、标题或「查看整套」均进入同一详情；Tab 每套只停在详情链接和复制按钮，复制不跳转。检查返回时卡片位置和焦点。按编号、中英文名、关键词搜索，叠加感觉与方向，验证空结果和清除筛选。页面不要求登录或本地存储。
