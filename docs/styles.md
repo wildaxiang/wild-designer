@@ -28,7 +28,7 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 黑色剪影里挖出一道白色月牙，缩成小头像也能辨认耳朵。
 
-[头像 Avatar](../showcase/assets/minimal-ink/avatar.jpg) · [横幅 Banner](../showcase/assets/minimal-ink/banner.webp) · [封面 Cover](../showcase/assets/minimal-ink/cover.webp) · [无字 Wordless](../showcase/assets/minimal-ink/wordless.webp) · [观点 Idea](../showcase/assets/minimal-ink/opinion.webp) · [流程 Steps](../showcase/assets/minimal-ink/process.webp)
+[头像 Avatar](../showcase/assets/minimal-ink/avatar.jpg) · [横幅 Banner](../showcase/assets/minimal-ink/banner.webp) · [封面 Cover](../showcase/assets/minimal-ink/matched/cover.webp) · [无字 Wordless](../showcase/assets/minimal-ink/wordless.webp) · [观点 Idea](../showcase/assets/minimal-ink/opinion.webp) · [流程 Steps](../showcase/assets/minimal-ink/process.webp)
 
 ### [03 几何扁平 · Flat Geometry](../skills/wild-designer/styles/flat-geometry/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#flat-geometry)
 
@@ -108,7 +108,7 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 让一件日常物品大到不合常理，其余光线、地平线和影子都服从现实。
 
-[头像 Avatar](../showcase/assets/surreal-cinema/avatar.jpg) · [横幅 Banner](../showcase/assets/surreal-cinema/banner.webp) · [封面 Cover](../showcase/assets/surreal-cinema/cover.webp) · [无字 Wordless](../showcase/assets/surreal-cinema/wordless.webp) · [观点 Idea](../showcase/assets/surreal-cinema/opinion.webp) · [流程 Steps](../showcase/assets/surreal-cinema/process.webp)
+[头像 Avatar](../showcase/assets/surreal-cinema/avatar.jpg) · [横幅 Banner](../showcase/assets/surreal-cinema/banner.webp) · [封面 Cover](../showcase/assets/surreal-cinema/matched/cover.webp) · [无字 Wordless](../showcase/assets/surreal-cinema/wordless.webp) · [观点 Idea](../showcase/assets/surreal-cinema/opinion.webp) · [流程 Steps](../showcase/assets/surreal-cinema/process.webp)
 
 ### [15 跳帧漫画 · Comic Motion](../skills/wild-designer/styles/comic-motion/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#comic-motion)
 
@@ -154,7 +154,7 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 细笔描出结构，淡彩只标出值得停留的细节。
 
-[头像 Avatar](../showcase/assets/field-journal/avatar.jpg) · [横幅 Banner](../showcase/assets/field-journal/banner.webp) · [封面 Cover](../showcase/assets/field-journal/cover.webp) · [无字 Wordless](../showcase/assets/field-journal/wordless.webp) · [观点 Idea](../showcase/assets/field-journal/opinion.webp) · [流程 Steps](../showcase/assets/field-journal/process.webp)
+[头像 Avatar](../showcase/assets/field-journal/avatar.jpg) · [横幅 Banner](../showcase/assets/field-journal/banner.webp) · [封面 Cover](../showcase/assets/field-journal/matched/cover.webp) · [无字 Wordless](../showcase/assets/field-journal/wordless.webp) · [观点 Idea](../showcase/assets/field-journal/opinion.webp) · [流程 Steps](../showcase/assets/field-journal/process.webp)
 
 ### [22 蓝晒 · Cyanotype](../skills/wild-designer/styles/cyanotype/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#cyanotype)
 

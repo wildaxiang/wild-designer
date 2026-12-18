@@ -704,8 +704,11 @@ const $ = (s) => document.querySelector(s);
 const work = $('#work');
 // 校色版与原稿分开保存，列表和大图使用同一套底色。
 const matched = new Set(['flat-geometry', 'warm-storybook', 'clay-world', 'type-journal', 'bold-eyes', 'deadpan-doodle']);
-// 只校正偏色的场景；正文缩略图随对应原图切换。
+// 局部调整配色或排字的展示副本；正文缩略图随对应原图切换。
 const gradedScenes = {
+  'minimal-ink': ['cover'],
+  'surreal-cinema': ['cover'],
+  'field-journal': ['cover'],
   'retro-print': ['wordless', 'opinion', 'process'],
   'comic-motion': ['process'],
   'iso-city': ['wordless', 'opinion', 'process'],

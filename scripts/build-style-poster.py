@@ -1,5 +1,7 @@
-"""从风格册生成中英文 SVG 母版、高清 PNG 与 README WebP。"""
+"""从风格册生成双语总览和作品索引拼图；--check 只校验，不依赖字体或 Pillow。"""
+import argparse
 import base64
+import hashlib
 import json
 import random
 import subprocess
@@ -7,8 +9,6 @@ from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from xml.sax.saxutils import escape
-
-from PIL import Image, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'showcase'
@@ -40,12 +40,17 @@ def gallery():
     return rows
 
 
-def embedded(path, size):
-    # 以内嵌 PNG 保留位图，避免编辑器不支持 WebP 或移动母版后断链。
+def source_file(path):
     source = (WEB / path).resolve()
     if not source.is_relative_to((WEB / 'assets').resolve()):
         raise ValueError(path)
-    with Image.open(source) as original:
+    return source
+
+
+def embedded(path, size):
+    from PIL import Image
+    # 以内嵌 PNG 保留位图，避免编辑器不支持 WebP 或移动母版后断链。
+    with Image.open(source_file(path)) as original:
         im = original.convert('RGBA' if 'A' in original.getbands() else 'RGB')
         im.thumbnail(size, Image.Resampling.LANCZOS)
         buf = BytesIO()
@@ -54,6 +59,7 @@ def embedded(path, size):
 
 
 def font(families, language):
+    from PIL import ImageFont
     for family in families:
         match = subprocess.check_output(['fc-match', '-f', '%{family}\n%{file}\n%{index}', family], text=True)
         names, path, index = match.splitlines()
@@ -114,6 +120,7 @@ def card(row, index, lang, face, numerals):
 
 
 def render(rows, lang, face, numerals, folder):
+    from PIL import Image
     height = 2 * MARGIN + ((len(rows) + COLS - 1) // COLS) * PITCH - ROW_GAP
     stem = folder / f'styles-{lang}'
     svg, png, webp = [stem.with_suffix(ext) for ext in ('.svg', '.png', '.webp')]
@@ -139,21 +146,69 @@ def render(rows, lang, face, numerals, folder):
     print(lang, face[0], WIDTH, height, preview.size, webp.stat().st_size, 'bytes')
 
 
+def render_group(rows, path, numerals):
+    from PIL import Image, ImageDraw
+    sheet = Image.new('RGB', (1812, 872), 'white')
+    draw = ImageDraw.Draw(sheet)
+    for i, row in enumerate(rows):
+        x, y = i % 2 * 914, i // 2 * 296
+        for key, offset, size in [('avatar', 0, (280, 280)), ('cover', 288, (610, 260))]:
+            with Image.open(source_file(row[key])) as im:
+                sheet.paste(im.convert('RGB').resize(size, Image.Resampling.LANCZOS), (x + offset, y))
+        draw.rectangle((x, y, x + 74, y + 54), fill='#191816')
+        draw.text((x + 37, y + 27), row['id'], fill='white', font=numerals, anchor='mm')
+    sheet.save(path, quality=91, method=6)
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
     rows = gallery()
+    groups = {}
+    for i in range(0, len(rows), 6):
+        batch = rows[i:i + 6]
+        groups[f"styles-{batch[0]['id']}-{batch[-1]['id']}.webp"] = batch
+    outputs = [PUBLIC / f'styles-{lang}.webp' for lang in ('zh', 'en')]
+    outputs.extend(WEB / 'assets/readme' / name for name in groups)
+    manifest = ROOT / 'scripts/style-previews.json'
+    # 跟踪实际展示路径、图像内容和标题，避免仅检查图片尺寸而遗漏旧拼图。
+    fingerprints = {row['slug']: hashlib.sha256(json.dumps([
+        row, digest(source_file(row['cover'])), digest(source_file(row['avatar']))
+    ], sort_keys=True).encode()).hexdigest() for row in rows}
+    if args.check:
+        saved = json.loads(manifest.read_text()) if manifest.exists() else {}
+        current = {**fingerprints, **{path.name: digest(path) for path in outputs}}
+        stale = [key for key in sorted(saved.keys() | current.keys())
+                 if not current.get(key) or current[key] != saved.get(key)]
+        if stale:
+            raise SystemExit('图片或预览已变更：' + ', '.join(stale) + '\n请运行 python3 scripts/build-style-poster.py')
+        print(f'通过：{len(rows)} 套封面与头像、双语总览和 {len(groups)} 张索引拼图指纹一致。')
+        return
     faces = {'zh': font(['Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC'], '中文'),
              'en': font(['STIX Two Text', 'Liberation Serif', 'DejaVu Serif'], '英文')}
-    for row in rows:
-        row['cover'] = embedded(row['cover'], (CELL, COVER))
-        row['avatar'] = embedded(row['avatar'], (AVATAR * 2, AVATAR * 2))
     MASTERS.mkdir(parents=True, exist_ok=True)
-    PUBLIC.mkdir(parents=True, exist_ok=True)
-    # 两种语言均渲染成功后才更新导出文件。
+    # 所有拼图均渲染成功后才替换文件，最后写入对应指纹。
     with TemporaryDirectory(dir=MASTERS) as tmp:
+        folder = Path(tmp)
+        for name, batch in groups.items():
+            render_group(batch, folder / name, faces['en'][1].font_variant(size=42))
+        for row in rows:
+            row['cover'] = embedded(row['cover'], (CELL, COVER))
+            row['avatar'] = embedded(row['avatar'], (AVATAR * 2, AVATAR * 2))
         for lang, face in faces.items():
-            render(rows, lang, face, faces['en'][0], Path(tmp))
-        for path in Path(tmp).iterdir():
-            path.replace((PUBLIC if path.suffix == '.webp' else MASTERS) / path.name)
+            render(rows, lang, face, faces['en'][0], folder)
+        for path in outputs:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            fingerprints[path.name] = digest(folder / path.name)
+            (folder / path.name).replace(path)
+        for path in folder.iterdir():
+            path.replace(MASTERS / path.name)
+        manifest.write_text(json.dumps(fingerprints, indent=2) + '\n')
 
 
 if __name__ == '__main__':
