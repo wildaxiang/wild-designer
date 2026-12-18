@@ -582,7 +582,7 @@ const styles = [
     '用一个红角标出重点',
     '发布产品更新或活动公告时，用字号拉开信息层次，把醒目的色块留给最重要的一句话。',
     '群青纸张折出一个朱红角。标题分两行，动作放大，让读者先看到要做的事。',
-    '蓝色圆底托住方纸，右上角的红白三角在小图里也能认出。',
+    '暖白纸底衬出群青方纸，右上角的红白三角在小图里也能认出。',
     '一张蓝卡从平铺的浅色纸片间立起来，红角指向折痕。', '#f6f5ee',
     { brand: '折页', cover: '把想法做出来', topic: '《一个程序员如何从零开始做自媒体》',
       idea: '把「做出来」放大，用红字呼应书角。右边是装订成册的想法。',
@@ -714,6 +714,8 @@ const gradedScenes = {
   'iso-city': ['wordless', 'opinion', 'process'],
   'cyanotype': ['opinion', 'process'],
   'porcelain': ['wordless', 'opinion', 'process'],
+  'commercial-type': ['avatar'],
+  'oil-pastel': ['avatar'],
 };
 const image = (style, key) => {
   const dir = `assets/${style.slug}`;
@@ -767,7 +769,13 @@ function listing() {
     <span id="matches" role="status"></span>
   </div>
   <section class="gallery" aria-label="全部作品"></section>
-  <aside class="custom"><h2>你的风格，不止这 ${styles.length} 种。</h2><p>把参考图发给 AI 助手，告诉它想保留哪些形象、配色或笔触。</p><button id="reference" class="more">复制参考图指令</button></aside>`;
+  <aside class="custom" aria-labelledby="custom-title">
+    <div>
+      <h2 id="custom-title">你的风格，不止这 ${styles.length} 种。</h2>
+      <p>把参考图和指令一起发给 AI 助手，告诉它想保留的形象、配色或笔触。</p>
+    </div>
+    <button id="reference" class="solid">复制参考图指令</button>
+  </aside>`;
   $('#search').value = preferences.query;
   populate();
 }

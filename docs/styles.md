@@ -240,7 +240,7 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 用一个短标题和一个物件建立清晰主次，不虚构价格或产品承诺。
 
-[头像 Avatar](../showcase/assets/commercial-type/avatar.jpg) · [横幅 Banner](../showcase/assets/commercial-type/banner.webp) · [封面 Cover](../showcase/assets/commercial-type/cover.webp) · [无字 Wordless](../showcase/assets/commercial-type/wordless.webp) · [观点 Idea](../showcase/assets/commercial-type/opinion.webp) · [流程 Steps](../showcase/assets/commercial-type/process.webp)
+[头像 Avatar](../showcase/assets/commercial-type/matched/avatar.webp) · [横幅 Banner](../showcase/assets/commercial-type/banner.webp) · [封面 Cover](../showcase/assets/commercial-type/cover.webp) · [无字 Wordless](../showcase/assets/commercial-type/wordless.webp) · [观点 Idea](../showcase/assets/commercial-type/opinion.webp) · [流程 Steps](../showcase/assets/commercial-type/process.webp)
 
 ### [35 拼贴童画 · Playful Collage](../skills/wild-designer/styles/playful-collage/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#playful-collage)
 
@@ -292,4 +292,4 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 用逆向叠擦的厚色块塑形，转折处刮出深色纸底。
 
-[头像 Avatar](../showcase/assets/oil-pastel/avatar.jpg) · [横幅 Banner](../showcase/assets/oil-pastel/banner.webp) · [封面 Cover](../showcase/assets/oil-pastel/cover.webp) · [无字 Wordless](../showcase/assets/oil-pastel/wordless.webp) · [观点 Idea](../showcase/assets/oil-pastel/opinion.webp) · [流程 Steps](../showcase/assets/oil-pastel/process.webp)
+[头像 Avatar](../showcase/assets/oil-pastel/matched/avatar.webp) · [横幅 Banner](../showcase/assets/oil-pastel/banner.webp) · [封面 Cover](../showcase/assets/oil-pastel/cover.webp) · [无字 Wordless](../showcase/assets/oil-pastel/wordless.webp) · [观点 Idea](../showcase/assets/oil-pastel/opinion.webp) · [流程 Steps](../showcase/assets/oil-pastel/process.webp)
