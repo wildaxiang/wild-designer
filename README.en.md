@@ -22,11 +22,13 @@
 | **Personal branding** | Build a visual identity with avatars, characters, and profile banners |
 | **Article illustrations** | Carry your visual style across article covers and illustrations |
 | **Social posts and posters** | Draw inspiration from designs you like to create original layouts for your content |
-| **Product image sets** | Analyze a reference listing and plan a full set of images around your product’s features |
+| **Product image sets** | Use a product page as a reference to design a set of images that highlight your product’s features |
 
 ## 42 visual styles
 
-Click the overview to explore the gallery. Already have a design you love? Share it as a reference instead of picking a preset.
+Not sure which style to use? Browse the [online gallery](https://wildaxiang.github.io/wild-designer/) for inspiration.
+
+Already have a design you love? Send it to your AI assistant as a reference. You’re not limited to these 42 styles.
 
 [![42 visual styles, each with an article cover, circular avatar, number, and English name](showcase/assets/overview/styles-en.webp)](https://wildaxiang.github.io/wild-designer/)
 
@@ -56,7 +58,7 @@ npx skills add wildaxiang/wild-designer
 
 > I like the clay texture in this reference. Use it for the cat avatar, then design a profile banner featuring the same cat.
 
-**3. Save a default style (optional).** This requires support for local profiles.
+**3. Save a default style (optional).**
 
 > Save this as the default style for Slow Reads in this project.
 
@@ -66,35 +68,49 @@ Once your assistant confirms the save, start a new chat in the same project fold
 
 ## Examples
 
-| Goal | What to ask |
+Use these examples as written or adapt them to your project. Attach any images or text you want your assistant to use.
+
+| Goal | Try saying |
 | --- | --- |
-| Choose a style | I write about tech. Compare three styles on one subject and recommend one. No images yet. |
-| Design an avatar | Use 02 Minimal Ink for a book column. Use only pages and letters, no mascot. |
-| Make a banner | Keep the white paws and notched ear from the cat avatar I attached. Try a new pose for an X profile banner. |
-| Adapt a cover | Design a landscape WeChat cover and a portrait Xiaohongshu cover for “From Idea to Action.” Reposition the title for each. |
-| Illustrate an article | Read this article, pick the passage that would benefit most from an illustration, and explain why. |
-| Continue a design | Use the saved style for Slow Reads. Keep the character’s features but move the scene to a bookshop after the rain. |
-| Plan a social post | Here’s my article and a post I like. Should I pair my character with a caption or use a carousel? Keep my wording intact. |
-| Design a poster | I like this poster’s spacing and headline hierarchy. Use my product screenshot and launch copy to design a new poster. |
-| Plan listing images | Here are my mug photos, specs, and screenshots of a reference listing. How can buyers judge size and grip? Suggest what to show, how to frame each shot, and which assets I still need. |
+| Choose a style | What would work for the cover of my article “A Programmer’s Desk”? Compare three styles and recommend one. No need to draw anything yet. |
+| Design an avatar | Make an avatar for my book column. I like [02 Minimal Ink](https://wildaxiang.github.io/wild-designer/#minimal-ink). Just use book pages and the letter M. |
+| Make a profile banner | For my X banner, draw the cat from my avatar napping on a stack of books. Keep the white paws and the little notch in one ear. |
+| Adapt a cover for different platforms | Design two covers for “From Idea to Action”: landscape for WeChat and portrait for Xiaohongshu. Keep the style consistent and make the title stand out on both. |
+| Illustrate an article | I only want one illustration for this article. Where would you put it, what would you draw, and why? |
+| Keep the same style | Use the Slow Reads style again. This time, put the same cat by a bookshop window looking out at the street after the rain. |
+| Post on Xiaohongshu | Here’s my article and a post I like. Should I use one cover image with the text below it or split the piece into images people can swipe through? Don’t rewrite it yet. |
+| Design a launch poster | I like this poster’s bold headline and simple layout. Design a launch poster using my product screenshot and this description. |
+| Design a set of product images | Here are photos of my mug and its dimensions. Use this product page screenshot as a reference. Highlight the mug’s shape in the main image and show its dimensions and handle details in the others. Which photos and text would you use for each image, and how would you lay them out? |
 
 [See examples for all 42 styles (in Chinese)](docs/examples.md)
 
 ## FAQ
 
-**Do I need to write prompts?** No. Tell your assistant what you want to make.
+**Do I need to know how to write prompts?**<br>
+No. Just describe what you want in your own words: “I’d like a simple cat avatar for my book column.”
 
-**What if I don’t have an image generator?** You can still get a design plan and prompts. To generate images, use an assistant with image generation and confirm usage rights, data sharing, and costs first.
+**What if my AI assistant can’t generate images?**<br>
+Ask it for a design idea and a prompt you can use in an image generator. Before generating anything, check that you have permission to use the materials, which files will be shared with whom, and what it will cost.
 
-**Am I limited to these 42 styles?** No. Share a reference, show your own work, or describe what you like. Your assistant can suggest a design that fits your content.
+**Do I have to pick one of the 42 styles?**<br>
+No. Share an image you like or describe the look you want, such as “colored pencil on paper.” You don’t need to know the name of the style.
 
-**Do I have to use the elephant?** No. Use your own photo or character, or try [just objects and type](showcase/wild-sketch/fold-cover-hd.png).
+**Can I replace the elephant in the examples?**<br>
+Yes. Try a photo of yourself, your pet, or a character you designed. You can also use [just objects and text](showcase/wild-sketch/fold-cover-hd.png).
 
-**How do I reuse a style?** Ask your assistant to save it. Once it confirms, start a new chat in the same project folder on the same device. Keep your original images; saving a style doesn’t back them up.
+**How do I keep the same style for future illustrations?**<br>
+Once you like the style, say, “Remember this style for future illustrations in my book column.” Wait for your assistant to confirm it’s saved. Next time, start a new chat in the same project folder on the same device and describe what you want to illustrate.
+
+**How do I keep my newsletter layout and just change the content?**
+
+- **When you finish an issue**, say, “Remember these images and this layout as ‘Slow Reads Weekly.’” Wait for your assistant to confirm it’s saved.
+- **For the next issue**, send the new content and say, “Use the ‘Slow Reads Weekly’ layout for this issue.”
+
+Keep the images and layout files where they are. Your assistant doesn’t back them up and may not find them if you move or delete them.
 
 ## Get involved
 
-**Who’s using Wild Designer?** Designed something with Wild Designer? [Share your profile](https://github.com/wildaxiang/wild-designer/issues/new?template=creator.yml). Submissions are public. We review them before featuring selected creators.
+**Want to showcase your work?** If you’ve designed something with Wild Designer, [submit your profile](https://github.com/wildaxiang/wild-designer/issues/new?template=creator.yml) so more people can discover your work. Submissions are public. We review them before featuring selected creators.
 
 [Suggest an idea](https://github.com/wildaxiang/wild-designer/issues) · [Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 

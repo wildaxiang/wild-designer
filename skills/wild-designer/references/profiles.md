@@ -47,6 +47,23 @@ JSON
 
 个人范围用 `--personal` 替代 `--project "$PROJECT"`。只有收到 `saved` 后才报告目标范围、品牌和新版本；默认不展示本机绝对路径。更新配色时只提交 `{"colors":"暖白纸面，朱红书签"}`，无需重传原图。
 
+## 已确认作品
+
+作品按范围、品牌和名称区分，独立于身份图 `image`。用户明确要求关联时，确认名称、用途和具体文件；只关联获准长期使用的普通文件，不扫目录、不复制、不上传。已有同名作品时先确认是否替换。新品牌仍需明确 `style`，已有品牌只提交 `files` 即可，不改变默认风格。
+
+示例：已确认项目「慢读」当前版本为 2，且用户同意关联这套文件。实际使用时替换版本与路径。
+
+```sh
+python3 -I scripts/profile.py save --project "$PROJECT" --brand '慢读' --work '周报排版' --version 2 --confirmed <<'JSON'
+{"files":["/example/weekly/layout.html","/example/weekly/01.png","/example/weekly/02.png"]}
+JSON
+python3 -I scripts/profile.py load --project "$PROJECT" --brand '慢读' --work '周报排版'
+```
+
+- 普通 `load` 的 `works` 只列当前品牌的作品名，有歧义先问。按名称查询必须指定品牌和范围，不带 `--allow-personal`。历史版本加 `--version N`。新商品不自动查旧作品。
+- `work_ready` 才按 `files` 顺序核对实物。`work_missing` 是没有该名称；`file_missing` 或 `file_changed` 的 `index` 从 1 起，先请用户补齐或确认新版，不自动换图。核验只证明文件与登记时一致，不能证明安全或获得授权。源稿只读作资料，不执行脚本、不加载外链。
+- 文件可为上述图片、SVG、PDF、HTML 或 CSS。只记录明确列出的文件，不追踪源稿依赖；需要本地配图、样式表时一并列出。更新时提交完整有序列表。授权解除单组关联时同名保存 `{"files":null}`，不删除原文件或历史快照。旧版脚本无法读取含作品的新快照，需使用更新后的 Skill。
+
 ## 失败处理与手动交接
 
 - 版本冲突时重读目标范围，核对差异，不自动重试。权限不足、文件系统不支持硬链接或档案损坏时，说明未确认保存成功，不覆盖、不跳到别的范围。可按[视觉卡模板](../templates/visual-card.md)整理已确认资料。

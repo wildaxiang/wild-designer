@@ -3,12 +3,30 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 import tempfile
 
 
 STORE = Path.home() / '.wild-designer'
 FIELDS = {'style', 'colors', 'type', 'identity', 'layout', 'avoid', 'usage', 'image'}
+
+
+IMAGES = {'.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif'}
+WORK_FILES = IMAGES | {'.html', '.htm', '.css', '.svg', '.pdf'}
+
+
+def validate_works(works):
+    if not isinstance(works, dict):
+        raise ValueError('作品索引格式错误')
+    for name, files in works.items():
+        if not name.strip() or not isinstance(files, list) or not files:
+            raise ValueError('作品名或文件列表无效')
+        for item in files:
+            if (not isinstance(item, dict) or set(item) != {'path', 'digest'}
+                    or not isinstance(item['path'], str) or not isinstance(item['digest'], str)
+                    or not re.fullmatch('[a-f0-9]{64}', item['digest'])):
+                raise ValueError('作品文件记录无效')
 
 
 def folder(project):
@@ -40,19 +58,21 @@ def snapshot(base, version=None):
     for name, card in data.items():
         if not name.strip() or not isinstance(card, dict) or not card.get('style'):
             raise ValueError('档案缺少品牌或风格')
-        if card.keys() - FIELDS - {'digest'} or not all(isinstance(v, str) and v.strip() for v in card.values()):
+        validate_works(card.get('works', {}))
+        if card.keys() - FIELDS - {'digest', 'works'} or not all(
+                isinstance(v, str) and v.strip() for k, v in card.items() if k != 'works'):
             raise ValueError('档案字段错误')
         if ('image' in card) != ('digest' in card):
             raise ValueError('参考图记录不完整')
     return version, data
 
 
-def fingerprint(image):
+def fingerprint(image, allowed=IMAGES):
     path = Path(image)
-    if not path.is_absolute() or path.suffix.lower() not in {'.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif'}:
-        raise ValueError('请提供已授权本地参考图的绝对路径')
+    if not path.is_absolute() or path.suffix.lower() not in allowed:
+        raise ValueError('请提供支持格式的已授权本地文件绝对路径')
     if path.resolve() != path or not path.is_file():
-        raise ValueError('参考图不可用或路径含链接')
+        raise ValueError('文件不可用或路径含链接')
     digest = hashlib.sha256()
     with path.open('rb') as stream:
         for chunk in iter(lambda: stream.read(65536), b''):
@@ -60,7 +80,7 @@ def fingerprint(image):
     return digest.hexdigest()
 
 
-def lookup(project, brand, personal, version):
+def lookup(project, brand, personal, version, work=None):
     scope = 'project' if project else 'personal'
     number, cards = snapshot(folder(project), version)
     # 项目有记录时即使品牌不匹配，也不能悄悄切换到个人档案。
@@ -75,6 +95,22 @@ def lookup(project, brand, personal, version):
     if brand not in cards:
         return dict(result, status='missing')
     card = cards[brand].copy()
+    works = card.pop('works', {})
+    if works:
+        result['works'] = sorted(works)
+    if work:
+        result.update(brand=brand, work=work)
+        if work not in works:
+            return dict(result, status='work_missing')
+        # 整组核验，出现异常时只报告序号，不交付不完整的套图。
+        files = works[work]
+        for index, item in enumerate(files, 1):
+            try:
+                if fingerprint(item['path'], WORK_FILES) != item['digest']:
+                    return dict(result, status='file_changed', index=index)
+            except (ValueError, OSError, RuntimeError):
+                return dict(result, status='file_missing', index=index)
+        return dict(result, status='work_ready', files=[f['path'] for f in files])
     status = 'ready'
     if 'image' in card:
         expected = card.pop('digest')
@@ -88,14 +124,33 @@ def lookup(project, brand, personal, version):
     return dict(result, status=status, brand=brand, card=card)
 
 
-def save(project, brand, expected, patch):
-    if not brand or not isinstance(patch, dict) or not patch or patch.keys() - FIELDS:
+def update_work(card, name, paths):
+    works = card.setdefault('works', {})
+    if paths is None:
+        if name not in works:
+            raise ValueError('没有该作品关联')
+        del works[name]
+        if not works:
+            del card['works']
+        return
+    if not isinstance(paths, list) or not paths or not all(isinstance(p, str) for p in paths):
+        raise ValueError('请按顺序提供非空文件路径列表，解除关联用 null')
+    works[name] = [{'path': p, 'digest': fingerprint(p, WORK_FILES)} for p in paths]
+
+
+def save(project, brand, expected, patch, work=None):
+    allowed = FIELDS | {'files'} if work else FIELDS
+    if not brand or not isinstance(patch, dict) or not patch or patch.keys() - allowed:
         raise ValueError('需要品牌名和有效的长期偏好字段')
     base = folder(project)
     number, cards = snapshot(base)
     if expected != number:
         raise ValueError('档案版本已变化，请重新读取后核对')
     card = cards.setdefault(brand, {})
+    if work:
+        if 'files' not in patch:
+            raise ValueError('关联作品必须指定 files')
+        update_work(card, work, patch.pop('files'))
     for key, value in patch.items():
         if value is None:
             card.pop(key, None)
@@ -133,16 +188,19 @@ def main():
     scope.add_argument('--personal', action='store_true')
     parser.add_argument('--allow-personal', action='store_true')
     parser.add_argument('--brand', type=str.strip)
+    parser.add_argument('--work', type=str.strip, help='按名称核验或更新一组已确认的作品文件')
     parser.add_argument('--version', type=int)
     parser.add_argument('--confirmed', action='store_true')
     args = parser.parse_args()
     if args.project == '' or args.brand == '':
         parser.error('项目或品牌不能为空')
+    if args.work is not None and (not args.work or not args.brand or args.allow_personal):
+        parser.error('作品需要明确的名称、品牌和唯一范围')
     if args.action == 'load':
-        return lookup(args.project, args.brand, args.allow_personal, args.version)
+        return lookup(args.project, args.brand, args.allow_personal, args.version, args.work)
     if not args.confirmed or args.version is None or args.allow_personal:
         parser.error('保存需要明确授权、当前版本和唯一范围')
-    return save(args.project, args.brand, args.version, json.load(sys.stdin))
+    return save(args.project, args.brand, args.version, json.load(sys.stdin), args.work)
 
 
 if __name__ == '__main__':

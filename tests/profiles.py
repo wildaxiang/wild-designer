@@ -71,14 +71,49 @@ def test(home):
     assert run('load', *project, *brand)['card'] == {'style': '01', 'colors': '浅灰'}
     assert run('load', *project, '--brand', '旅行')['card'] == {'style': '19'}
     assert run('load', '--personal')['card'] == {'style': '07'}
-    current = Path(saved['path']).with_name('4.json')
+    # 在旧快照上新增两组作品，普通查询不展开路径，单独读时按原顺序校验。
+    image.write_bytes(original)
+    layout = first / '排版.html'
+    layout.write_text('<p>慢读</p>', encoding='utf8')
+    files = [str(layout), str(image)]
+    note = ['--work', '周报']
+    read = ['load', *project, *brand, *note]
+    run('save', *project, *brand, *note, '--version', '4', data={'files':files}, fail=True)
+    for bad in [[], [str(first)], ['排版.html'], [str(script)], files + [None], None]:
+        run(*save, '4', *note, data={'files': bad}, fail=True)
+    run(*save, '4', *note, data={'files': files})
+    run(*save, '4', *note, data={'files': None}, fail=True)
+    run(*save, '5', '--work', '头像', data={'files': [str(image)]})
+    run(*save, '6', data={'colors': '墨黑'})
+    listing = run('load', *project, *brand)
+    assert set(listing['works']) == {'周报', '头像'} and str(first) not in str(listing)
+    assert run(*read)['files'] == files and run(*read)['status'] == 'work_ready'
+    assert run(*read, '--version', '4')['status'] == 'work_missing'
+    assert run('load', *project, '--brand', '旅行', *note)['status'] == 'work_missing'
+    assert run('load', '--personal', *brand, *note)['status'] == 'work_missing'
+    assert run('load', *other, *brand, *note)['status'] == 'missing'
+    run(*read, '--allow-personal', fail=True)
+    run('load', *project, *note, fail=True)
+    image.write_bytes(b'changed')
+    invalid = run(*read)
+    assert invalid['status'] == 'file_changed' and invalid['index'] == 2 and 'files' not in invalid
+    image.unlink()
+    assert run(*read)['status'] == 'file_missing'
+    run(*save, '7', *note, data={'files': [str(layout)]})
+    assert run(*read)['files'] == [str(layout)]
+    run(*save, '8', *note, data={'files': None})
+    assert run(*read)['status'] == 'work_missing' and run('load', *project, *brand)['works'] == ['头像']
+    assert run(*read, '--version', '8')['files'] == [str(layout)]
+    assert layout.read_text(encoding='utf8') == '<p>慢读</p>'
+    layout.unlink()
+    current = Path(saved['path']).with_name('9.json')
     current.write_text('{', encoding='utf8')
     run('load', *project, '--allow-personal', fail=True)
-    run(*save, '4', data={'style': '02'}, fail=True)
+    run(*save, '9', data={'style': '02'}, fail=True)
     assert not list(first.iterdir()) and not list(second.iterdir())
 
 
 if __name__ == '__main__':
     with tempfile.TemporaryDirectory() as folder:
         test(Path(folder).resolve())
-    print('通过：独立安装副本、跨进程读取、授权与范围、品牌隔离、版本冲突、增量更新、图片变化和损坏档案。')
+    print('通过：独立安装副本、跨进程读取、授权与范围、品牌隔离、版本冲突、增量更新、作品关联与解绑、图片变化和损坏档案。')
