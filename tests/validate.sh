@@ -1,0 +1,7 @@
+#!/bin/sh
+# 在仓库根目录运行。独立验证与 Pages 发布使用同一组检查。
+set -eu
+python3 -I tests/check.py
+node --check showcase/discovery.js
+node --check showcase/gallery.js
+cmp LICENSE skills/wild-designer/LICENSE

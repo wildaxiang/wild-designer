@@ -1,0 +1,16 @@
+name: Validate
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: 检查 Skill、作品、文档与许可证
+        run: sh tests/validate.sh

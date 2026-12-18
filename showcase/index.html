@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="从 42 套视觉风格中挑选适合你的头像、主页横幅、文章封面和插画。复制设计指令，让加载了 Wild Designer 的 AI 助手按你的主题设计。"
+    />
+    <meta name="theme-color" content="#fffefa" />
+    <title>Wild Designer · 风格册</title>
+    <link rel="icon" href="assets/wild-sketch/avatar.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="discovery.js" defer></script>
+    <script src="gallery.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#work">跳到作品</a>
+    <header class="bar wrap">
+      <a class="brand" href="#gallery"><em>W</em> Wild Designer</a>
+      <nav aria-label="主导航">
+        <a class="gallery-home" href="#gallery">风格册</a>
+        <a class="repo-link" href="https://github.com/wildaxiang/wild-designer" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 打开 Wild Designer 仓库">
+          <img src="assets/github-star.svg" width="136" height="30" alt="Star on GitHub"><span>GitHub</span>
+        </a>
+        <button id="how">怎么用</button>
+      </nav>
+    </header>
+    <main id="work" class="wrap" tabindex="-1">
+      <noscript>启用 JavaScript 可搜索风格、放大作品和复制指令。下方为全部风格总览。<img src="assets/overview/styles-zh.webp" alt="42 套风格的封面与头像" style="width:100%"></noscript>
+    </main>
+    <aside class="support wrap" aria-labelledby="support-title">
+      <div>
+        <h2 id="support-title">找到喜欢的风格了吗？</h2>
+        <p>如果这本风格册给了你灵感，欢迎到 GitHub 点一颗 Star，支持我们继续创作。</p>
+      </div>
+      <a class="solid" href="https://github.com/wildaxiang/wild-designer" target="_blank" rel="noopener noreferrer">去 GitHub 点 Star</a>
+    </aside>
+    <footer class="wrap">
+      <span>Wild Designer</span>
+      <nav aria-label="更多资源">
+        <a href="https://github.com/wildaxiang/wild-designer#快速开始" target="_blank" rel="noopener noreferrer">使用指南</a>
+        <a href="https://github.com/wildaxiang/wild-designer" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/wildaxiang/wild-designer/issues" target="_blank" rel="noopener noreferrer">提出建议</a>
+        <a href="https://github.com/wildaxiang/wild-designer/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">更新记录</a>
+        <button id="top">回到顶部 ↑</button>
+      </nav>
+    </footer>
+    <div id="status" role="status"></div>
+    <dialog id="viewer" aria-labelledby="label">
+      <div class="toolbar">
+        <strong id="label"></strong><button id="zoom" aria-pressed="false">查看原尺寸</button
+        ><button data-close autofocus>关闭</button>
+      </div>
+      <div class="canvas" tabindex="0" role="region" aria-label="图片预览"><img id="full" alt="" /></div>
+      <div id="flip" hidden>
+        <button id="previous">← 上一张</button><span id="position"></span><button id="following">下一张 →</button>
+      </div>
+      <p id="size" role="status"></p>
+    </dialog>
+    <dialog id="manual" class="sheet" aria-labelledby="manualTitle">
+      <h2 id="manualTitle">手动复制指令</h2>
+      <p>按 ⌘C 或 Ctrl+C 复制，手机上请长按文字。复制后粘贴给 AI 助手。</p>
+      <textarea readonly aria-label="复制内容"></textarea><button class="solid" data-close>关闭</button>
+    </dialog>
+    <dialog id="help" class="sheet" aria-labelledby="helpTitle">
+      <div class="line"><h2 id="helpTitle">怎么用？</h2><button data-close autofocus>关闭</button></div>
+      <ol>
+        <li><strong>先选风格。</strong>浏览无需安装。点击套图看完整案例，或按用途比较单张作品。</li>
+        <li><strong>复制设计指令。</strong>选「复制整套指令」，或只复制头像、封面等单张作品的指令。</li>
+        <li><strong>补充你的需求。</strong>把指令和主题一起发给已加载 Wild Designer 的 AI 助手。比如：</li>
+      </ol>
+      <blockquote>我写读书笔记，想用黑猫做主角。请先给我头像和主页横幅的设计方案，暂时不出图。</blockquote>
+      <h3>第一次使用？</h3>
+      <p>如果助手支持安装 Skill，先把安装指令发给它。安装成功后，再复制设计指令。</p>
+      <div class="use"><button class="copy" id="installSkill">复制安装指令</button><a href="https://github.com/wildaxiang/wild-designer#快速开始" target="_blank" rel="noopener noreferrer">查看使用指南 →</a></div>
+      <p class="hint">本页只复制文字，不上传或生成图片。需要出图时，请告诉助手用途和尺寸。生成工具可能收费。</p>
+    </dialog>
+  </body>
+</html>

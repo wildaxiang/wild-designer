@@ -1,0 +1,127 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格册交互检查</title>
+<link rel="icon" href="data:,">
+<p>在一次性浏览器配置中用本地 HTTP 打开，测试不访问系统剪贴板。</p>
+<pre id="result">运行中</pre>
+<iframe title="风格册测试" width="320" height="800"></iframe>
+<script>
+const frame = document.querySelector('iframe');
+const result = document.querySelector('#result');
+const check = (ok, label) => { if (!ok) throw Error(label); };
+const tick = () => new Promise(resolve => setTimeout(resolve, 40));
+async function run() {
+  const w = frame.contentWindow;
+  const d = frame.contentDocument;
+  const $ = selector => d.querySelector(selector);
+  const count = () => d.querySelectorAll('.gallery article').length;
+  const all = count();
+  check(all > 3, '图库没有加载');
+  const set = (key, value) => {
+    const el = $(`[data-pref="${key}"]`);
+    el.value = value;
+    el.dispatchEvent(new w.Event('change', { bubbles: true }));
+  };
+  let copied = '';
+  Object.defineProperty(w.navigator, 'clipboard', { value: { writeText: async text => { copied = text; } } });
+  const search = value => {
+    $('#search').value = value;
+    $('#search').dispatchEvent(new w.Event('input', {bubbles:true}));
+  };
+  const navigate = async action => {
+    const done = new Promise(resolve => w.addEventListener('hashchange', resolve, {once:true}));
+    action();
+    await Promise.race([done, new Promise((_,reject)=>setTimeout(()=>reject(Error('未发生导航：'+w.location.hash)),3000))]);
+  };
+  check($('.gallery').dataset.scene === 'set', '默认套图');
+  check($('#reset').hidden, '默认不显示清空筛选');
+  check(d.querySelectorAll('.suite .frame').length === 6 * all, '六图齐全');
+  check($('#matches').textContent === `共 ${all} 套风格`, '整套数量');
+  $('#how').click(); $('#installSkill').click(); await tick();
+  check(!$('#help').open && copied.includes('不要覆盖'), '安装指令');
+  $('.copy').click(); await tick();
+  check($('#status').textContent.includes('整体方案'), '复制后说明下一步');
+  check(copied.includes('一套头像') && copied.includes('不出图'), '套图设计指令');
+  check(!w.location.hash && !$('#viewer').open, '复制不跳转');
+  const ink = '.entry[data-slug="minimal-ink"]';
+  check($(ink).closest('article').querySelectorAll('a,button').length === 2, '整套只有详情和复制两个入口');
+  $(ink).scrollIntoView();
+  w.scrollBy(0, -75);
+  const top = $(ink).getBoundingClientRect().top;
+  for (const target of [...Array.from({length:6}, (_,i)=>`.frame:nth-child(${i+1}) img`), '.suite', 'h2', '.suite-more']) {
+    await navigate(()=>$(ink+' '+target).click());
+    check(w.location.hash === '#minimal-ink' && !$('#viewer').open, '套图进入详情 '+target);
+    if (target === '.suite') {
+      $('.art').click(); check($('#viewer').open, '详情放大');
+      $('#viewer').close(); await tick();
+    }
+    await navigate(()=>$('.steps a').click());
+    check(d.activeElement === $(ink) && Math.abs($(ink).getBoundingClientRect().top-top)<2, '返回套图位置及焦点');
+  }
+  const links = [...d.querySelectorAll('.entry')].map(link => link.hash);
+  check(links.length === all && new Set(links).size === all, '风格入口');
+  for (const width of [320,390,768,1440]) {
+    frame.width = width;
+    await tick();
+    $('[data-filter="set"]').click();
+    for (const suite of d.querySelectorAll('.suite')) {
+      const pictures = [...suite.querySelectorAll('.frame img')];
+      const [,,cover,wordless,opinion,process] = pictures.map(img => img.getBoundingClientRect());
+      const close = (a,b) => Math.abs(a-b) < 1;
+      const slug = suite.closest('.entry').dataset.slug;
+      for (const [left,right] of [[cover,wordless],[opinion,process]]) {
+        check(left.width > 0 && close(left.width,right.width) && close(left.top,right.top) &&
+          close(left.bottom,right.bottom), `${width} / ${slug} 同行对齐`);
+      }
+      check(close(cover.left,opinion.left) && close(cover.right,opinion.right) &&
+        close(wordless.left,process.left) && close(wordless.right,process.right), `${width} / ${slug} 同列对齐`);
+      check(pictures.slice(2).every(img=>w.getComputedStyle(img).objectFit === 'cover'), `${slug} 套图不留内白边`);
+    }
+    for (const b of d.querySelectorAll('[data-filter]')) {
+      b.click();
+      check(count() === all && d.documentElement.scrollWidth <= width, `${width} / ${b.dataset.filter} 列表`);
+    }
+  }
+  $('[data-filter="cover"]').dispatchEvent(new w.KeyboardEvent('keydown',{key:'ArrowRight', bubbles:true}));
+  check($('.gallery').dataset.scene === 'avatar', '键盘切换');
+  check($('#matches').textContent === `共 ${all} 张头像`, '单图数量');
+  search('小圆点'); check($('.entry[data-slug="minimal-ink"]'), '搜索选用建议');
+  search('');
+  set('mood','温暖'); set('topic','生活成长');
+  check(count() >= 2 && count() < all,'组合筛选');
+  check(!$('#reset').hidden && d.querySelectorAll('[data-pref].selected').length === 2, '显示已选条件');
+  search('05'); check(count() === 1 && $('.entry').dataset.slug === 'warm-storybook','编号');
+  search('wArm StoRY'); check(count() === 1,'英文名');
+  search('不匹配的关键词'); check($('.empty'), '无结果');
+  $('#clear').click(); check(count() === all,'清除');
+  check($('#reset').hidden && !$('.choice .selected') && d.activeElement === $('#search'), '清除后恢复搜索焦点');
+  search('手绘'); check(count() && $('.entry').dataset.slug === 'wild-sketch','中文名');
+  $('#reset').click();
+  $('[data-filter="wordless"]').click(); $('.copy').click(); await tick();
+  check(copied.includes('无字封面') && !copied.includes('X 长文'),'通用无字');
+  $('.frame').click(); check($('#viewer').open,'预览');
+  $('#following').click(); check($('#position').textContent.startsWith('2 /'),'大图下一张');
+  $('#viewer').close(); await tick();
+  set('mood','温暖');const filtered = count(), before=w.location.hash;
+  const next = d.querySelectorAll('.entry')[1].dataset.slug;
+  await navigate(()=>$('.entry').click());
+  $('[data-scene="xArticle"]').click();await tick();check(copied.includes('X 长文无字'),'X 长文');
+  await navigate(()=>$('.steps div a:last-child').click());
+  check(w.location.hash.startsWith('#'+next+'?'),'筛选内翻页');
+  await navigate(()=>$('.steps a').click());
+  check(count() === filtered && before === w.location.hash,'返回筛选');
+  $('#reset').click();
+  frame.width=320;
+  for (const hash of links) {
+    await navigate(()=>{w.location.hash=hash});
+    check($('.hero p').textContent.length > 15 && $('.finish [data-scene="set"]'), hash+' 选用建议与整套入口');
+    check(d.querySelectorAll('.art').length >= 6 && d.documentElement.scrollWidth <= 320, hash+' 详情');
+  }
+  w.navigator.clipboard.writeText=async()=>{throw Error('模拟拒绝')};
+  $('.copy').click();await tick();
+  check($('#manual').open && $('#manual textarea').value.includes('wild-designer'),'手动复制');
+  result.textContent=`PASS ${all} 套 / 4 档宽度 / 套图及 6 个用途 / 搜索、筛选、翻页、预览、复制`;
+}
+frame.onload=()=>run().catch(error=>{result.textContent='FAIL '+error.stack});
+frame.src='../showcase/index.html';
+</script>

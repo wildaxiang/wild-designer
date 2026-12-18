@@ -1,0 +1,1436 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>自由手绘 · 野生阿象</title>
+    <style>
+      :root {
+        --paper: #faf4eb;
+        --bg: #fffefa;
+        --ink: #2c2521;
+        --muted: #695f56;
+        --rust: #994017;
+        --tint: #f9e8d9;
+        --accent: #ef7437;
+        --serif: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+        --gap: clamp(64px, 8.8vw, 112px);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-padding-top: 24px;
+        scrollbar-gutter: stable;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--bg);
+        font:
+          16px/1.8 system-ui,
+          sans-serif;
+        overflow-wrap: anywhere;
+      }
+      main,
+      nav,
+      footer {
+        width: min(1080px, 89%);
+        margin: auto;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      figure {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--serif);
+        line-height: 1.28;
+        text-wrap: balance;
+      }
+      h1 {
+        font-size: clamp(44px, 5.7vw, 78px);
+        letter-spacing: 0.01em;
+      }
+      h2 {
+        font-size: clamp(30px, 3.1vw, 44px);
+        margin: 16px 0;
+      }
+      h3 {
+        font-size: 25px;
+        margin: 20px 0 6px;
+      }
+      p {
+        color: var(--muted);
+        text-wrap: pretty;
+      }
+      small,
+      nav b {
+        font: 600 13px/1.6 system-ui;
+        letter-spacing: 0.12em;
+        color: var(--rust);
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      a,
+      button,
+      summary {
+        color: inherit;
+        cursor: pointer;
+        text-decoration: none;
+        touch-action: manipulation;
+        font: inherit;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      button {
+        background: none;
+        border: none;
+        padding: 0;
+        font-weight: 550;
+      }
+      a:has(img) {
+        display: block;
+        cursor: zoom-in;
+        min-height: 0;
+      }
+      button:disabled {
+        cursor: wait;
+      }
+      a:focus-visible,
+      summary:focus-visible,
+      button:focus-visible,
+      textarea:focus-visible,
+      .pane:focus-visible {
+        outline: 3px solid var(--rust);
+        outline-offset: 4px;
+        border-radius: 5px;
+      }
+      a:active,
+      button:active {
+        opacity: 0.76;
+      }
+      summary {
+        list-style: none;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      nav,
+      footer,
+      .row,
+      .buttons,
+      .tabs,
+      .formats,
+      .name,
+      .tools,
+      .mini,
+      .swatches,
+      .textlinks {
+        display: flex;
+        align-items: center;
+        gap: 12px 20px;
+        flex-wrap: wrap;
+      }
+      nav,
+      footer,
+      .row {
+        justify-content: space-between;
+      }
+      nav,
+      footer {
+        font-size: 14px;
+        padding: 16px 0;
+      }
+      nav b {
+        color: var(--ink);
+        font-size: 15px;
+        letter-spacing: 0.07em;
+      }
+      nav b em {
+        font:
+          italic 21px Georgia,
+          serif;
+        color: var(--rust);
+        padding-right: 10px;
+      }
+      nav .buttons {
+        gap: 24px;
+      }
+      nav a {
+        min-width: 44px;
+      }
+      nav .use-style,
+      .end button,
+      #copybox button {
+        background: var(--ink);
+        color: white;
+        border-radius: 8px;
+        padding: 0 21px;
+        font-weight: 550;
+      }
+      header {
+        background: var(--paper);
+        border-radius: 18px;
+        padding: clamp(30px, 4vw, 58px) 0 26px;
+      }
+      header .title {
+        padding: 0 6%;
+        position: relative;
+        z-index: 1;
+        pointer-events: none;
+      }
+      header h1 {
+        margin-top: 12px;
+      }
+      header p {
+        margin-top: 12px;
+      }
+      .hero {
+        margin: -6% 0 0 auto;
+        width: 90%;
+      }
+      .hero img {
+        aspect-ratio: 3;
+      }
+      .identity {
+        padding: 8px 6% 0;
+        gap: 12px;
+      }
+      .name {
+        gap: 14px;
+      }
+      .name img {
+        width: 76px;
+        border-radius: 50%;
+      }
+      .name strong {
+        font-size: 19px;
+        font-weight: 600;
+      }
+      .buttons {
+        gap: 10px;
+      }
+      .identity button,
+      .cover-controls button,
+      .intro button,
+      .reader .row.copy-zone button,
+      summary {
+        font-size: 15px;
+        background: var(--tint);
+        color: var(--rust);
+        border-radius: 8px;
+        padding: 0 16px;
+      }
+      .block {
+        display: grid;
+        grid-template-columns: 29% minmax(0, 1fr);
+        column-gap: 6%;
+        align-items: center;
+      }
+      .block > *,
+      .examples > *,
+      .type-grid > * {
+        min-width: 0;
+      }
+      .intro p {
+        max-width: 20em;
+        margin-bottom: 20px;
+      }
+      .intro h2 {
+        max-width: 9em;
+      }
+      #ip,
+      .reader,
+      .rule {
+        margin-top: var(--gap);
+      }
+      .eyebrow {
+        display: block;
+      }
+      .mini {
+        margin: 20px 0 0;
+        gap: 18px;
+      }
+      .mini img {
+        border-radius: 50%;
+      }
+      .tabs,
+      .formats {
+        gap: 0 4px;
+        margin-bottom: 15px;
+      }
+      .tabs button,
+      .formats button {
+        font-size: 15px;
+        color: var(--muted);
+        min-width: 60px;
+        padding: 0 15px;
+        border-radius: 8px;
+        font-weight: 450;
+      }
+      .tabs [aria-pressed='true'],
+      .formats [aria-pressed='true'] {
+        color: var(--ink);
+        background: var(--paper);
+        font-weight: 700;
+      }
+      .tabs [aria-pressed='true']:before,
+      .formats [aria-pressed='true']:before {
+        content: '';
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--accent);
+        margin-right: 7px;
+      }
+      figcaption,
+      .caption,
+      .fine {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      figcaption {
+        margin-top: 10px;
+      }
+      .stage img {
+        aspect-ratio: 1.5;
+      }
+      .examples img,
+      .story img {
+        aspect-ratio: 1080/608;
+      }
+      .rule figure img {
+        aspect-ratio: 2.35;
+      }
+      figcaption a,
+      .guide,
+      .textlinks a,
+      footer a,
+      .type-rules a,
+      .intro a {
+        font-weight: 550;
+        font-size: 14px;
+        color: var(--rust);
+      }
+      .stage img,
+      .coverpic img,
+      .examples img,
+      .story img,
+      .rule img {
+        border-radius: 10px;
+      }
+      .cover-controls {
+        margin-top: 12px;
+        gap: 6px 16px;
+      }
+      .reader .row.copy-zone {
+        margin-top: calc(var(--gap) * 0.86) !important;
+      }
+      .examples,
+      .type-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
+      }
+      .examples {
+        margin-top: 22px !important;
+      }
+      .reader details {
+        margin-top: 20px;
+      }
+      .reader summary {
+        padding: 0;
+        background: none;
+        font-weight: 600;
+      }
+      summary:after {
+        content: '展开';
+        margin-left: 18px;
+        font-size: 13px;
+        font-weight: 450;
+        color: var(--muted);
+      }
+      details[open] > summary:after {
+        content: '收起';
+      }
+      .story {
+        max-width: 580px;
+        margin: 24px auto;
+        padding: 25px 0;
+      }
+      .story p {
+        margin: 24px 0;
+        font-size: 17px;
+        color: var(--ink);
+        line-height: 1.85;
+      }
+      .rule .intro {
+        padding-right: 10px;
+      }
+      .swatches {
+        margin-top: 14px;
+      }
+      .swatches span {
+        flex: 1;
+        background: var(--bg);
+        padding: 8px;
+        border-top: 24px solid var(--c);
+        font-size: 14px;
+      }
+      .type-grid img {
+        border-radius: 6px;
+      }
+      .type-grid p {
+        font-size: 15px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 4px 18px;
+        margin: 6px 0 18px;
+      }
+      .grid a {
+        justify-content: start;
+        padding: 4px 12px;
+        color: var(--rust);
+        font-size: 15px;
+        border-radius: 6px;
+        background: var(--bg);
+      }
+      .end {
+        text-align: center;
+        padding: 54px 16px;
+        background: var(--paper);
+      }
+      .end h2 {
+        margin: 0 0 22px;
+      }
+      .end .buttons {
+        justify-content: center;
+      }
+      .end button {
+        min-width: 114px;
+        min-height: 48px;
+      }
+      .end p {
+        font-size: 14px;
+        margin-top: 14px;
+      }
+      footer a {
+        color: var(--muted);
+      }
+      .intro .caption {
+        font-size: 14px;
+        margin: 10px 0;
+      }
+      .skip {
+        position: absolute;
+        left: -9999px;
+      }
+      .skip:focus {
+        top: 5px;
+        left: 8px;
+        background: white;
+        z-index: 5;
+        padding: 10px;
+      }
+      .notice {
+        position: fixed;
+        bottom: max(24px, env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translateX(-50%);
+        width: max-content;
+        max-width: 92vw;
+        background: var(--ink);
+        color: white;
+        border-radius: 10px;
+        padding: 10px 18px;
+        z-index: 5;
+        pointer-events: none;
+      }
+      .notice:empty,
+      [hidden] {
+        display: none !important;
+      }
+      dialog {
+        width: min(1100px, 96vw);
+        max-width: 96vw;
+        max-height: 94dvh;
+        padding: 0;
+        background: var(--bg);
+        color: var(--ink);
+        border: 0;
+        border-radius: 12px;
+      }
+      dialog::backdrop {
+        background: #211b17bd;
+      }
+      body:has(dialog[open]) {
+        overflow: hidden;
+      }
+      .tools {
+        padding: 8px 18px;
+        gap: 8px 18px;
+        position: sticky;
+        top: 0;
+        background: var(--bg);
+      }
+      .tools strong {
+        margin-right: auto;
+        max-width: 56%;
+      }
+      .tools button,
+      .tools a {
+        min-width: 44px;
+        color: var(--rust);
+        font-size: 15px;
+      }
+      .pane {
+        display: grid;
+        overflow: auto;
+        max-height: 73dvh;
+        overscroll-behavior: contain;
+        background: var(--paper);
+      }
+      .pane img {
+        width: auto;
+        max-width: 100%;
+        max-height: 73dvh;
+        object-fit: contain;
+        margin: auto;
+        cursor: zoom-in;
+      }
+      .pane.zoom {
+        display: block;
+      }
+      .pane.zoom img {
+        max-width: none;
+        max-height: none;
+        cursor: zoom-out;
+      }
+      .fine {
+        padding: 6px 18px;
+      }
+      #copybox {
+        width: min(540px, 94vw);
+        padding: 22px;
+      }
+      #copybox h2 {
+        font-size: 26px;
+      }
+      .manual {
+        width: 100%;
+        height: 150px;
+        font: 16px/1.6 system-ui;
+        margin: 14px 0;
+        border: 1px solid #a28d79;
+        border-radius: 8px;
+        padding: 12px;
+      }
+      @media (hover: hover) {
+        a:hover,
+        summary:hover {
+          color: var(--rust);
+        }
+        .grid a:hover,
+        .tabs button:hover,
+        .formats button:hover,
+        button[data-use]:hover,
+        .end button:hover,
+        nav .use-style:hover,
+        #copybox button:hover {
+          background: var(--rust);
+          color: white;
+        }
+        .tools button:hover,
+        figcaption a:hover,
+        .guide:hover,
+        footer a:hover,
+        .textlinks a:hover,
+        .type-rules a:hover {
+          color: #542006;
+        }
+      }
+      @media (max-width: 920px) {
+        .block {
+          grid-template-columns: 32% minmax(0, 1fr);
+          gap: 4%;
+        }
+        .mini {
+          gap: 9px;
+        }
+        .hero {
+          margin: 0 0 0 auto;
+        }
+        .tabs button,
+        .formats button {
+          padding: 0 10px;
+        }
+        .identity {
+          padding-inline: 4%;
+        }
+        .identity button {
+          padding: 0 11px;
+        }
+        .name img {
+          width: 62px;
+        }
+        .intro h2 {
+          font-size: 28px;
+        }
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .name strong {
+          font-size: 17px;
+        }
+        .name {
+          gap: 10px;
+        }
+        .formats {
+          gap: 3px;
+        }
+      }
+      @media (max-width: 710px) {
+        main,
+        nav,
+        footer {
+          width: calc(100% - 32px);
+        }
+        nav {
+          padding: 10px 0;
+        }
+        nav .buttons {
+          gap: 10px;
+        }
+        nav b {
+          font-size: 13px;
+        }
+        nav .use-style {
+          padding: 0 12px;
+        }
+        header {
+          padding: 26px 0 18px;
+          border-radius: 12px;
+        }
+        header h1 {
+          font-size: clamp(29px, 7.8vw, 44px);
+        }
+        header .title {
+          padding-inline: 5%;
+        }
+        header p {
+          font-size: 14px;
+        }
+        .hero {
+          width: 100%;
+          margin: 8px auto 16px;
+        }
+        .name img {
+          width: 54px;
+        }
+        .identity {
+          padding: 0 5%;
+        }
+        .identity .buttons {
+          width: 100%;
+          gap: 8px;
+        }
+        .identity button {
+          flex: 1;
+          font-size: 14px;
+          padding: 0 3px;
+        }
+        .block {
+          display: block;
+        }
+        .intro h2 {
+          margin: 10px 0;
+        }
+        .intro p {
+          max-width: none;
+          margin-bottom: 16px;
+        }
+        .mini {
+          gap: 18px;
+          margin: 18px 0;
+        }
+        .tabs,
+        .formats {
+          margin: 16px 0 10px;
+        }
+        figcaption.row {
+          gap: 0 10px;
+          align-items: center;
+        }
+        figcaption {
+          font-size: 13px;
+        }
+        .examples,
+        .type-grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+        .examples h3 {
+          font-size: 21px;
+          margin-top: 12px;
+        }
+        .examples p {
+          font-size: 15px;
+        }
+        .reader .row.copy-zone {
+          gap: 0 6px;
+        }
+        .reader .row.copy-zone button {
+          font-size: 14px;
+          padding: 0 12px;
+        }
+        .cover-controls {
+          gap: 10px;
+        }
+        .cover-controls button {
+          font-size: 14px;
+        }
+        .rule .intro {
+          margin-bottom: 20px;
+        }
+        .grid {
+          gap: 6px;
+        }
+        .grid a {
+          font-size: 14px;
+          padding: 5px;
+        }
+        .swatches {
+          gap: 5px;
+        }
+        .swatches span {
+          font-size: 12px;
+        }
+        .end {
+          padding: 34px 16px;
+        }
+        .end .buttons {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          max-width: 400px;
+          margin: auto;
+        }
+        .end button {
+          padding: 0 5px;
+          font-size: 15px;
+        }
+        .tools strong {
+          max-width: 100%;
+          flex-basis: 100%;
+        }
+        .tools button:last-child {
+          margin-left: auto;
+        }
+        .tools {
+          gap: 2px 14px;
+        }
+        .story {
+          padding: 0;
+        }
+        footer {
+          gap: 8px;
+        }
+        footer a {
+          font-size: 13px;
+        }
+      }
+      @media (max-width: 500px) {
+        nav {
+          gap: 4px 0;
+        }
+        nav b {
+          flex-basis: 100%;
+        }
+        nav .buttons {
+          width: 100%;
+          justify-content: space-between;
+        }
+        .formats button {
+          font-size: 14px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .mini {
+          gap: 16px;
+        }
+        .eyebrow {
+          font-size: 12px;
+        }
+        .intro p {
+          font-size: 15px;
+        }
+        .intro h2 {
+          font-size: 27px;
+        }
+        .formats button {
+          padding: 0 8px;
+        }
+        .hero {
+          margin-top: 14px;
+        }
+        .name img {
+          width: 48px;
+        }
+        .name strong {
+          font-size: 16px;
+        }
+      }
+      .tip {
+        font-size: 13px;
+        color: var(--muted);
+        margin-right: 5px;
+      }
+      .identity button {
+        min-width: 90px;
+      }
+      .identity {
+        padding-top: 18px;
+      }
+      .hero {
+        margin-top: -3%;
+      }
+      header p {
+        max-width: 60%;
+      }
+      @media (max-width: 920px) {
+        .hero {
+          margin-top: 8px;
+        }
+        header p {
+          max-width: none;
+        }
+      }
+      @media (max-width: 710px) {
+        .identity .buttons {
+          align-items: center;
+        }
+        .tip {
+          font-size: 12px;
+          margin: 0;
+        }
+        .identity button {
+          min-width: 0;
+        }
+        .hero {
+          margin-top: 16px;
+        }
+        .identity {
+          padding-top: 0;
+        }
+        header p {
+          font-size: 13px;
+        }
+        .mini {
+          margin: 20px 0;
+        }
+        .type-grid img {
+          width: 100%;
+        }
+      }
+      main #bear {
+        margin-top: calc(var(--gap) + 12px);
+      }
+      .bear-intro {
+        display: grid;
+        grid-template-columns: 29% minmax(0, 1fr);
+        gap: 0 6%;
+        align-items: center;
+        margin-bottom: 32px;
+      }
+      .bear-profile img {
+        aspect-ratio: 3;
+        border-radius: 10px;
+      }
+      .bear-id {
+        display: flex;
+        align-items: flex-end;
+        gap: 14px;
+        margin: -9% 0 0 5%;
+        position: relative;
+      }
+      .bear-id img {
+        width: clamp(78px, 10vw, 122px);
+        border-radius: 50%;
+        border: 5px solid var(--bg);
+        aspect-ratio: 1;
+      }
+      .bear-id strong {
+        padding-bottom: 7px;
+        font-size: 19px;
+      }
+      .bear-works {
+        display: grid;
+        grid-template-columns: 1.322fr 1fr 1fr;
+        gap: 14px;
+      }
+      .bear-works img {
+        border-radius: 9px;
+      }
+      .bear-works figcaption {
+        font-size: 14px;
+      }
+      .bear-works figure {
+        min-width: 0;
+      }
+      .bear-works figure:first-child img {
+        aspect-ratio: 2.35;
+      }
+      .bear-works figure:not(:first-child) img {
+        aspect-ratio: 16/9;
+      }
+      #bear .caption {
+        margin: 10px 0 0;
+      }
+      .bear-intro .intro p {
+        margin-bottom: 12px;
+      }
+      @media (max-width: 710px) {
+        .bear-intro,
+        .bear-works {
+          display: block;
+        }
+        .bear-intro .intro {
+          margin-bottom: 18px;
+        }
+        .bear-works figure {
+          margin: 21px 0;
+        }
+        .bear-intro {
+          margin-bottom: 16px;
+        }
+        .bear-id img {
+          width: 72px;
+        }
+        .bear-id strong {
+          font-size: 16px;
+        }
+        .bear-works figcaption {
+          margin-top: 6px;
+        }
+      }
+      .rule {
+        margin-bottom: var(--gap);
+      }
+      footer span {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      nav {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        gap: 0 36px;
+        align-items: center;
+        padding: 14px 0;
+      }
+      nav b {
+        white-space: nowrap;
+      }
+      nav .chapters {
+        display: flex;
+        gap: 28px;
+        color: var(--muted);
+      }
+      nav .chapters a {
+        white-space: nowrap;
+        font-weight: 500;
+      }
+      nav .use-style {
+        background: transparent;
+        color: var(--ink);
+        position: relative;
+        isolation: isolate;
+        padding: 0 18px;
+        white-space: nowrap;
+      }
+      nav .use-style:before {
+        content: '';
+        position: absolute;
+        inset: 4px 0;
+        background: var(--ink);
+        z-index: -1;
+        border-radius: 18px;
+      }
+      nav .use-style {
+        color: white;
+      }
+      nav .chapters a[aria-current] {
+        color: var(--rust);
+        font-weight: 650;
+      }
+      @media (hover: hover) {
+        nav .use-style:hover {
+          background: none;
+        }
+        nav .use-style:hover:before {
+          background: var(--rust);
+        }
+      }
+      @media (max-width: 850px) {
+        nav {
+          column-gap: 20px;
+        }
+        nav .chapters {
+          gap: 16px;
+        }
+      }
+      @media (max-width: 710px) {
+        nav {
+          grid-template-columns: 1fr auto;
+          padding: 8px 0 4px;
+        }
+        nav .chapters {
+          grid-area: 2/1/3/3;
+          justify-content: space-between;
+          gap: 4px;
+        }
+        nav .use-style {
+          grid-area: 1/2;
+          padding: 0 14px;
+          font-size: 13px;
+        }
+        nav .use-style:before {
+          inset: 5px 0;
+        }
+        nav b {
+          padding: 0;
+          font-size: 14px;
+        }
+        nav .chapters a {
+          font-size: 14px;
+        }
+      }
+      @media (max-width: 350px) {
+        nav .chapters a {
+          font-size: 13px;
+        }
+      }
+      #ip,
+      #story,
+      #bear,
+      #illustration,
+      #try {
+        scroll-margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body id="top">
+    <a href="#story" class="skip">跳到封面选择</a>
+    <nav aria-label="自由手绘案例导航">
+      <a href="../index.html#gallery"
+        ><b><em>01</em>全部风格</b></a
+      >
+      <div class="chapters">
+        <a href="#ip">角色设计</a><a href="#story">文章封面</a><a href="#illustration">正文配图</a
+        ><a href="#bear">更多示例</a>
+      </div>
+      <a class="use-style" href="#try">用这个风格</a>
+    </nav>
+    <main>
+      <header>
+        <div class="title">
+          <small>野生阿象　·　自由手绘</small>
+          <h1>好奇，从一笔开始。</h1>
+          <p>一条线从鼻尖出发，变成纸飞机的航迹。</p>
+        </div>
+        <div class="copy-zone">
+          <a class="hero" href="wild-sketch-x-header-v1-hd.png"
+            ><img src="wild-sketch-x-header-v1-hd.png" alt="野生阿象横幅，橙色线条连接鼻尖与纸飞机"
+          /></a>
+          <div class="row identity">
+            <div class="name">
+              <a href="wild-sketch-avatar-v1-hd.png"
+                ><img src="wild-sketch-avatar-v1-hd.png" alt="橙底小象标准头像" /></a
+              ><strong>野生阿象</strong>
+            </div>
+            <div class="buttons">
+              <span class="tip">点击复制给 AI</span><button data-use="avatar">做头像</button
+              ><button data-use="banner">做横幅</button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <section class="block" id="ip">
+        <div class="intro">
+          <small class="eyebrow">01　角色</small>
+          <h2>先认出这只象</h2>
+          <p>大扇耳、微卷的鼻尖、两根短毛。换个动作，还是那只好奇的小象。</p>
+          <div class="mini">
+            <img
+              src="wild-sketch-avatar-96-v1@2x.png"
+              srcset="
+                wild-sketch-avatar-96-v1@1x.png 1x,
+                wild-sketch-avatar-96-v1@2x.png 2x,
+                wild-sketch-avatar-96-v1@3x.png 3x
+              "
+              width="96"
+              height="96"
+              style="width: 96px; height: 96px; flex: none"
+              alt="96像素"
+            /><img
+              src="wild-sketch-avatar-48-v1@2x.png"
+              srcset="
+                wild-sketch-avatar-48-v1@1x.png 1x,
+                wild-sketch-avatar-48-v1@2x.png 2x,
+                wild-sketch-avatar-48-v1@3x.png 3x
+              "
+              width="48"
+              height="48"
+              style="width: 48px; height: 48px; flex: none"
+              alt="48像素"
+            /><img
+              src="wild-sketch-avatar-32-v1@2x.png"
+              srcset="
+                wild-sketch-avatar-32-v1@1x.png 1x,
+                wild-sketch-avatar-32-v1@2x.png 2x,
+                wild-sketch-avatar-32-v1@3x.png 3x
+              "
+              width="32"
+              height="32"
+              style="width: 32px; height: 32px; flex: none"
+              alt="32像素"
+            />
+          </div>
+        </div>
+        <div>
+          <div class="tabs" role="group" aria-label="切换角色参考">
+            <button aria-pressed="true" data-sheet="actions">动作</button
+            ><button aria-pressed="false" data-sheet="faces">表情</button
+            ><button aria-pressed="false" data-sheet="views">转面</button>
+          </div>
+          <figure>
+            <a class="stage" href="wild-sketch-actions-01-hd.png"
+              ><img src="wild-sketch-actions-01-hd.png" alt="阅读、写作、观察、工作、探索和休息"
+            /></a>
+            <figcaption class="row">
+              <span id="note" aria-live="polite">阅读、写作、观察、工作、探索和休息</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="reader" id="story">
+        <div class="block">
+          <div class="intro copy-zone">
+            <small class="eyebrow">02　文章封面</small>
+            <h2>第一笔，怎么落？</h2>
+            <p>同一篇文章，试试短标题、无字画面和英文刊物三种封面。</p>
+          </div>
+          <div>
+            <div class="formats" role="group" aria-label="封面版本">
+              <button data-format="short" aria-pressed="true">中文短题</button
+              ><button data-format="x" aria-pressed="false">X 无字</button
+              ><button data-format="letter" aria-pressed="false">英文刊物</button>
+            </div>
+            <figure>
+              <a class="coverpic" href="cover-short.png"><img src="cover-short.png" alt="先写一句" /></a>
+              <figcaption id="description" aria-live="polite">
+                2.35:1　标题、期号与署名同用手写体，靠字号和留白分层。
+              </figcaption>
+            </figure>
+            <div class="row cover-controls">
+              <button data-use="cover" id="coverJob">做这款封面</button
+              ><a class="guide" href="cover-comparison.png">对比三版</a>
+            </div>
+          </div>
+        </div>
+        <div id="illustration" class="row copy-zone" style="margin-top: 38px">
+          <small class="eyebrow">03　正文配图</small><button data-use="article">给文章配图</button>
+        </div>
+        <div class="examples" style="margin-top: 12px">
+          <figure>
+            <a href="note-opinion.png"><img src="note-opinion.png" alt="厚厚的计划表和一张便签" /></a>
+            <h3>用反差讲观点</h3>
+            <p>一摞计划表，对着一张只写了一句的便签。</p>
+          </figure>
+          <figure>
+            <a href="note-process.png"><img src="note-process.png" alt="收集笔记、选一个问题、写下开头" /></a>
+            <h3>用顺序讲方法</h3>
+            <p>从笔记里挑出一个问题，再写下第一句。</p>
+          </figure>
+        </div>
+        <details>
+          <summary>文章阅读示例</summary>
+          <article class="story">
+            <small>排版示例</small>
+            <h3>第一篇文章，从哪一句开始？</h3>
+            <p>
+              开一个账号，待办清单很容易越写越长：起名字、选头像、试排版。可准备得越细，越容易把写作留到明天。
+            </p>
+            <img src="note-opinion.png" alt="计划一大摞，先写一句" />
+            <p>不妨先挑出卡住你最久的那件事。比如，为了选头像，为什么画了三版，最后又回到了第一张？</p>
+            <img src="note-process.png" alt="从笔记到开头的三个步骤" />
+            <p>把这句话写下来。它既是一个问题，也可以是文章的第一句。</p>
+          </article>
+        </details>
+      </section>
+      <section id="bear">
+        <div class="bear-intro">
+          <div class="intro">
+            <small class="eyebrow">04　慢慢熊 · 虚构品牌示例</small>
+            <h2>一天一页</h2>
+            <p>
+              小圆耳、宽脸颊，怀里捧着一本橙色的书。慢慢熊分享阅读和日常生活，让一颗种子在每次翻页时长大一点。
+            </p>
+            <button data-use="bear">设计我的角色</button>
+          </div>
+          <div>
+            <a class="bear-profile" href="bear-banner.png"
+              ><img src="bear-banner.png" alt="慢慢熊的主页横幅：一边读书，一边等种子发芽"
+            /></a>
+            <div class="bear-id">
+              <a href="bear-avatar.png"><img src="bear-avatar.png" alt="慢慢熊头像" /></a
+              ><strong>慢慢熊</strong>
+            </div>
+          </div>
+        </div>
+        <div class="bear-works">
+          <figure>
+            <a href="bear-cover.png"><img src="bear-cover.png" alt="一天一页，慢一点，也是在往前。" /></a>
+            <figcaption>文章封面 · 一天一页</figcaption>
+          </figure>
+          <figure>
+            <a href="bear-opinion.png"
+              ><img src="bear-opinion.png" alt="慢慢熊在幼苗旁闭眼休息，不必催它"
+            /></a>
+            <figcaption>观点插画 · 不必催它</figcaption>
+          </figure>
+          <figure>
+            <a href="bear-process.png"
+              ><img src="bear-process.png" alt="种子从破土到发芽：读一页、记一句、试一次"
+            /></a>
+            <figcaption>流程配图 · 把阅读变成行动</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="block rule">
+        <div class="intro copy-zone">
+          <small class="eyebrow">05　不画角色</small>
+          <h2>留一枚书签</h2>
+          <p>换成读书账号「折页」，只有一枚书签是橙色的。换了主角，纸色、笔触和留白还在。</p>
+          <button data-use="plain">做一张无角色封面</button>
+        </div>
+        <figure>
+          <a href="fold-cover-hd.png"><img src="fold-cover-hd.png" alt="读完一本书，只留一条笔记" /></a>
+          <figcaption class="row">
+            <span>折页 · 虚构读书账号</span><a href="style-pair-hd.png">对比两个品牌</a>
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+    <div id="try" class="end copy-zone">
+      <h2>喜欢这个风格？</h2>
+      <div class="buttons">
+        <button data-use="avatar">做头像</button><button data-use="banner">做横幅</button
+        ><button data-use="cover" id="bottomCover">做封面</button
+        ><button data-use="article">给文章配图</button>
+      </div>
+      <p>点击复制，发给你的 AI 助手。</p>
+    </div>
+    <footer><span>01　Wild Sketch</span><a href="#top">回到顶部</a></footer>
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+    <dialog id="viewer" aria-labelledby="viewtitle">
+      <div class="tools">
+        <strong id="viewtitle"></strong><button id="zoom" aria-pressed="false">原图大小</button
+        ><button id="close" data-close>关闭</button>
+      </div>
+      <div class="pane" tabindex="0" role="region" aria-label="查看图片"><img id="full" alt="" /></div>
+      <p id="pixels" class="fine" role="status"></p>
+    </dialog>
+    <dialog id="copybox" aria-labelledby="fallbackTitle">
+      <h2 id="fallbackTitle">复制给 AI 助手</h2>
+      <p>文字已选中。按 ⌘C 或 Ctrl+C，或长按复制。</p>
+      <textarea id="manual" class="manual" readonly aria-label="复制内容"></textarea
+      ><button data-close>完成</button>
+    </dialog>
+    <script>
+      const one = (s) => document.querySelector(s),
+        all = (s) => [...document.querySelectorAll(s)];
+      let timer,
+        format = 'short',
+        explicit = false;
+      const sections = all('.chapters a').map((link) => [link, one(link.hash)]);
+      function syncChapter() {
+        let current = null;
+        for (const [link, el] of sections)
+          if (el.getBoundingClientRect().top <= Math.min(160, innerHeight * 0.25)) current = link;
+        if (one('#try').getBoundingClientRect().top < innerHeight * 0.6) current = null;
+        for (const [link] of sections) {
+          if (link === current) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        }
+      }
+      window.addEventListener('scroll', syncChapter, { passive: true });
+      window.addEventListener('resize', syncChapter);
+      syncChapter();
+      const jobs = {
+        bear: '根据我的账号名和内容设计一个原创角色，先比较两种轮廓，再用同一形象设计头像、横幅和文章配图',
+        avatar: '设计一个个人头像，先比较两种轮廓并考虑圆形小图',
+        banner: '设计一张 3:1 主页横幅，左下角给头像留空',
+        article: '给这篇文章配图，只选有助于理解的段落，按内容决定用场景还是流程图',
+        plain: '设计一张不带角色的文章封面，用一个具体物件点题',
+        cover: '设计一张文章封面，根据发布平台决定比例和文字',
+      };
+      const formats = {
+        short: [
+          '中文短题',
+          '先写一句',
+          '2.35:1 · 标题、期号与署名同用手写体。',
+          '设计一张 2.35:1 中文文章封面，提炼一句短题，不重复全文标题',
+        ],
+        x: [
+          'X 无字',
+          '一笔飞成纸飞机',
+          '5:2 · X 长文顶图，标题留在图外。',
+          '设计一张 5:2 的 X 长文无字封面，只用画面点题',
+        ],
+        letter: [
+          '英文刊物',
+          'The first sentence.',
+          '3:2 · 英文手写标题和导语分层。',
+          '设计一张 3:2 英文刊物封面，标题和短导语用同一款手写体',
+        ],
+      };
+      const sheets = {
+        actions: '阅读、写作、观察、工作、探索和休息',
+        faces: '好奇、思考、惊讶、开心、困惑和专注',
+        views: '侧面、正面、偏侧站姿和背面',
+      };
+      function feedback(s) {
+        clearTimeout(timer);
+        one('#notice').textContent = s;
+        timer = setTimeout(() => (one('#notice').textContent = ''), 2900);
+      }
+      function select(b) {
+        for (const el of b.parentNode.querySelectorAll('button'))
+          el.setAttribute('aria-pressed', String(b === el));
+      }
+      for (const b of all('[data-sheet]'))
+        b.onclick = () => {
+          select(b);
+          const k = b.dataset.sheet,
+            a = one('.stage'),
+            im = a.querySelector('img');
+          a.href = im.src = `wild-sketch-${k}-01-hd.png`;
+          im.alt = one('#note').textContent = sheets[k];
+        };
+      for (const b of all('[data-format]'))
+        b.onclick = () => {
+          select(b);
+          explicit = true;
+          format = b.dataset.format;
+          const a = one('.coverpic'),
+            im = a.querySelector('img'),
+            [name, alt, description] = formats[format];
+          im.src = a.href = `cover-${format}.png`;
+          im.alt = alt;
+          one('#description').textContent = description;
+          one('#coverJob').textContent = '做这款封面';
+          one('#bottomCover').textContent = `${name}封面`;
+        };
+      for (const group of all('[role="group"]'))
+        group.onkeydown = (e) => {
+          const list = [...group.querySelectorAll('button')];
+          if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key) || !list.length) return;
+          e.preventDefault();
+          const i = list.indexOf(e.target),
+            j =
+              e.key === 'Home'
+                ? 0
+                : e.key === 'End'
+                  ? list.length - 1
+                  : (i + (e.key === 'ArrowRight' ? 1 : -1) + list.length) % list.length;
+          list[j].focus();
+          list[j].click();
+        };
+      const fallback = one('#copybox'),
+        field = one('#manual');
+      let copying = false;
+      for (const b of all('[data-use]')) {
+        b.title = '点击复制，发给 AI 助手';
+        b.setAttribute('aria-description', b.title);
+        b.onclick = async () => {
+          if (copying) return;
+          const k = b.dataset.use;
+          const selected = k === 'cover' && (explicit || b.id === 'coverJob');
+          const job = selected ? formats[format][3] : jobs[k];
+          const text = `用 wild-designer 的 01 自由手绘风格，帮我${job}。`;
+          copying = true;
+          b.setAttribute('aria-busy', 'true');
+          try {
+            await navigator.clipboard.writeText(text);
+            feedback('已复制，粘贴到 AI 助手中即可。');
+          } catch {
+            field.value = text;
+            fallback.showModal();
+            field.focus();
+            field.select();
+          } finally {
+            copying = false;
+            b.removeAttribute('aria-busy');
+          }
+        };
+      }
+      const viewer = one('#viewer'),
+        pic = one('#full'),
+        pane = one('.pane'),
+        zoom = one('#zoom');
+      function magnify(on) {
+        pane.classList.toggle('zoom', on);
+        zoom.textContent = on ? '适应窗口' : '原图大小';
+        zoom.setAttribute('aria-pressed', String(on));
+        pane.scrollLeft = on ? (pane.scrollWidth - pane.clientWidth) / 2 : 0;
+        pane.scrollTop = on ? (pane.scrollHeight - pane.clientHeight) / 2 : 0;
+      }
+      zoom.onclick = pic.onclick = () => magnify(!pane.classList.contains('zoom'));
+      for (const link of all('a[href$=".png"]')) {
+        link.setAttribute('aria-haspopup', 'dialog');
+        link.onclick = (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !viewer.showModal) return;
+          e.preventDefault();
+          const label = link.querySelector('img')?.alt || link.textContent;
+          one('#viewtitle').textContent = pic.alt = label;
+          pic.hidden = false;
+          one('#pixels').textContent = '正在打开图片…';
+          zoom.hidden = false;
+          pic.onload = () => {
+            one('#pixels').textContent = `${pic.naturalWidth} × ${pic.naturalHeight} px　·　PNG`;
+            zoom.hidden = pic.naturalWidth <= pane.clientWidth && pic.naturalHeight <= pane.clientHeight;
+          };
+          pic.onerror = () => {
+            pic.hidden = zoom.hidden = true;
+            one('#pixels').textContent = '图片未能打开，请检查案例目录是否完整。';
+          };
+          pic.src = link.href;
+          viewer.showModal();
+          magnify(false);
+          one('#close').focus();
+        };
+      }
+      for (const box of [viewer, fallback]) {
+        box.querySelector('[data-close]').onclick = () => box.close();
+        box.onclick = (e) => {
+          if (e.target !== box) return;
+          const r = box.getBoundingClientRect();
+          if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
+            box.close();
+        };
+      }
+    </script>
+  </body>
+</html>
