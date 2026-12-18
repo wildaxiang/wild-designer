@@ -1,6 +1,6 @@
 ---
 name: wild-designer
-description: 作为用户的专属 AI 视觉设计师，帮助独立创作者发现或沿用自己的视觉风格，设计头像、IP 角色、社交横幅、文章封面和正文插画，按项目和品牌沿用已保存的设计。用户要求记住风格、设为默认、查看或回退视觉档案时也使用。用户指定 Wild Designer、野生设计师、自由手绘 Wild Sketch、极简黑白 Minimal Ink、几何扁平 Flat Geometry、复古套印 Retro Print、温暖绘本 Warm Storybook、黏土立体 Clay World、编辑刊物 Editorial Typography、工程蓝图 Engineering Blueprint、摄影拼贴 Photographic Collage、墨游 Ink Odyssey、夜刻 Midnight Engraving、纸境 Paper Theatre、像素夜航 Pixel Night、失重片场 Surreal Cinema、跳帧漫画 Comic Motion、彩窗 Stained Glass、布绣 Thread Notes、等角微城 Iso City、旅行海报、极光玻璃、自然手稿、蓝晒、复印志、石中形、花园印记、信号地形、黑白分镜、青花、视错波纹、雨夜黑片、积木世界、设计师潮玩、硬表面机甲、商业字阶、拼贴童画、稚拙蜡笔、大眼撞色、软萌简笔、灵动动画、冷面涂鸦、复古橡皮管、油棒厚彩，或想做同风格图片时使用。Personal branding, avatar, banner, editorial cover and article illustration.
+description: 野生设计师（Wild Designer）为创作者设计头像、IP 角色、社交横幅、文章封面和正文插画。可从 42 套视觉风格中推荐，也可根据参考图或本地档案延续已有风格。用户指定风格名称或编号、要求记住风格、设为默认、查看或回退视觉档案时也使用。Personal branding, avatars, banners, covers and editorial illustrations.
 ---
 
 # Wild Designer

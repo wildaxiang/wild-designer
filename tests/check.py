@@ -77,6 +77,7 @@ class Page(HTMLParser):
                 'https://github.com/wildaxiang/wild-designer',
                 'https://github.com/wildaxiang/wild-designer#快速开始',
                 'https://github.com/wildaxiang/wild-designer/issues',
+                'https://github.com/wildaxiang/wild-designer/issues/new?template=creator.yml',
             ):
                 continue
             if key in ('src', 'href'):

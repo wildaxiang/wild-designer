@@ -1,0 +1,37 @@
+name: 提交创作者主页 · Share your work
+description: 分享你用 Wild Designer 设计的作品和公开主页。Share your work and public profile.
+title: "[创作者 / Creator] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后，内容和 GitHub 账号会立即公开。** 请只填写本人的公开信息，不要上传私人照片、档案或联系方式。提交不代表收录。修改或撤下展示请在原 Issue 留言；撤下展示不会删除公开 Issue。
+
+        **Your submission and GitHub username will be public immediately.** Share only your own public information. Do not include private images, files, or contact details. Listing is subject to review. Comment here to request a change or removal. Removing a listing does not delete this public issue.
+  - type: input
+    id: creator
+    attributes:
+      label: 展示昵称 / Display name
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: 公开主页 / Public profile URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: 你用 Wild Designer 做了什么？ / What did you design?
+      description: 说明作品和风格，可附公开作品链接。Describe the work and style. A public example link is optional.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 展示授权 / Permission to display
+      options:
+        - label: 我确认这是我的主页，同意 Wild Designer 在项目文档和风格册中展示我的昵称、主页链接和上述作品介绍，不含图片转载。 / I own this profile and agree to have my display name, profile link, and description listed in the project docs and gallery. This does not grant image reuse rights.
+          required: true
