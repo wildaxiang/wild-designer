@@ -6,11 +6,11 @@
 
 默认按六张套图浏览，点套图进入详情；在详情或单图分类中点图放大。复制套图指令可先要整体方案，也可以只复制一种用途的指令。
 
-每套按头像、横幅、封面、无字封面、观点和流程排列。编号与风格册一致。点击名称查看画法，点击用途查看大图。
+每套按头像、横幅、封面、无字封面、观点和流程排列。编号与风格册一致。点击名称查看风格规范，点击用途查看大图。
 
 Each entry links to the style notes and six full-size examples. Open the [live gallery](https://wildaxiang.github.io/wild-designer/) to browse sets, inspect individual images, or copy a design brief. [Get started](../README.en.md#quick-start).
 
-42 套用相近主题比较不同画法。09 为 AI 摄影拼贴，不是实拍。另见[无角色设计示例](examples.md#没有吉祥物也能建立风格)。
+想试试这些风格？看[同一主题的三种风格](examples.md#同一个主题三种风格)、[42 套风格的使用示例](examples.md#42-套风格怎么用)或[不画角色的作品](examples.md#不画角色时怎么选)。09、14、30 的影像为 AI 合成，08、31–33 展示的是设计概念。
 
 ## 01–06 · 起步六选 · Six starting points
 
@@ -18,37 +18,37 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 ### [01 自由手绘 · Wild Sketch](../skills/wild-designer/styles/wild-sketch/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#wild-sketch)
 
-想保留随手记下灵感的感觉。干笔线条，少量点色。
+干笔勾出松散的轮廓，橙色从标题下划线延伸到笔尖。
 
 [头像 Avatar](../showcase/assets/wild-sketch/avatar.jpg) · [横幅 Banner](../showcase/assets/wild-sketch/banner.webp) · [封面 Cover](../showcase/assets/wild-sketch/cover.webp) · [无字 Wordless](../showcase/assets/wild-sketch/wordless.webp) · [观点 Idea](../showcase/assets/wild-sketch/opinion.webp) · [流程 Steps](../showcase/assets/wild-sketch/process.webp)
 
 ### [02 极简黑白 · Minimal Ink](../skills/wild-designer/styles/minimal-ink/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#minimal-ink)
 
-想在很小的头像里留下记忆点。靠剪影与负形。
+黑色剪影里挖出一道白色月牙，缩成小头像也能辨认耳朵。
 
 [头像 Avatar](../showcase/assets/minimal-ink/avatar.jpg) · [横幅 Banner](../showcase/assets/minimal-ink/banner.webp) · [封面 Cover](../showcase/assets/minimal-ink/cover.webp) · [无字 Wordless](../showcase/assets/minimal-ink/wordless.webp) · [观点 Idea](../showcase/assets/minimal-ink/opinion.webp) · [流程 Steps](../showcase/assets/minimal-ink/process.webp)
 
 ### [03 几何扁平 · Flat Geometry](../skills/wild-designer/styles/flat-geometry/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#flat-geometry)
 
-要把工具或步骤讲清楚。用色块组织顺序。
+用蓝、黄、红三种色块，把散纸、筛选和落笔排成三步。
 
 [头像 Avatar](../showcase/assets/flat-geometry/matched/avatar.webp) · [横幅 Banner](../showcase/assets/flat-geometry/matched/banner.webp) · [封面 Cover](../showcase/assets/flat-geometry/matched/cover.webp) · [无字 Wordless](../showcase/assets/flat-geometry/matched/wordless.webp) · [观点 Idea](../showcase/assets/flat-geometry/matched/opinion.webp) · [流程 Steps](../showcase/assets/flat-geometry/matched/process.webp)
 
 ### [04 复古套印 · Retro Print](../skills/wild-designer/styles/retro-print/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#retro-print)
 
-希望专栏像一份独立刊物。少量色版，局部网点。
+用两版墨色和局部网点表现纸感，红色从象耳呼应到铅笔。
 
 [头像 Avatar](../showcase/assets/retro-print/avatar.jpg) · [横幅 Banner](../showcase/assets/retro-print/banner.webp) · [封面 Cover](../showcase/assets/retro-print/cover.webp) · [无字 Wordless](../showcase/assets/retro-print/matched/wordless.webp) · [观点 Idea](../showcase/assets/retro-print/matched/opinion.webp) · [流程 Steps](../showcase/assets/retro-print/matched/process.webp)
 
 ### [05 温暖绘本 · Warm Storybook](../skills/wild-designer/styles/warm-storybook/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#warm-storybook)
 
-写生活、成长或回忆。用光线交代时间。
+草地和书页共享一片暖光，环境替故事交代时间。
 
 [头像 Avatar](../showcase/assets/warm-storybook/matched/avatar.webp) · [横幅 Banner](../showcase/assets/warm-storybook/matched/banner.webp) · [封面 Cover](../showcase/assets/warm-storybook/matched/cover.webp) · [无字 Wordless](../showcase/assets/warm-storybook/matched/wordless.webp) · [观点 Idea](../showcase/assets/warm-storybook/matched/opinion.webp) · [流程 Steps](../showcase/assets/warm-storybook/matched/process.webp)
 
 ### [06 黏土立体 · Clay World](../skills/wild-designer/styles/clay-world/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#clay-world)
 
-想让概念变成能捧在手里的物件。柔光和哑光体块。
+用圆润的体块和柔软的落影，把纸飞机也捏成桌上的小物件。
 
 [头像 Avatar](../showcase/assets/clay-world/matched/avatar.webp) · [横幅 Banner](../showcase/assets/clay-world/matched/banner.webp) · [封面 Cover](../showcase/assets/clay-world/matched/cover.webp) · [无字 Wordless](../showcase/assets/clay-world/matched/wordless.webp) · [观点 Idea](../showcase/assets/clay-world/matched/opinion.webp) · [流程 Steps](../showcase/assets/clay-world/matched/process.webp)
 
@@ -76,7 +76,7 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 ### [10 墨游 · Ink Odyssey](../skills/wild-designer/styles/ink-odyssey/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#ink-odyssey)
 
-水分让墨色在纸上散开，只有鼻尖沾了一点朱红。
+墨色在纸上散开，一点朱红落在花瓣上。
 
 [头像 Avatar](../showcase/assets/ink-odyssey/avatar.jpg) · [横幅 Banner](../showcase/assets/ink-odyssey/banner.webp) · [封面 Cover](../showcase/assets/ink-odyssey/cover.webp) · [无字 Wordless](../showcase/assets/ink-odyssey/wordless.webp) · [观点 Idea](../showcase/assets/ink-odyssey/opinion.webp) · [流程 Steps](../showcase/assets/ink-odyssey/process.webp)
 

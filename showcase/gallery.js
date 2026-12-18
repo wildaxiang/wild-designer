@@ -12,6 +12,9 @@ const styles = [
     '两根短毛、微卷的象鼻和略带飞白的轮廓。',
     '笔尖的一笔，延伸成纸飞机的航线。',
     '#f9f4ea',
+    { brand: '野生阿象', cover: '先写一句', topic: '《一个程序员如何从零开始做自媒体》',
+      idea: '橙色下划线和纸上的短线，接住了刚落下的笔尖。',
+      opinion: '一摞计划表，对着一张只写了一句的便签。', process: '翻笔记，挑个问题，写第一句。' },
   ],
   [
     '02',
@@ -24,6 +27,9 @@ const styles = [
     '整块剪影只留月牙耳和一点白眼。小图先看耳朵会不会合上。',
     '巨大的笔尖落下，纸上长出一株小芽。',
     '#f4f3ee',
+    { brand: '野生阿象', cover: '第一篇 先落笔', topic: '《一个程序员如何从零开始做自媒体》',
+      idea: '黑色剪影只伸出一支笔，白纸上留下一道弧线。',
+      opinion: '一摞厚书旁，只放一张小纸条和一支笔。', process: '收集纸条，放大一条线索，打开笔记本。' },
   ],
   [
     '03',
@@ -36,6 +42,9 @@ const styles = [
     '在蓝色主体上放一枚黄色大耳朵，缩小仍保留鲜明色差。',
     '几何台阶一步步抬高，最后一块折成了飞机。',
     '#fef5e6',
+    { brand: '野生阿象', cover: '从零开始', topic: '《一个程序员如何从零开始做自媒体》',
+      idea: '标题上方的蓝方块和红圆点，呼应右侧的几何色块。',
+      opinion: '大块书脊和一张小便签形成对比。', process: '把零散色条挑出一张，再写进笔记本。' },
   ],
   [
     '04',
@@ -48,6 +57,9 @@ const styles = [
     '用耳朵上的第二色代替装饰，细网点退到轮廓之后。',
     '一只红纸鹤从打字机里飞出来。',
     '#fae7d4',
+    { brand: '野生阿象', cover: '第一笔', topic: '《一个程序员如何从零开始做自媒体》',
+      idea: '红耳朵和红铅笔隔着蓝色象身相呼应。',
+      opinion: '成摞的书旁，留出一小块落笔的地方。', process: '从散页中选出一张，再动笔。' },
   ],
   [
     '05',
@@ -60,6 +72,9 @@ const styles = [
     '灰蓝身体与杏黄领巾相衬。小尺寸时让环境退到后面。',
     '翻开一本书，书脊尽头是一条通向树林的路。',
     '#fcf2dd',
+    { brand: '野生阿象', cover: '故事从这里开始', topic: '《一个程序员如何从零开始做自媒体》',
+      idea: '暖光从树间落到纸面上，标题留在画面左侧。',
+      opinion: '厚书和薄便签落在同一片草地上。', process: '在草地上摊开纸片，挑出一张，写进书页。' },
   ],
   [
     '06',
@@ -72,6 +87,9 @@ const styles = [
     '薄荷色的圆脸和粉橘耳芯，用光影而非描边区分体块。',
     '一沓白纸里，只有一张已经准备起飞。',
     '#f5d5c2',
+    { brand: '野生阿象', cover: '试着写第一句', topic: '《一个程序员如何从零开始做自媒体》',
+      idea: '铅笔点到纸面，弧线从笔尖向右延伸。',
+      opinion: '厚厚的黏土书堆旁，一张小纸条就够写下开头。', process: '散落的纸片、放大镜和摊开的本子依次排开。' },
   ],
   [
     '07', 'type-journal', '编辑刊物', 'Editorial Typography',
@@ -93,7 +111,7 @@ const styles = [
     '从构造圆到零件，再看完整的侧面轮廓。', '#dceaff',
     { brand: '野生阿象', cover: '拆解想法', topic: '《一个程序员如何从零开始做自媒体》',
       idea: '主视图拆开象耳，左边的小图交代不同角度。',
-      opinion: '一根定位销把扇片串到同一条轴上。', process: '展开折线，收拢机翼，折出纸飞机。' },
+      opinion: '一根定位销把扇片串到同一条轴上。', process: '先看折线，再看机翼收拢，最后看纸飞机的轮廓。' },
   ],
   [
     '09', 'photo-notes', '摄影拼贴', 'Photographic Collage',
@@ -113,7 +131,7 @@ const styles = [
     'Ink Odyssey',
     '一笔落下，飞鸟起身',
     '给诗歌或散文配图，不必画满场景。用一笔浓墨带出动作，把余韵留给空白。',
-    '水分让墨色在纸上散开，只有鼻尖沾了一点朱红。',
+    '墨色在纸上散开，一点朱红落在花瓣上。',
     '大耳是一团浓墨，鼻尖是收笔。缩小时保留两者之间的纸白。',
     '象鼻牵出的弧线渐渐变成三只飞鸟。',
     '#f5ead8',
@@ -301,7 +319,7 @@ const styles = [
       brand: '野生阿象',
       cover: '出发吧',
       topic: '《一个程序员如何从零开始做自媒体》',
-      idea: '一条沿海公路，替读者画出开始的方向。',
+      idea: '沿海高架桥伸向落日，带着视线向前走。',
       opinion: '让一面红帆从一队白帆里跳出来。',
       process: '收集笔记，挑出一个问题，写下开头。',
     },
@@ -462,7 +480,7 @@ const styles = [
       cover: '破局',
       topic: '《一个程序员如何从零开始做自媒体》',
       idea: '让挥笔动作向标题外延伸，不靠拟声字解释冲击力。',
-      opinion: '一个墨点，把散开的纸页吸进漩涡。',
+      opinion: '一张张散页卷进漩涡，中心只剩一片白。',
       process: '收集笔记，挑出一个问题，写下开头。',
     },
   ],
@@ -521,7 +539,7 @@ const styles = [
       brand: '野生阿象',
       cover: '夜里动笔',
       topic: '《一个程序员如何从零开始做自媒体》',
-      idea: '一盏桌灯把空白纸面照亮，四周只剩寂静。',
+      idea: '一束暖光落在笔尖和纸面上，四周隐入夜色。',
       opinion: '几只纸船里，只有一只漂进灯下。',
       process: '收集笔记，挑出一个问题，写下开头。',
     },
@@ -622,7 +640,7 @@ const styles = [
     '抬起的鼻尖与向后的耳朵拉开，颈间留一点黄。',
     '小象躺在翻开的书上，看着飞机划过头顶。', '#f0eafa',
     { brand: '野生阿象', cover: '让想法起飞', topic: '《一个程序员如何从零开始做自媒体》',
-      idea: '四脚还踩在地面，鼻尖已经对准了起飞方向。',
+      idea: '鼻尖托起黄色纸飞机，围巾向身后飘起。',
       opinion: '飞机冲出书页，带起几张散纸。', process: '铺开纸，向中线折角，放飞。' },
   ],
   [
@@ -730,7 +748,7 @@ function listing() {
   document.title = 'Wild Designer · 风格册';
   work.innerHTML = `<section class="intro">
     <div><small>野生设计师　/　${styles.length} 套视觉风格</small><h1>找到你的视觉风格。</h1>
-    <p>从头像到文章配图，让人一眼认出你。</p><p class="hint" id="browse-tip"></p></div>
+    <p>从头像到文章配图，打造一眼就能认出的个人风格。</p><p class="hint" id="browse-tip"></p></div>
     <div class="samples" aria-label="风格示例">${['01','06','13','03'].map(id => styles.find(s => s.id === id)).filter(Boolean).map(s => `<a href="#${s.slug}" aria-label="打开${s.name}"><img loading="lazy" decoding="async" src="${image(s,'avatar')}" alt="${s.name}"></a>`).join('')}</div>
   </section>
   <div class="browse-bar">
@@ -797,17 +815,10 @@ function updateListing() {
 }
 function show(s) {
   document.title = `${s.name} · Wild Designer`;
-  const example = s.example || {
-    brand: '野生阿象',
-    cover: '写下第一笔',
-    topic: '《一个程序员如何从零开始做自媒体》',
-    idea: '让落笔的动作补充标题，不把整句标题重复放进图里。',
-    opinion: '列满计划，不如先写一句。',
-    process: '收集笔记，挑个问题，写下开头。',
-  };
+  const example = s.example;
   const extra =
     s.id === '01'
-      ? `<section class="split"><div><small>用文字描述画法</small><h2>换成你的主角</h2><p>没附小象原图，只用文字描述同一套笔触。读书小熊保留了干笔和留白，和完整案例中本地绘制的慢慢熊是两次独立尝试。</p><a class="more" href="wild-sketch/index.html">看 01 完整创作过程与示例</a></div>${art(s, 'transfer', '书签与小苗 · AI 生成示例')}</section>`
+      ? `<section class="split"><div><small>用文字描述风格</small><h2>换成你的主角</h2><p>没附小象原图，只用文字描述同一套笔触。读书小熊保留了干笔和留白，和完整案例中本地绘制的慢慢熊是两次独立尝试。</p><a class="more" href="wild-sketch/index.html">看 01 完整创作过程与示例</a></div>${art(s, 'transfer', '书签与小苗 · AI 生成示例')}</section>`
       : s.id === '08'
         ? '<aside class="credits">概念蓝图，不是可用于制造的工程图或装配说明。</aside>'
         : s.id === '09'
@@ -963,7 +974,7 @@ viewer.addEventListener('close', () => {
 work.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (b?.id === 'reference') {
-    return writeCopy('用 wild-designer 分析我提供的参考图，区分形象、画法和构图。按我的用途给方案，先不出图。',
+    return writeCopy('用 wild-designer 分析我提供的参考图，区分形象、风格和构图。按我的用途给方案，先不出图。',
       '已复制。粘贴给 AI，附上可使用的图片，说明用途和想保留的部分。', b);
   }
   if (b?.id === 'reset' || b?.id === 'clear') {

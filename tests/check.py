@@ -87,6 +87,25 @@ class Page(HTMLParser):
                 local(self.path.parent, value, WEB)
 
 
+def check_link(doc, ref):
+    gallery = 'https://wildaxiang.github.io/wild-designer/#'
+    if ref.startswith(gallery):
+        check(ref[len(gallery):].split('?')[0] in STYLES, f'未知风格详情：{doc} → {ref}')
+        return
+    if ref.startswith(('https://', 'http://')):
+        return
+    boundary = SKILL if SKILL in doc.parents else ROOT
+    local(doc.parent, ref, boundary)
+    name, _, anchor = ref.partition('#')
+    target = (doc.parent / name).resolve() if name else doc
+    if not anchor or target.suffix != '.md' or not target.is_relative_to(boundary) or not target.is_file():
+        return
+    # 仓库内链接指向普通标题；标点不进入片段，空格转成连字符。
+    titles = re.findall(r'^#{1,6} +(.+)$', target.read_text(encoding='utf8'), re.M)
+    anchors = {re.sub(r'[^\w -]', '', title.lower()).replace(' ', '-') for title in titles}
+    check(anchor in anchors, f'文档锚点失效：{doc} → {ref}')
+
+
 def check_sizes():
     text = (SKILL / 'references/platform-sizes.md').read_text(encoding='utf8')
     sources = set(re.findall(r'^- ([A-Z]\d+)：.*?\]\(https://', text, re.M))
@@ -120,12 +139,25 @@ def audit():
     for doc in [*ROOT.glob('*.md'), *(ROOT/'docs').glob('*.md'), *SKILL.rglob('*.md')]:
         text = doc.read_text(encoding='utf8')
         for ref in re.findall(r'\]\(([^)]+)\)|<(?:img src|a href)="([^"]+)"', text):
-            local(doc.parent, ref[0] or ref[1], SKILL if SKILL in doc.parents else ROOT)
+            check_link(doc, ref[0] or ref[1])
         if SKILL in doc.parents:
             check(not any(k in text for k in ('野生阿象', '/Users/', '/Volumes/', 'output/')), f'通用规范包含案例或本地路径：{doc}')
     js = (WEB / 'gallery.js').read_text(encoding='utf8')
-    gallery_ids = re.findall(r"\[\s*['\"](\d{2})['\"]\s*,\s*['\"]([a-z-]+)['\"]", js)
-    check(gallery_ids == [(f'{i:02}', slug) for i, slug in enumerate(STYLES, 1)], '图库编号或排序不一致')
+    styles = re.findall(r"\[\s*'(\d{2})',\s*'([a-z-]+)',\s*'([^']+)',\s*'([^']+)'", js)
+    check([(n, slug) for n, slug, _, _ in styles] == [(f'{i:02}', slug) for i, slug in enumerate(STYLES, 1)],
+          '图库编号或排序不一致')
+    index = (ROOT / 'docs/styles.md').read_text(encoding='utf8')
+    examples = (ROOT / 'docs/examples.md').read_text(encoding='utf8')
+    examples = examples.partition('## 42 套风格怎么用\n')[2]
+    links = re.findall(r'^\| \[(\d{2} [^\]]+)\]\(https://wildaxiang\.github\.io/wild-designer/#([a-z-]+)\) \|', examples, re.M)
+    check(links == [(f'{n} {zh}', slug) for n, slug, zh, _ in styles], '使用示例编号、名称或详情链接与图库不符')
+    sections = re.split(r'^### ', index, flags=re.M)[1:]
+    check(len(sections) == len(STYLES), '作品索引条目数不符')
+    blocks = re.split(r"\[\s*'\d{2}',", js.split('const scenes =')[0])[1:]
+    check(len(blocks) == len(STYLES), '图库案例数不符')
+    for i, block in enumerate(blocks, 1):
+        for field in ('brand', 'cover', 'topic', 'idea', 'opinion', 'process'):
+            check(re.search(rf"\b{field}:\s*'[^']+'", block), f'{i:02} 缺少案例字段：{field}')
     matched = re.findall(r"'([a-z-]+)'", re.search(r'const matched = new Set\(\[(.*?)\]', js)[1])
     partial = {}
     block = js.split('const gradedScenes = {', 1)[1].split('};', 1)[0]
@@ -134,19 +166,28 @@ def audit():
         check(set(partial[slug]) <= set(SCENES), f'局部校色场景错误：{slug}')
     check((set(matched) | set(partial)) <= set(STYLES), '校色版风格名错误')
     check(not set(matched).intersection(partial), '整套和局部校色不得重复登记')
-    for n, slug in enumerate(STYLES, 1):
+    for (n, slug, zh, en), section in zip(styles, sections):
         style = SKILL / 'styles' / slug
         spec = (style / 'STYLE.md').read_text(encoding='utf8')
-        check(f'styles/{slug}/STYLE.md' in entry and f'| {n:02} |' in entry, f'入口与图库不一致：{slug}')
-        check(spec.startswith(f'# {n:02} · ') and '检查与修正' in spec and '换题配方' in spec, f'风格卡不完整：{slug}')
+        route = f'styles/{slug}/STYLE.md'
+        check(f'| {n} | [{zh} {en}]({route}) |' in entry, f'入口与图库不一致：{slug}')
+        check(spec.startswith(f'# {n} · {zh} / {en}\n') and '检查与修正' in spec and '应用示例' in spec,
+              f'风格卡不一致：{slug}')
+        heading = f'[{n} {zh} · {en}](../skills/wild-designer/{route}) · [查看套图](https://wildaxiang.github.io/wild-designer/#{slug})'
+        check(section.startswith(heading), f'作品索引标题或链接不符：{slug}')
+        pictures = re.findall(r'\]\(\.\./showcase/assets/([^)]*)\)', section.split('\n## ')[0])
+        expected = []
         check(dimensions(style/'sample.jpg')[0] >= 500, f'校准图过小：{slug}')
         for scene in SCENES:
             path = WEB / 'assets' / slug / (scene + ('.jpg' if scene == 'avatar' else '.webp'))
+            selected = path
             if slug in matched or scene in partial.get(slug, ()):
+                selected = path.parent / 'matched' / (scene + '.webp')
                 for key in ([scene, scene + '-display'] if scene in ('opinion', 'process') else [scene]):
                     source = path if key == scene else path.with_name(key + '.webp')
                     corrected = path.parent / 'matched' / (key + '.webp')
                     check(dimensions(corrected) == dimensions(source), f'校色版尺寸变化：{corrected}')
+            expected.append(selected.relative_to(WEB / 'assets').as_posix())
             w, h = dimensions(path)
             ratio = {'avatar': 1, 'cover': 2.35, 'wordless': 2.5, 'banner': 3}.get(scene)
             check(w >= (960 if scene == 'avatar' else 1440), f'宽度不足：{path}')
@@ -158,6 +199,7 @@ def audit():
                     continue
                 dw, dh = dimensions(display)
                 check(abs(dw/dh - 16/9) < .005, f'正文预览须为 16:9：{display} {dw}×{dh}')
+        check(pictures == expected, f'索引六张图片与图库版本或顺序不符：{slug}')
     Page(WEB / 'index.html')
     Page(WEB / 'wild-sketch/index.html')
     for leaf in ('cover-x.png', 'cover-letter.png', 'wild-sketch-views-01-hd.png', 'wild-sketch-faces-01-hd.png'):
@@ -169,7 +211,7 @@ def audit():
     check({d.name for d in (SKILL/'styles').iterdir() if d.is_dir()} == set(STYLES), '风格目录与清单不一致')
     if errors:
         sys.exit('\n'.join(errors))
-    print(f'通过：{size_count} 条平台规格、Skill 自包含链接、{len(STYLES)} 张风格卡、{len(STYLES)*len(SCENES)} 张场景图、双语总览与迁移图、2 个本地页面与文档路径。')
+    print(f'通过：{size_count} 条平台规格、Skill 自包含链接、{len(STYLES)} 张风格卡、{len(STYLES)*len(SCENES)} 张场景图、双语总览与迁移图、2 个本地页面、文档路径与标题锚点、使用示例与索引图片路由。')
 
 
 if __name__ == '__main__':
