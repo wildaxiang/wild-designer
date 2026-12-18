@@ -755,7 +755,10 @@ function listing() {
   document.title = galleryTitle;
   work.innerHTML = `<section class="intro">
     <div><small>野生设计师　/　${styles.length} 套视觉风格</small><h1>找到你的视觉风格。</h1>
-    <p>从头像到文章配图，选一种喜欢的风格，让 AI 帮你延续。</p><p class="hint" id="browse-tip"></p></div>
+      <p>从一个想法、一段文字或一张参考图开始。</p>
+      <p class="hint" id="browse-tip"></p>
+      <p class="reference-tip">复制指令：<button data-reference>参考图文与海报</button>　<button data-listing>规划商品套图</button></p>
+    </div>
     <div class="samples" aria-label="风格示例">${['32','09','42','37'].map(id => styles.find(s => s.id === id)).filter(Boolean).map(s => `<a href="#${s.slug}" aria-label="打开${s.name}"><img loading="lazy" decoding="async" src="${image(s,'avatar')}" alt="${s.name}"></a>`).join('')}</div>
   </section>
   <div class="browse-bar">
@@ -774,9 +777,14 @@ function listing() {
   <aside class="custom" aria-labelledby="custom-title">
     <div>
       <h2 id="custom-title">你的风格，不止这 ${styles.length} 种。</h2>
-      <p>把参考图和指令一起发给 AI 助手，告诉它想保留的形象、配色或笔触。</p>
+      <p>把喜欢的图文或海报发给 AI，结合你的内容重新设计与排版。</p>
     </div>
-    <button id="reference" class="solid">复制参考图指令</button>
+    <button id="reference" data-reference class="solid">复制参考设计指令</button>
+    <div>
+      <h2>想为自己的商品设计一套图片？</h2>
+      <p>提供实拍和卖点，让 AI 分析参考商品页（Listing），结合你的商品特点规划整套图片。</p>
+    </div>
+    <button data-listing class="solid">复制商品套图指令</button>
   </aside>`;
   $('#search').value = preferences.query;
   populate();
@@ -785,7 +793,7 @@ function populate() {
   const gallery = $('.gallery');
   gallery.dataset.scene = scene;
   $('#browse-tip').textContent = scene === 'set'
-    ? '小象只是示例。你可以换成自己的角色、主题或品牌。'
+    ? '小象只是示例，主角可以是你、你的品牌或你的产品。'
     : '点击图片看大图，点击风格名查看整套设计。';
   const items = results();
   const filtered = Object.values(preferences).some(Boolean);
@@ -990,8 +998,12 @@ viewer.addEventListener('close', () => {
 });
 work.addEventListener('click', (e) => {
   const b = e.target.closest('button');
-  if (b?.id === 'reference') {
-    return writeCopy('用 wild-designer 分析我提供的参考图，区分形象、风格和构图。按我的用途给方案，先不出图。',
+  if (b?.hasAttribute('data-listing')) {
+    return writeCopy('用 wild-designer 分析参考 Listing 的整套图片：每张回答了买家的什么问题？哪些做法适合我的商品？以本次实拍和已确认的卖点为准，逐张建议展示重点、构图和还需补充的素材。不照搬竞品，不默认沿用上一款的风格。先给方案，不出图。',
+      '已复制。请发给 AI 助手，附上商品实拍、已确认的卖点和参考商品页截图。', b);
+  }
+  if (b?.hasAttribute('data-reference')) {
+    return writeCopy('用 wild-designer 分析我提供的参考图，区分主体形象和视觉风格，看看配色、构图和排版有哪些值得借鉴。结合我的内容和用途给出原创方案，先不出图。',
       '已复制。粘贴给 AI，附上可使用的图片，说明用途和想保留的部分。', b);
   }
   if (b?.id === 'reset' || b?.id === 'clear') {

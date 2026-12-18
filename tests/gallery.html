@@ -37,6 +37,16 @@ async function run() {
   check($('#reset').hidden, '默认不显示清空筛选');
   check(d.querySelectorAll('.suite .frame').length === 6 * all, '六图齐全');
   check($('#matches').textContent === `共 ${all} 套风格`, '整套数量');
+  $('.intro [data-reference]').click(); await tick();
+  const referencePrompt = copied;
+  check(referencePrompt.includes('参考图') && referencePrompt.includes('先不出图'), '首页参考图指令');
+  copied = ''; $('#reference').click(); await tick();
+  check(copied === referencePrompt && !w.location.hash, '首尾参考图指令一致且不跳转');
+  $('.intro [data-listing]').click(); await tick();
+  const listingPrompt = copied;
+  check(listingPrompt.includes('Listing') && listingPrompt.includes('买家') && listingPrompt.includes('不出图'), '商品套图规划');
+  copied = ''; $('.custom [data-listing]').click(); await tick();
+  check(copied === listingPrompt && !w.location.hash, '首尾商品套图指令一致');
   $('#how').click(); $('#installSkill').click(); await tick();
   check(!$('#help').open && copied.includes('不要覆盖'), '安装指令');
   $('.copy').click(); await tick();
