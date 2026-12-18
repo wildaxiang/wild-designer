@@ -357,6 +357,11 @@ figcaption {
 .finish p {
   font-size: 14px;
 }
+#detailHelp {
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .toolbar {
   padding: 8px 16px;
 }

@@ -1,23 +1,32 @@
 <h1 align="center">Wild Designer</h1>
 
-<p align="center"><strong>Your personal AI designer</strong></p>
+<p align="center"><strong>An AI designer that gets your style</strong></p>
 
 <p align="center">
   <a href="https://github.com/wildaxiang/wild-designer"><img src="docs/badges/star.svg" alt="Star on GitHub"></a>
-  <a href="LICENSE"><img src="docs/badges/license.svg" alt="Code and text: MIT"></a>
+  <a href="https://github.com/wildaxiang/wild-designer/releases/latest"><img src="https://img.shields.io/github/v/release/wildaxiang/wild-designer?style=flat-square&amp;label=release&amp;color=2563eb" alt="Latest release"></a>
   <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="42 styles"></a>
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="Code and text: MIT"></a>
 </p>
 
-<p align="center">An AI design skill for creators.<br>Build a recognizable style from your avatar to your article illustrations.</p>
+<p align="center">An AI design skill for creators.<br>Choose a look you love and carry it across avatars, covers, and article illustrations.</p>
 
 <p align="center"><a href="https://wildaxiang.github.io/wild-designer/">Live gallery</a>　·　<a href="#quick-start">Quick start</a>　·　<a href="#examples">Examples</a>　·　<a href="README.md">简体中文</a></p>
 
 ## Quick start
 
-**1. Ask your AI assistant to install the skill.** Send this once:
+**1. Install Wild Designer.** We recommend asking your AI assistant to install it. If it supports skills, send it this prompt:
 
 ```text
-Read https://github.com/wildaxiang/wild-designer and install the entire skills/wild-designer directory. Do not overwrite an existing version. Check separately whether the skill loads and whether this environment supports local profiles. Do not read or write my profiles during these checks.
+Please install the entire skills/wild-designer directory from https://github.com/wildaxiang/wild-designer.
+If it's already installed, don't overwrite it. Ask me before upgrading.
+Check separately whether the skill loads and whether this environment supports local profiles. Don't read or write my profiles during these checks.
+```
+
+Prefer the terminal? Run this [skills.sh](https://www.skills.sh/wildaxiang/wild-designer/wild-designer) command from your project folder, then choose the installation scope and agents when prompted:
+
+```bash
+npx skills add wildaxiang/wild-designer
 ```
 
 **2. Describe what you want.** You can start designing even without local profiles.

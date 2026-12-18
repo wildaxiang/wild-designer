@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="从 42 套视觉风格中挑选适合你的头像、主页横幅、文章封面和插画。复制设计指令，让加载了 Wild Designer 的 AI 助手按你的主题设计。"
+      content="野生设计师 Wild Designer 是为创作者打造的 AI 设计 Skill。浏览 42 套视觉风格，挑选头像、主页横幅、文章封面或插画，复制指令，让 AI 延续你喜欢的风格。"
     />
     <meta name="theme-color" content="#fffefa" />
-    <title>Wild Designer · 风格册</title>
+    <title>野生设计师 Wild Designer · 42 套 AI 视觉风格</title>
     <link rel="icon" href="assets/wild-sketch/avatar.jpg" />
     <link rel="stylesheet" href="styles.css" />
     <script src="discovery.js" defer></script>
@@ -55,17 +55,19 @@
       <textarea readonly aria-label="复制内容"></textarea><button class="solid" data-close>关闭</button>
     </dialog>
     <dialog id="help" class="sheet" aria-labelledby="helpTitle">
-      <div class="line"><h2 id="helpTitle">怎么用？</h2><button data-close autofocus>关闭</button></div>
+      <div class="line"><h2 id="helpTitle">快速上手</h2><button data-close autofocus>关闭</button></div>
+      <h3>第一次使用？让 AI 帮你安装</h3>
+      <p>浏览风格册无需安装。准备开始设计时，把安装指令发给支持安装 Skill 的 AI 助手。</p>
+      <div class="use"><button class="copy" id="installSkill">复制安装指令</button><a href="https://github.com/wildaxiang/wild-designer#快速开始" target="_blank" rel="noopener noreferrer">查看使用指南 →</a></div>
+      <h3>已安装？三步开始设计</h3>
       <ol>
-        <li><strong>先选风格。</strong>浏览无需安装。点击套图看完整案例，或按用途比较单张作品。</li>
-        <li><strong>复制设计指令。</strong>选「复制整套指令」，或只复制头像、封面等单张作品的指令。</li>
-        <li><strong>补充你的需求。</strong>把指令和主题一起发给已加载 Wild Designer 的 AI 助手。比如：</li>
+        <li><strong>选风格。</strong>浏览完整套图，或按用途比较单张作品。</li>
+        <li><strong>复制指令。</strong>选整套风格，或只选头像、封面等单张作品。</li>
+        <li><strong>说需求。</strong>把指令发给助手，再补充你的主题。比如：</li>
       </ol>
       <blockquote>我写读书笔记，想用黑猫做主角。请先给我头像和主页横幅的设计方案，暂时不出图。</blockquote>
-      <h3>第一次使用？</h3>
-      <p>把安装指令发给支持 Skill 的助手。确认加载成功后，就可以发设计需求。</p>
-      <div class="use"><button class="copy" id="installSkill">复制安装指令</button><a href="https://github.com/wildaxiang/wild-designer#快速开始" target="_blank" rel="noopener noreferrer">查看使用指南 →</a></div>
-      <p><strong>下次想沿用？</strong> 定稿后对助手说「把这版保存为当前项目的默认风格」。如果助手支持本地档案并确认保存成功，下次在同一项目直接说新需求即可。风格册本身不保存设计。</p>
+      <h3>下次还想用这个风格？</h3>
+      <p>定稿后对助手说「把这版保存为当前项目的默认风格」。如果助手支持本地视觉档案并确认保存成功，下次在同一设备、同一项目目录里直接说新需求即可。风格册本身不保存设计。</p>
       <p class="hint">本页只复制文字，不上传或生成图片。需要出图时，告诉助手发布位置，有指定尺寸再补充。先确认素材权限、传输范围和费用。</p>
     </dialog>
   </body>

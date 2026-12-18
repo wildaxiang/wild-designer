@@ -120,7 +120,7 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 
 用深色接缝托住大块透光玻璃，适合文化、音乐与艺术专栏。
 
-[头像 Avatar](../showcase/assets/stained-glass/avatar.jpg) · [横幅 Banner](../showcase/assets/stained-glass/banner.webp) · [封面 Cover](../showcase/assets/stained-glass/cover.webp) · [无字 Wordless](../showcase/assets/stained-glass/wordless.webp) · [观点 Idea](../showcase/assets/stained-glass/opinion.webp) · [流程 Steps](../showcase/assets/stained-glass/process.webp)
+[头像 Avatar](../showcase/assets/stained-glass/matched/avatar.webp) · [横幅 Banner](../showcase/assets/stained-glass/banner.webp) · [封面 Cover](../showcase/assets/stained-glass/cover.webp) · [无字 Wordless](../showcase/assets/stained-glass/wordless.webp) · [观点 Idea](../showcase/assets/stained-glass/opinion.webp) · [流程 Steps](../showcase/assets/stained-glass/process.webp)
 
 ### [17 布绣 · Thread Notes](../skills/wild-designer/styles/thread-notes/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#thread-notes)
 

@@ -105,11 +105,17 @@ async function run() {
   set('mood','温暖');const filtered = count(), before=w.location.hash;
   const next = d.querySelectorAll('.entry')[1].dataset.slug;
   await navigate(()=>$('.entry').click());
+  const detailHelp = $('#detailHelp');
+  detailHelp.focus(); detailHelp.click();
+  check($('#help').open && $('#installSkill'), '详情页打开安装引导');
+  $('#help [data-close]').click(); await tick();
+  check(!$('#help').open && d.activeElement === detailHelp, '关闭后焦点回到详情入口');
   $('[data-scene="xArticle"]').click();await tick();check(copied.includes('X 长文无字'),'X 长文');
   await navigate(()=>$('.steps div a:last-child').click());
   check(w.location.hash.startsWith('#'+next+'?'),'筛选内翻页');
   await navigate(()=>$('.steps a').click());
   check(count() === filtered && before === w.location.hash,'返回筛选');
+  check(d.title.includes(`${all} 套 AI 视觉风格`), '返回列表恢复首页标题');
   $('#reset').click();
   frame.width=320;
   for (const hash of links) {

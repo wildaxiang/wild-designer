@@ -1,26 +1,35 @@
 <h1 align="center">Wild Designer</h1>
 
-<p align="center"><strong>野生设计师 · 你的专属 AI 设计师</strong></p>
+<p align="center"><strong>野生设计师 · 懂你风格的 AI 设计师</strong></p>
 
 <p align="center">
   <a href="https://github.com/wildaxiang/wild-designer"><img src="docs/badges/star.svg" alt="Star on GitHub"></a>
-  <a href="LICENSE"><img src="docs/badges/license.svg" alt="Code and text: MIT"></a>
-  <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="42 styles"></a>
+  <a href="https://github.com/wildaxiang/wild-designer/releases/latest"><img src="https://img.shields.io/github/v/release/wildaxiang/wild-designer?style=flat-square&amp;label=release&amp;color=2563eb" alt="最新正式版"></a>
+  <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="42 套视觉风格"></a>
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="代码与文字：MIT"></a>
 </p>
 
 <p align="center">
   为创作者打造的 AI 设计 Skill<br>
-  从头像到文章配图，打造一眼就能认出的个人风格。
+  从头像、封面到文章配图，选出喜欢的风格，让 AI 在下一次创作时沿用。
 </p>
 
 <p align="center"><a href="https://wildaxiang.github.io/wild-designer/">在线风格册</a>　·　<a href="#快速开始">快速开始</a>　·　<a href="#使用示例">使用示例</a>　·　<a href="README.en.md">English</a></p>
 
 ## 快速开始
 
-**1. 让 AI 安装。** 首次使用时，把这句话发给 AI 助手：
+**1. 安装 Wild Designer。** 推荐让 AI 安装。复制下面的指令，发给支持安装 Skill 的 AI 助手：
 
 ```text
-请阅读 https://github.com/wildaxiang/wild-designer，安装完整的 skills/wild-designer 目录。不要覆盖已有版本。请分别确认 Skill 能否加载、当前环境是否支持本地视觉档案。检查时不要读写我的档案。
+请从 https://github.com/wildaxiang/wild-designer 安装完整的 skills/wild-designer 目录。
+如果已安装，不要覆盖，先问我是否升级。
+请分别检查 Skill 能否加载、当前环境是否支持本地视觉档案。检查时不要读写我的档案。
+```
+
+习惯用终端？也可以在项目目录里通过 [skills.sh](https://www.skills.sh/wildaxiang/wild-designer/wild-designer) 安装，按提示选择安装范围和 AI 助手：
+
+```bash
+npx skills add wildaxiang/wild-designer
 ```
 
 **2. 直接说需求。** 即使助手不支持本地档案，也能先做设计。

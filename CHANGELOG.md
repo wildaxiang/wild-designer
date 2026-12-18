@@ -1,5 +1,12 @@
 # 更新记录
 
+## 未发布
+
+- 更新 05「温暖绘本」、16「彩窗」、34「商业字阶」和 42「油棒厚彩」的头像，让背景与各自套图更协调。三款小象头像在圆形预览中都能看到完整的鼻尖。
+
+- 在风格详情页就能打开「快速上手」，先复制安装指令，再查看设计示例和保存风格的方法。关闭后可继续浏览当前风格。
+- 中英文 README 新增 [skills.sh](https://www.skills.sh/wildaxiang/wild-designer/wild-designer) 命令行安装方式和最新正式版入口。默认仍推荐让 AI 从 GitHub 安装完整的 Skill 目录，已有安装时先确认是否升级。
+
 ## 2026-12-18 · v1.0.0
 
 首个正式版提供[独立安装包与 SHA256 校验文件](https://github.com/wildaxiang/wild-designer/releases/tag/v1.0.0)。下载 `wild-designer-v1.0.0.zip`，解压后安装完整的 `wild-designer/` 目录，无需下载整个仓库。也可从 Git 工作区[自行打包](docs/testing.md#独立安装包与-release-草稿)。

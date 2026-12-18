@@ -714,6 +714,7 @@ const gradedScenes = {
   'iso-city': ['wordless', 'opinion', 'process'],
   'cyanotype': ['opinion', 'process'],
   'porcelain': ['wordless', 'opinion', 'process'],
+  'stained-glass': ['avatar'],
   'commercial-type': ['avatar'],
   'oil-pastel': ['avatar'],
 };
@@ -749,11 +750,12 @@ function route(slug = 'gallery') {
   for (const [key, value] of Object.entries(preferences)) if (value) params.set(key, value);
   return `#${slug}${params.toString() ? '?' + params.toString() : ''}`;
 }
+const galleryTitle = document.title;
 function listing() {
-  document.title = 'Wild Designer · 风格册';
+  document.title = galleryTitle;
   work.innerHTML = `<section class="intro">
     <div><small>野生设计师　/　${styles.length} 套视觉风格</small><h1>找到你的视觉风格。</h1>
-    <p>从头像到文章配图，打造一眼就能认出的个人风格。</p><p class="hint" id="browse-tip"></p></div>
+    <p>从头像到文章配图，选一种喜欢的风格，让 AI 帮你延续。</p><p class="hint" id="browse-tip"></p></div>
     <div class="samples" aria-label="风格示例">${['32','09','42','37'].map(id => styles.find(s => s.id === id)).filter(Boolean).map(s => `<a href="#${s.slug}" aria-label="打开${s.name}"><img loading="lazy" decoding="async" src="${image(s,'avatar')}" alt="${s.name}"></a>`).join('')}</div>
   </section>
   <div class="browse-bar">
@@ -849,7 +851,11 @@ function show(s) {
   <section class="split"><div><small>02　文章封面 · 约 2.35:1</small><h2>${example.cover}</h2><p>${example.topic}</p><p>${example.idea}</p>${action(s, 'cover', '复制封面指令')}</div>${art(s, 'cover', example.cover)}</section>
   <section class="split"><div><small>03　X 长文封面 · 5:2</small><h2>不加文字，也能表达主题。</h2><p>${s.metaphor}</p>${action(s, 'xArticle', '复制 X 长文无字封面指令')}</div>${art(s, 'wordless', s.metaphor)}</section>
   <section class="body-art"><div class="line"><h2>正文插画</h2>${action(s, 'article', '复制文章配图指令')}</div><div class="pair"><figure>${art(s, 'opinion', example.opinion)}<figcaption>观点插画　／　${example.opinion}</figcaption>${action(s, 'opinion', '复制观点插画指令')}</figure><figure>${art(s, 'process', example.process)}<figcaption>步骤插画　／　${example.process}</figcaption>${action(s, 'process', '复制步骤插画指令')}</figure></div></section>${extra}
-  <section class="finish" style="--tint:${s.tint}"><h2>想把「${s.name}」用在哪儿？</h2><p>选择用途复制指令，再把指令和你的主题一起发给已加载 Wild Designer 的 AI 助手。</p><div class="use">${action(s, 'set', '整套风格')}${action(s, 'avatar', '头像')}${action(s, 'banner', '主页横幅')}${action(s, 'cover', '文章封面')}${action(s, 'wordless', '无字封面')}${action(s, 'article', '正文插画')}</div></section>${steps}`;
+  <section class="finish" style="--tint:${s.tint}"><h2>想把「${s.name}」用在哪儿？</h2><p>选择用途，复制指令，再告诉 AI 你想设计什么。</p>
+    <div class="use">${action(s, 'set', '整套风格')}${action(s, 'avatar', '头像')}${action(s, 'banner', '主页横幅')}${action(s, 'cover', '文章封面')}${action(s, 'wordless', '无字封面')}${action(s, 'article', '正文插画')}</div>
+    <p>第一次使用？<button id="detailHelp" aria-haspopup="dialog">查看快速上手 →</button></p>
+  </section>${steps}`;
+  $('#detailHelp').onclick = openHelp;
 }
 function render() {
   const previous = detail;
@@ -1063,10 +1069,15 @@ $('#viewer').onkeydown = (e) => {
   }
 };
 zoom.onclick = full.onclick = () => magnify(!pane.classList.contains('large'));
-$('#how').onclick = () => $('#help').showModal();
+function openHelp() {
+  $('#help').showModal();
+}
+$('#how').onclick = openHelp;
 $('#installSkill').onclick = (event) => {
   $('#help').close();
-  writeCopy(`请阅读 https://github.com/wildaxiang/wild-designer，安装完整的 skills/wild-designer 目录。不要覆盖已有版本。请分别确认 Skill 能否加载、当前环境是否支持本地视觉档案。检查时不要读写我的档案。`, '已复制安装指令。请发给支持安装 Skill 的助手，查看安装和档案检查结果。', event.currentTarget);
+  writeCopy(`请从 https://github.com/wildaxiang/wild-designer 安装完整的 skills/wild-designer 目录。
+如果已安装，不要覆盖，先问我是否升级。
+请分别检查 Skill 能否加载、当前环境是否支持本地视觉档案。检查时不要读写我的档案。`, '已复制安装指令。请发给支持安装 Skill 的助手，查看安装和档案检查结果。', event.currentTarget);
 };
 $('#top').onclick = () => {
   scrollTo(0, 0);
