@@ -42,7 +42,8 @@ Found a style you like? **Star** this repository to find it again when you start
 
 ```text
 Please install the entire skills/wild-designer directory from https://github.com/wildaxiang/wild-designer.
-If it's already installed, don't overwrite it. Ask me before upgrading.
+Use the scope I specify. Otherwise, default to a project-level install when there is a clear project, and tell me the target path before installing. If there is no clear project or the host doesn't support project-level installation, ask me first; don't install globally by default.
+Check for existing project-level and global versions first. If either exists, report its location and ask how to proceed. Don't overwrite, delete, or automatically install a duplicate.
 Check separately whether the skill loads and whether this environment supports local profiles. Don't read or write my profiles during these checks.
 ```
 
