@@ -6,7 +6,9 @@
 
 默认按六张套图浏览，点套图进入详情；在详情或单图分类中点图放大。复制套图指令可先要整体方案，也可以只复制一种用途的指令。
 
-每套按头像、横幅、封面、无字封面、观点和流程排列。编号与风格册一致。点击名称查看风格规范，点击用途查看大图。
+点击名称查看风格规范，点击用途查看大图。编号与风格册一致。
+
+**已有自己的风格？** 可以直接[沿用已保存的设计](examples.md#新对话继续上次的设计)。复制另一套风格的指令只影响这次设计，不会更改默认设置。
 
 Each entry links to the style notes and six full-size examples. Open the [live gallery](https://wildaxiang.github.io/wild-designer/) to browse sets, inspect individual images, or copy a design brief. [Get started](../README.en.md#quick-start).
 

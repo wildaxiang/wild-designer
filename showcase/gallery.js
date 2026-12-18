@@ -749,7 +749,7 @@ function listing() {
   work.innerHTML = `<section class="intro">
     <div><small>野生设计师　/　${styles.length} 套视觉风格</small><h1>找到你的视觉风格。</h1>
     <p>从头像到文章配图，打造一眼就能认出的个人风格。</p><p class="hint" id="browse-tip"></p></div>
-    <div class="samples" aria-label="风格示例">${['01','06','13','03'].map(id => styles.find(s => s.id === id)).filter(Boolean).map(s => `<a href="#${s.slug}" aria-label="打开${s.name}"><img loading="lazy" decoding="async" src="${image(s,'avatar')}" alt="${s.name}"></a>`).join('')}</div>
+    <div class="samples" aria-label="风格示例">${['32','09','42','37'].map(id => styles.find(s => s.id === id)).filter(Boolean).map(s => `<a href="#${s.slug}" aria-label="打开${s.name}"><img loading="lazy" decoding="async" src="${image(s,'avatar')}" alt="${s.name}"></a>`).join('')}</div>
   </section>
   <div class="browse-bar">
     <div class="filters" role="group" aria-label="按用途浏览">${categories.map(k => `<button data-filter="${k}" aria-pressed="${k === scene}">${scenes[k][0]}</button>`).join('')}</div>
@@ -1055,7 +1055,7 @@ zoom.onclick = full.onclick = () => magnify(!pane.classList.contains('large'));
 $('#how').onclick = () => $('#help').showModal();
 $('#installSkill').onclick = (event) => {
   $('#help').close();
-  writeCopy(`请阅读 https://github.com/wildaxiang/wild-designer，把 Wild Designer Skill 安装到本地。不要覆盖已有版本，安装后确认能否使用。`, '已复制安装指令。请发给能安装工具的 AI 助手，等它确认安装成功。', event.currentTarget);
+  writeCopy(`请阅读 https://github.com/wildaxiang/wild-designer，安装完整的 skills/wild-designer 目录。不要覆盖已有版本。请分别确认 Skill 能否加载、当前环境是否支持本地视觉档案。检查时不要读写我的档案。`, '已复制安装指令。请发给支持安装 Skill 的助手，查看安装和档案检查结果。', event.currentTarget);
 };
 $('#top').onclick = () => {
   scrollTo(0, 0);

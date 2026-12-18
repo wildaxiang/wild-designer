@@ -94,10 +94,12 @@ footer {
   font-size: 14px;
 }
 .brand {
-  font-weight: 700;
-  letter-spacing: -0.025em;
+  font: 700 clamp(20px, 4vw, 28px)/1 Georgia, serif;
+  letter-spacing: -0.045em;
 }
-.brand em,
+.brand em {
+  color: var(--accent);
+}
 .title span {
   color: var(--accent);
   font:
@@ -105,14 +107,14 @@ footer {
     serif;
   margin-right: 10px;
 }
-.brand em {
-  font-size: 31px;
+.bar nav {
+  gap: clamp(16px, 3vw, 32px);
+  font-weight: 500;
 }
-nav a,
-nav button {
-  min-width: 44px;
+.repo-link {
+  gap: 4px;
+  color: var(--muted);
 }
-.repo-link span { display: none; }
 .support {
   display: flex;
   flex-wrap: wrap;
@@ -126,8 +128,7 @@ nav button {
 .support h2 { font-size: clamp(22px, 3vw, 30px); }
 .support p { margin-top: 8px; color: var(--muted); }
 @media (max-width: 560px) {
-  .bar .gallery-home, .repo-link img { display: none; }
-  .repo-link span { display: inline; }
+  .bar { gap: 8px; font-size: 13px; }
 }
 footer.wrap {
   margin: 38px auto 18px;
@@ -170,15 +171,13 @@ small {
 }
 .copy,
 .solid,
-#how,
 .more {
   font-weight: 550;
   border-radius: 8px;
   padding: 0 14px;
   font-size: 15px;
 }
-.solid,
-#how {
+.solid {
   background: var(--ink);
   color: var(--bg);
 }
@@ -470,7 +469,6 @@ textarea {
   }
   button.copy:hover,
   .solid:hover,
-  #how:hover,
   .more:hover {
     color: white;
     background: var(--accent);
@@ -574,12 +572,6 @@ textarea {
   .line h2 {
     font-size: 23px;
   }
-  nav {
-    gap: 9px;
-  }
-  #how {
-    padding: 0 10px;
-  }
   footer span {
     width: 100%;
   }
@@ -632,11 +624,10 @@ textarea {
     gap: 4px;
   }
   .brand {
-    font-size: 13px;
+    font-size: 18px;
   }
-  .brand em {
-    margin-right: 4px;
-    font-size: 22px;
+  .bar nav {
+    gap: 12px;
   }
   .hero h1 {
     font-size: 28px;

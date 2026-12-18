@@ -143,6 +143,9 @@ def audit():
         if SKILL in doc.parents:
             check(not any(k in text for k in ('野生阿象', '/Users/', '/Volumes/', 'output/')), f'通用规范包含案例或本地路径：{doc}')
     js = (WEB / 'gallery.js').read_text(encoding='utf8')
+    readme = (ROOT / 'README.md').read_text(encoding='utf8')
+    install = re.search(r'```text\n([^`]+)\n```', readme)
+    check(install and f'writeCopy(`{install[1]}`' in js, '风格册复制的安装指令与中文 README 不一致')
     styles = re.findall(r"\[\s*'(\d{2})',\s*'([a-z-]+)',\s*'([^']+)',\s*'([^']+)'", js)
     check([(n, slug) for n, slug, _, _ in styles] == [(f'{i:02}', slug) for i, slug in enumerate(STYLES, 1)],
           '图库编号或排序不一致')

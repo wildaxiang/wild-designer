@@ -17,18 +17,18 @@
 **1. Ask your AI assistant to install the skill.** Send this once:
 
 ```text
-Read https://github.com/wildaxiang/wild-designer and install the Wild Designer skill locally. Keep any existing version and verify that the skill loads.
+Read https://github.com/wildaxiang/wild-designer and install the entire skills/wild-designer directory. Do not overwrite an existing version. Check separately whether the skill loads and whether this environment supports local profiles. Do not read or write my profiles during these checks.
 ```
 
-**2. Once it’s ready, describe what you want.** For example:
+**2. Describe what you want.** You can start designing even without local profiles.
 
-> Use 06 Clay World to design a cat avatar and a profile banner. Keep it friendly but not too childish.
+> Use 06 Clay World to design a cat avatar and a banner for my reading column, Slow Reads. Keep it friendly but not too childish.
 
-**3. Keep a design you like (optional).**
+**3. Save a default style (optional).** This requires support for local profiles.
 
 > Save this as the default style for Slow Reads in this project.
 
-Once saved, start a new chat in the same project and ask for a cover for *A Bookshop in the Rain*. Add “use a dark background just this time” to leave your defaults unchanged.
+After the assistant confirms the save, start a new chat on the same device in the same project folder and ask for a cover for *A Bookshop in the Rain*. Add “use a dark background just this time” to leave your defaults unchanged.
 
 ## 42 visual styles
 
@@ -61,11 +61,11 @@ Found a style you like? **Star** this repository to find it again when you start
 
 **Do I have to use the elephant?** No. Bring your own photo, character, or brand, or use just type and objects, as in [this reading column](showcase/wild-sketch/fold-cover-hd.png) and [34 Commercial Type](https://wildaxiang.github.io/wild-designer/#commercial-type).
 
-**Do I need to choose a style again in a new chat?** When the assistant runs the skill in the same local project, it checks for a saved design first. It reuses a single match or asks which brand to use. Installing the skill does not import past chats.
+**Do I need to choose a style again in a new chat?** Usually not. When the assistant runs the skill, it checks the current project first. A single saved brand is used automatically. If there are several, say “Use the style for Slow Reads.” To skip lookup, say “Start from scratch without reading my profiles.”
 
-**Where are designs saved?** [Local profiles](skills/wild-designer/references/profiles.md) live in `~/.wild-designer/`, outside the project. They do not sync across devices. Personal profiles require separate permission for cross-project use. Keep the original artwork: the profile stores only its path and checksum.
+**Does saving a style back up my images?** No. Your approved preferences, such as style and colors, are stored locally in `~/.wild-designer/`, outside the project. For a linked reference image, the profile stores only its path and checksum. Keep the original file. Using a personal profile across projects requires separate permission.
 
-Automatic lookup and saving require Python 3.10+ and local file access. Otherwise, bring your [visual card](skills/wild-designer/templates/visual-card.md) and reference artwork.
+**Why can’t the assistant find my previous design?** Installation doesn’t import past chats. Check that the assistant confirmed the save and that you opened the same project folder. Automatic lookup and saving require Python 3.10+ and local file access. If you move the project, switch devices or can’t run scripts, ask the original assistant for a [visual card](skills/wild-designer/templates/visual-card.md) and bring it along with any reference images you need.
 
 ## Get involved
 
