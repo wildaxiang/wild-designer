@@ -286,7 +286,8 @@ small {
 }
 .profile {
   position: relative;
-  margin: -4% 0 0 3%;
+  /* 横幅左下也可能有主体，头像不叠在作品上。 */
+  margin: 12px 0 0 3%;
   align-items: flex-end;
 }
 .profile img {

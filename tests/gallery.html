@@ -48,7 +48,7 @@ async function run() {
   copied = ''; $('.custom [data-listing]').click(); await tick();
   check(copied === listingPrompt && !w.location.hash, '首尾商品套图指令一致');
   $('#how').click(); $('#installSkill').click(); await tick();
-  check(!$('#help').open && copied.includes('不要覆盖'), '安装指令');
+  check(!$('#help').open && copied.includes('默认项目级') && copied.includes('不覆盖、不删除'), '安装指令');
   $('.copy').click(); await tick();
   check($('#status').textContent.includes('整体方案'), '复制后说明下一步');
   check(copied.includes('一套头像') && copied.includes('不出图'), '套图设计指令');
@@ -130,6 +130,7 @@ async function run() {
   frame.width=320;
   for (const hash of links) {
     await navigate(()=>{w.location.hash=hash});
+    check($('.profile img').getBoundingClientRect().top >= $('.hero .banner img').getBoundingClientRect().bottom, hash+' 头像不遮挡横幅');
     check($('.hero p').textContent.length > 15 && $('.finish [data-scene="set"]'), hash+' 选用建议与整套入口');
     check(d.querySelectorAll('.art').length >= 6 && d.documentElement.scrollWidth <= 320, hash+' 详情');
   }

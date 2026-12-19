@@ -341,7 +341,7 @@ const styles = [
       topic: '《一个程序员如何从零开始做自媒体》',
       idea: '一页书只亮起一个点，玻璃的内外轮廓都朝它收束。',
       opinion: '散开的光球，聚成一颗。',
-      process: '收集笔记，挑出一个问题，写下开头。',
+      process: '多束光穿过透镜，聚成一点，再沿书页写出一条亮线。',
     },
   ],
   [
@@ -419,7 +419,7 @@ const styles = [
       brand: '野生阿象',
       cover: '雕出开头',
       topic: '《一个程序员如何从零开始做自媒体》',
-      idea: '一块还没完成的石头，已经露出书页的形状。',
+      idea: '小象用鼻尖掀起第一页，书脊下还留着没凿完的原石。',
       opinion: '一片羽毛从沉重的原石中显出来。',
       process: '收集笔记，挑出一个问题，写下开头。',
     },
@@ -461,7 +461,7 @@ const styles = [
       topic: '《一个程序员如何从零开始做自媒体》',
       idea: '一个顶点被轻轻提起，平面便有了高度。画面是概念示意，不是实测数据。',
       opinion: '从复杂波动里提取一条清楚的波形。',
-      process: '收集笔记，挑出一个问题，写下开头。',
+      process: '铺开网格，提起一个顶点，让波纹向四周扩散。',
     },
   ],
   [
@@ -564,7 +564,7 @@ const styles = [
     '小象坐在巨大的橙色纸飞机上，双脚悬空。', '#d7f5e9',
     { brand: '野生阿象', cover: '按自己的节奏', topic: '《一个程序员如何从零开始做自媒体》',
       idea: '不用腾出双手，鼻尖就能稳稳托住纸飞机。',
-      opinion: '一排紫色飞机里，只有橙色那架朝反方向。', process: '从圆角薄片到单侧折翼，再到完整飞机。' },
+      opinion: '一排紫色飞机里，只有橙色那架朝反方向。', process: '沿对角线压出折痕，掀起一边，再合出两片机翼。' },
   ],
   [
     '33', 'hard-surface-mecha', '硬表面机甲', 'Hard-Surface Mecha',
@@ -604,8 +604,8 @@ const styles = [
     '歪一点也能出发',
     '分享第一次尝试的经历时，歪歪斜斜的蜡笔线条比工整的轮廓更能传达那份兴奋和忐忑。',
     '笔尖走得磕磕绊绊，脚步却很大。把认真赶路的神情画在一只半闭的眼睛里。',
-    '看斜眼和折成直角的长鼻，别让粗线把眼睛填满。',
-    '刚才还是纸上的几笔，转眼就成了鼻尖上的纸飞机。', '#edf3fa',
+    '看下折的大耳、半睁眼和弯成直角的鼻尖，别让粗线把眼睛填满。',
+    '小象停下脚步，鼻尖托着一架纸飞机。', '#edf3fa',
     { brand: '野生阿象', cover: '先画第一笔', topic: '《一个程序员如何从零开始做自媒体》',
       idea: '与其等第一篇写得完美，不如拖着大蜡笔先画一笔。',
       opinion: '短短一支蜡笔，画出一大圈线。', process: '拿起蜡笔，画出三角，变成纸飞机。' },
@@ -731,7 +731,7 @@ const displayImage = (style, key) =>
 const action = (s, k, label = '复制指令') =>
   `<button class="copy" data-style="${s.id}" data-scene="${k}" aria-label="复制${s.name}的${scenes[k][0]}设计指令">${label}</button>`;
 const art = (s, k, alt) =>
-  `<a class="art ${k}" href="${image(s, k)}" aria-haspopup="dialog"><img loading="lazy" decoding="async" src="${displayImage(s, k)}" alt="${alt}"></a>`;
+  `<a class="art ${k}" href="${image(s, k)}" aria-haspopup="dialog"><img loading="${k === 'banner' || k === 'avatar' ? 'eager' : 'lazy'}" decoding="${k === 'banner' || k === 'avatar' ? 'sync' : 'async'}" src="${displayImage(s, k)}" alt="${alt}"></a>`;
 const categories = ['set', 'cover', 'avatar', 'banner', 'wordless', 'opinion', 'process'];
 let scene = 'set';
 let detail;

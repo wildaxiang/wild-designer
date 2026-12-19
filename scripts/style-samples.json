@@ -620,10 +620,10 @@
         },
         "process": {
           "path": "assets/aurora-glass/process.webp",
-          "sha256": "5ef70710cd89f616484799ff88d9cb0030e41734ab93e0ddc6f43e082de86874"
+          "sha256": "67c512bbe909273233f67edbee29f2d8df01a0d136c05a122513572d1e037e1f"
         }
       },
-      "sample": "f5cdc1e52ace09126f246a598f79085c741f4bd22d3c57648fc66d2cb5339341"
+      "sample": "3774798a454f6646f8a0d1696b9d8da39aebe412ce2a8ddfa8e878cadb98d63c"
     },
     "field-journal": {
       "id": "21",
@@ -732,7 +732,7 @@
         },
         "cover": {
           "path": "assets/marble-study/cover.webp",
-          "sha256": "92fc16767365f9aa00f582f230a2a2c9d1c378a8b47a959e37d4911af53a747c"
+          "sha256": "eda09e1a19244e550d8074ada8163e8fcbdb8b50e5a65686281579836340caca"
         },
         "wordless": {
           "path": "assets/marble-study/wordless.webp",
@@ -747,7 +747,7 @@
           "sha256": "ef110985184830eb33543199d586dd7414f16760bda73ada79505b602b815fab"
         }
       },
-      "sample": "9d03f33ae16ce296cff7db53315c92e212b8d96c7544a70cbdb26052d41a0cdd"
+      "sample": "1ac2f691e28c636ceebcd98fbbed13cc64a75afba821e60eee43e951aaa9db1c"
     },
     "folk-garden": {
       "id": "25",
@@ -806,10 +806,10 @@
         },
         "process": {
           "path": "assets/signal-mesh/process.webp",
-          "sha256": "882c19865529739e66f7a62d86a9b77f98ee6798df70024441dd97bab26194a4"
+          "sha256": "2a0b02b7b448b23f391924e8d6eafd4a7de8310c2973d1e874650d20899c28d8"
         }
       },
-      "sample": "1cae0a551fc4caeecd7507f034db50ed4ce029d473fd790ea3907fc330b895be"
+      "sample": "41cd058865c46a4067687fc96825cd8964244e5c5c5a73cf0b79f02116d7da6e"
     },
     "manga-cut": {
       "id": "27",
@@ -856,7 +856,7 @@
         },
         "cover": {
           "path": "assets/porcelain/cover.webp",
-          "sha256": "2e7cc6e3ebc321604f3dbdb29e2c556f86bce10eea48c20fec90d06a05648632"
+          "sha256": "f05551e96bb102e3344648ee78dc4309d0110ca24e796b1a1c52368474b35ba8"
         },
         "wordless": {
           "path": "assets/porcelain/matched/wordless.webp",
@@ -871,7 +871,7 @@
           "sha256": "4f70a7ce47da65d365dfd96723b598075db8b0b87c6947e0deecddbb7de4c36d"
         }
       },
-      "sample": "c3364515805a8b69e301ff7585b771d4a81d06a897d9cbc344c92cb47ad1b05f"
+      "sample": "ccddfe349578ab127de7fff46cc0e9d761e5601b07131990c7fc5325c3a90380"
     },
     "optical-wave": {
       "id": "29",
@@ -914,7 +914,7 @@
         },
         "banner": {
           "path": "assets/after-dark/banner.webp",
-          "sha256": "8305a7c7c0cf60f3e831fddb177ea5846074f8268285839d7f61d025bf6ab3f9"
+          "sha256": "b8228003681e9d29a581a2f64599394ad95ed9e11f3316f55ad83f8b088c35f9"
         },
         "cover": {
           "path": "assets/after-dark/cover.webp",
@@ -933,7 +933,7 @@
           "sha256": "0446af4208c83697e514bc895c63716995540d5f29a2a8ed0d1e5056866b7f1a"
         }
       },
-      "sample": "39385a72a7beac1fb3be8a5715769c0053d99b1286424abd3678fa8251020f11"
+      "sample": "97b692d2be5457565d986e30223bd3f094d979393f4777c28e1fe32e325d334f"
     },
     "modular-miniature": {
       "id": "31",
@@ -992,10 +992,10 @@
         },
         "process": {
           "path": "assets/collectible-character/process.webp",
-          "sha256": "e39d0940da4f31a467941445b41915050a15ab2a8a0d1fce3c4545ca5188f93c"
+          "sha256": "92a812ec41b1939f5bedac68a2e345b8fd58664320bd586bd3042c02faa8ca1f"
         }
       },
-      "sample": "5e9feacfd89a3a4f2fd9eeddd2fbffcc5f5f8a918574626e157bff23e9bceb68"
+      "sample": "f70328c4cd45a4237df1203b224c718c1b2b9abbca377d1c28d419e579537707"
     },
     "hard-surface-mecha": {
       "id": "33",
@@ -1100,15 +1100,15 @@
         },
         "banner": {
           "path": "assets/naive-crayon/banner.webp",
-          "sha256": "e4c58c9cf1b85cdc54460ac076bdaca8d9fbc29b8b37038dd01fe792a6c37e5c"
+          "sha256": "23bb25d5cba31453e0e4ca5a1e8d9bf058b5373c8e6a5b7e5effefe77a1f38fa"
         },
         "cover": {
           "path": "assets/naive-crayon/cover.webp",
-          "sha256": "e2494d4caceb25afda2b5a6db223761decc3a51aa69ed4ddc40eee8ed3f8978a"
+          "sha256": "d58b6c37ca406688999495ac637351b1f4d73f15da54f8a9d3fc63502ea1741d"
         },
         "wordless": {
           "path": "assets/naive-crayon/wordless.webp",
-          "sha256": "325ff7bed41b9d9410fdb64be7f90e444688bed1e0573df81093903ce68c85dd"
+          "sha256": "13558abaa6ef2c4e7f86c04e4c0894c7fb095b24e2da7d3db529f0ea144b2972"
         },
         "opinion": {
           "path": "assets/naive-crayon/opinion.webp",
@@ -1119,7 +1119,7 @@
           "sha256": "7291d572e4812d68fe0fc77d02601c61377c4f3c0f17abcd51c6324b5401b723"
         }
       },
-      "sample": "2acf4be0c5ae0d92aab5a0400989305305f7df51ed9ca5ea3cd759aa44ba5a1f"
+      "sample": "a0bb4cdbfa9d94b221336109fa703922f219afb7a33c1cfe1b69f3772cbc71cc"
     },
     "bold-eyes": {
       "id": "37",
@@ -1220,7 +1220,7 @@
       "sources": {
         "avatar": {
           "path": "assets/deadpan-doodle/matched/avatar.webp",
-          "sha256": "216454c8cff1923dfbca2a4402572a693c40c2b6b157d1d6a66066bf597b6e98"
+          "sha256": "7aea636442fa2f4bad4e65c611a7a45daa983fdd7785a42b28ee2611cd522732"
         },
         "banner": {
           "path": "assets/deadpan-doodle/matched/banner.webp",
@@ -1243,7 +1243,7 @@
           "sha256": "d83b12fa43cebf324b6ed0a672988e0a399ef632c028b7219ada19dacfbb99be"
         }
       },
-      "sample": "551b83cb1632b517a2f7b9b697667ac1db38852ddbff924a7e75d713ee7686b3"
+      "sample": "ac4b3ee88d58f56b8a101ae88fed71747df9599c78a37b357bf70cc8950e6a72"
     },
     "rubber-hose": {
       "id": "41",

@@ -91,18 +91,18 @@
 | 风格 | 作品里看什么 | 换个主题试试 |
 | --- | --- | --- |
 | [19 旅行海报](https://wildaxiang.github.io/wild-designer/#travel-poster) | 一面红帆从白帆队列中驶出 | 为《离开熟悉的地方》画一扇近处的大门和一条通向远山的路。 |
-| [20 极光玻璃](https://wildaxiang.github.io/wild-designer/#aurora-glass) | 一群小光球和一颗大玻璃球相对 | 用厚玻璃把三束光聚到一个点，暗处不加装饰。 |
+| [20 极光玻璃](https://wildaxiang.github.io/wild-designer/#aurora-glass) | 几束光在透镜后聚成一点，再落到书页上 | 用厚玻璃把三束光聚到一个点，暗处不加装饰。 |
 | [21 自然手稿](https://wildaxiang.github.io/wild-designer/#field-journal) | 一组叶片旁单列叶形和叶脉细节 | 按我提供的松果照片画鳞片特写，不推测物种。 |
 | [22 蓝晒](https://wildaxiang.github.io/wild-designer/#cyanotype) | 草叶的白色负影旁飘出一颗种子 | 用蓝底和纸白印出钥匙与叶子的重叠处。 |
 | [23 复印志](https://wildaxiang.github.io/wild-designer/#xerox-zine) | 剪刀从碎纸中剪出一颗星 | 让黑白闹钟冲破荧光色纸面，只在撕口留粗颗粒。 |
-| [24 石中形](https://wildaxiang.github.io/wild-designer/#marble-study) | 柔软的羽毛从粗糙石块中显露 | 从原石里凿出一片薄叶，用侧光照出未完成的边缘。 |
+| [24 石中形](https://wildaxiang.github.io/wild-designer/#marble-study) | 象鼻掀起薄薄的石页，书下仍是粗糙原石 | 从原石里凿出一片薄叶，用侧光照出未完成的边缘。 |
 
 ### 25–30 · 纹样、波形与镜头
 
 | 风格 | 作品里看什么 | 换个主题试试 |
 | --- | --- | --- |
 | [25 花园印记](https://wildaxiang.github.io/wild-designer/#folk-garden) | 重复的花苞间开出一朵大花 | 排一圈深色果实，只让一颗露出红籽。 |
-| [26 信号地形](https://wildaxiang.github.io/wild-designer/#signal-mesh) | 密集波动穿过一道平面后变得平缓 | 用网格隆起表现「第一次回应」，不画刻度，标明概念示意。 |
+| [26 信号地形](https://wildaxiang.github.io/wild-designer/#signal-mesh) | 网格从平面隆起，波纹向外扩散 | 用网格隆起表现「第一次回应」，不画刻度，标明概念示意。 |
 | [27 黑白分镜](https://wildaxiang.github.io/wild-designer/#manga-cut) | 散开的纸张卷入黑白漩涡 | 画笔尖触纸前的一瞬，用透视线把视线拉向落点。 |
 | [28 青花](https://wildaxiang.github.io/wild-designer/#porcelain) | 繁密瓷纹延伸成白瓷上的一笔 | 把一朵云分画在三片弧形白瓷上，让蓝线在边缘接起来。 |
 | [29 视错波纹](https://wildaxiang.github.io/wild-designer/#optical-wave) | 两组黑白条纹在红点处相接 | 让平行线绕开一颗圆球后恢复等距，缩小看是否产生杂纹。 |
@@ -117,7 +117,7 @@
 | [33 硬表面机甲](https://wildaxiang.github.io/wild-designer/#hard-surface-mecha) | 散件沿书脊合拢，机械书亮起来 | 给虚构机器人画封面，用三块大装甲框住唯一发光的关节。 |
 | [34 商业字阶](https://wildaxiang.github.io/wild-designer/#commercial-type) | 「做出来」放大成红字，呼应蓝书的折角 | 给《先做一版》排封面，放大「做」，让右侧纸样解释动作。 |
 | [35 拼贴童画](https://wildaxiang.github.io/wild-designer/#playful-collage) | 格布与刻纹纸拼出一支铅笔 | 用两种旧纸拼成茶壶，让撕口正好接成壶嘴。 |
-| [36 稚拙蜡笔](https://wildaxiang.github.io/wild-designer/#naive-crayon) | 短蜡笔画出一大圈粗线 | 用一只鞋尖特别长的小靴子讲「第一步」，保留断续蜡笔线。 |
+| [36 稚拙蜡笔](https://wildaxiang.github.io/wild-designer/#naive-crayon) | 折耳小象拖着大蜡笔迈开脚步 | 用一只鞋尖特别长的小靴子讲「第一步」，保留断续蜡笔线。 |
 
 ### 37–42 · 表情、动作与笔触
 
