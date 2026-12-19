@@ -55,7 +55,7 @@ npx skills add wildaxiang/wild-designer
 
 **2. Describe your idea. Share a reference if you have one.**
 
-After you choose a style, the assistant first reviews its six example types, then opens the original for your task. Borrowing a style does not automatically copy its example character. For a subtle edit, identify the original and what should change. The current source includes a labeled six-image preview for offline style calibration (the published v1.1.0 package still has opinion-only samples). The contact sheet is not an editing master: detailed inspection or subtle edits still require the corresponding full-size original online. If it cannot be viewed, the assistant should ask for it rather than call a text-only redraw a subtle edit.
+After you choose a style, the assistant first reviews its six example types, then opens the original for your task. Borrowing a style does not automatically copy its example character. For a subtle edit, identify the original and what should change. Starting with v1.2.0, the skill includes a labeled six-image preview for offline style calibration; v1.1.0 and earlier packages have opinion-only samples. The contact sheet is not an editing master: detailed inspection or subtle edits still require the corresponding full-size original online. If it cannot be viewed, the assistant should ask for it rather than call a text-only redraw a subtle edit.
 
 > I write a book column called Slow Reads. I’d like a cat avatar that feels friendly but not childish. What style would you suggest?
 
