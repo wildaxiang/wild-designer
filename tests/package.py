@@ -31,6 +31,10 @@ with TemporaryDirectory() as directory:
     with ZipFile(archive) as package:
         expected = sorted('wild-designer/' + name for name in tracked.decode().split('\0') if name)
         assert package.namelist() == expected
+        samples = [name for name in expected if name.endswith('/sample.jpg')]
+        assert len(samples) == 42
+        assert sum(len(package.read(name)) for name in samples) <= 42 * 900_000
+        assert not any('/assets/' in name for name in expected), '安装包不应包含高清图库'
         for name in expected:
             assert package.read(name) == (SKILL.parent / name).read_bytes(), name
 print('独立安装包、重复构建及 SHA256 检查通过')

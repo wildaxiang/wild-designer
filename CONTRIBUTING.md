@@ -16,13 +16,13 @@
 ## 增加一种风格
 
 1. **说明差异。** 从剪影、笔触、材质、空间或色版中指出至少两处与现有风格的区别。只换配色不必新增风格。
-2. **编写风格卡。** 在 `skills/wild-designer/styles/<slug>/` 增加 `STYLE.md` 和获准使用的 `sample.jpg`，更新 Skill 入口路由。写明识别特征、排字、反例和保留用户形象的方法。校准图取自观点插画，应用示例另选新主题。
+2. **编写风格卡。** 在 `skills/wild-designer/styles/<slug>/` 增加 `STYLE.md` 和获准使用的 `sample.jpg`，更新 Skill 入口路由。写明识别特征、排字、反例和保留用户形象的方法。校准图为按网站当前选版生成的带用途标签六图预览，应用示例另选新主题。
 3. **补齐作品。** 围绕同一任务制作头像、横幅、有字封面、无字封面、观点图和步骤图。保留原始比例，正文两图另备 16:9 展示版。按实际作品填写标题和图注，在 `moods`、`topics` 中补充编号，不重排已有编号。
 4. **同步入口。** 更新[作品索引](docs/styles.md)、[使用示例](docs/examples.md)、双语 README、风格数量徽章 `docs/badges/styles.svg` 和测试清单。来源或许可有变化时更新[素材说明](docs/assets.md)。
 
 ## 更新图片与预览
 
-封面、头像、编号或名称变化后，在仓库根目录运行 `python3 scripts/build-style-poster.py`。该命令按风格册实际选图同时重建双语 README 总览、作品索引分组拼图和校验指纹。其他衍生图仍需[逐项核对](docs/testing.md#图片同步检查)。
+封面、头像、编号或名称变化后，在仓库根目录运行 `python3 scripts/build-style-poster.py`。该命令按风格册实际选图同时重建双语 README 总览、作品索引分组拼图和校验指纹。六类原图、选版或风格名称变化后，另运行 `python3 scripts/build-style-samples.py` 重建本地六图预览与指纹。其他衍生图仍需[逐项核对](docs/testing.md#图片同步检查)。
 
 ## 提交前
 

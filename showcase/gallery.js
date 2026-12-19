@@ -920,7 +920,14 @@ async function copy(b) {
         : s.id === '08'
           ? '，按已知信息设计，不虚构数据'
           : '';
-  const text = `用 wild-designer 的 ${s.id} ${s.name}风格，帮我${task}${suffix}。`;
+  const gallery = `https://wildaxiang.github.io/wild-designer/#${s.slug}`;
+  const referenceKeys = ['avatar', 'banner', 'cover', 'wordless', 'opinion', 'process'];
+  const references = referenceKeys.map(k => `${scenes[k][0]}：https://wildaxiang.github.io/wild-designer/${image(s, k)}`).join('\n');
+  const text = `用 wild-designer 的 ${s.id} ${s.name}风格，帮我${task}${suffix}。
+先查看完整六图（已安装新版时可先看本地六图预览），辨认细节或微调时打开本次用途的单张原图，不把缩图拼版当编辑母版，不要仅凭风格名称或观点样张重新想象。
+套图：${gallery}
+${references}
+先区分参考风格与沿用原图：只借风格时保留我的主体；我明确要微调某张作品时，以该原图为基准，只改指定部分。参考不可见请说明，不把文生图重画称为微调。上传参考图和可能收费的生成前，先说明并核实授权。`;
   return writeCopy(text, `已复制「${s.name} · ${label}」指令。发给已加载 Wild Designer 的助手，${next}`, b);
 }
 async function writeCopy(text, message, b) {
@@ -1090,7 +1097,7 @@ $('#installSkill').onclick = (event) => {
   writeCopy(`请从 https://github.com/wildaxiang/wild-designer 安装完整的 skills/wild-designer 目录。
 优先按我指定的范围安装；未指定时，有明确项目就默认项目级，执行前告知目标路径。没有明确项目或宿主不支持项目级安装时，先问我，不自动全局安装。
 先检查项目级和全局级是否已有版本；如有，说明位置并问我如何处理，不覆盖、不删除，也不自动重复安装。
-请分别检查 Skill 能否加载、当前环境是否支持本地视觉档案。检查时不要读写我的档案。`, '已复制安装指令。请发给支持安装 Skill 的助手，查看安装和档案检查结果。', event.currentTarget);
+请分别报告安装文件、Skill 实际加载、读图与生图/编辑、本地视觉档案的能力状态，未测就注明。检查时不要读写我的档案、上传或生图；资料足够就继续实际任务，不重复问卷。`, '已复制安装指令。请发给支持安装 Skill 的助手，查看安装和档案检查结果。', event.currentTarget);
 };
 $('#top').onclick = () => {
   scrollTo(0, 0);

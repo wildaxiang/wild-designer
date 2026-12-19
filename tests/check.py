@@ -142,6 +142,16 @@ def audit():
             check_link(doc, ref[0] or ref[1])
         if SKILL in doc.parents:
             check(not any(k in text for k in ('野生阿象', '/Users/', '/Volumes/', 'output/')), f'通用规范包含案例或本地路径：{doc}')
+    # 仅检查关键约束仍在文档中，不能证明模型实际遵守或视觉结果通过。
+    contracts = {
+        'revision.md': ('当前采用', '其他用途保持原状态', 'generate（生成）', 'edit（参考编辑）'),
+        'quality.md': ('不可变文件与直接链接', '不能在旧 V2 链接下覆盖成 V3',
+                       '长期品牌资产', '验证仍可打开与复用', '达到可交付状态再请用户'),
+    }
+    for name, phrases in contracts.items():
+        rules = (SKILL / 'references' / name).read_text(encoding='utf8')
+        for phrase in phrases:
+            check(phrase in rules, f'交付规则缺失：{name} → {phrase}')
     js = (WEB / 'gallery.js').read_text(encoding='utf8')
     readme = (ROOT / 'README.md').read_text(encoding='utf8')
     install = re.search(r'```text\n([^`]+)\n```', readme)
@@ -180,7 +190,11 @@ def audit():
         check(section.startswith(heading), f'作品索引标题或链接不符：{slug}')
         pictures = re.findall(r'\]\(\.\./showcase/assets/([^)]*)\)', section.split('\n## ')[0])
         expected = []
-        check(dimensions(style/'sample.jpg')[0] >= 500, f'校准图过小：{slug}')
+        sample = style / 'sample.jpg'
+        check(dimensions(sample) == (1600, 1500), f'六图预览尺寸错误：{slug}')
+        check(sample.stat().st_size <= 900_000, f'六图预览超过 900 KB：{slug}')
+        check('[查看本地六图预览](sample.jpg)' in spec and '不是编辑母版' in spec,
+              f'风格卡缺少六图预览及编辑边界：{slug}')
         for scene in SCENES:
             path = WEB / 'assets' / slug / (scene + ('.jpg' if scene == 'avatar' else '.webp'))
             selected = path
@@ -203,6 +217,10 @@ def audit():
                 dw, dh = dimensions(display)
                 check(abs(dw/dh - 16/9) < .005, f'正文预览须为 16:9：{display} {dw}×{dh}')
         check(pictures == expected, f'索引六张图片与图库版本或顺序不符：{slug}')
+        check(f'[完整套图](https://wildaxiang.github.io/wild-designer/#{slug})' in spec,
+              f'风格卡缺少完整套图入口：{slug}')
+        references = re.findall(r'\]\(https://wildaxiang\.github\.io/wild-designer/assets/([^)]*)\)', spec)
+        check(references == expected, f'风格卡六图参考与网站选版不符：{slug}')
     Page(WEB / 'index.html')
     Page(WEB / 'wild-sketch/index.html')
     for leaf in ('cover-x.png', 'cover-letter.png', 'wild-sketch-views-01-hd.png', 'wild-sketch-faces-01-hd.png'):

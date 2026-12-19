@@ -22,15 +22,15 @@ EDGE = 21  # 最大内收像素；设为 0 恢复直边
 PITCH = COVER + INSET + AVATAR + ROW_GAP
 
 
-def gallery():
+def gallery(scenes=('cover', 'avatar')):
     # 只加载本仓库的风格定义和图片路由，不启动页面或模拟交互。
     js = (WEB / 'gallery.js').read_text(encoding='utf-8')
     data = js[:js.index('const scenes =')]
     paths = js[js.index('const matched ='):js.index('const displayImage =')]
     export = '''console.log(JSON.stringify(styles.map(s => ({
       id:s.id, slug:s.slug, zh:s.name, en:s.en,
-      cover:image(s,'cover'), avatar:image(s,'avatar')
-    }))));'''
+      ...Object.fromEntries(SCENES.map(key => [key, image(s, key)]))
+    }))));'''.replace('SCENES', json.dumps(scenes))
     rows = json.loads(subprocess.check_output(['node', '-'], input=(data + paths + export).encode()))
     if not rows or len({r['slug'] for r in rows}) != len(rows):
         raise ValueError('风格目录为空或重复')

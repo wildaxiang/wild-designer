@@ -44,7 +44,7 @@ Found a style you like? **Star** this repository to find it again when you start
 Please install the entire skills/wild-designer directory from https://github.com/wildaxiang/wild-designer.
 Use the scope I specify. Otherwise, default to a project-level install when there is a clear project, and tell me the target path before installing. If there is no clear project or the host doesn't support project-level installation, ask me first; don't install globally by default.
 Check for existing project-level and global versions first. If either exists, report its location and ask how to proceed. Don't overwrite, delete, or automatically install a duplicate.
-Check separately whether the skill loads and whether this environment supports local profiles. Don't read or write my profiles during these checks.
+Report installation files, actual skill loading, image viewing and generation/editing, and local profile capabilities separately; label anything untested. Don't read or write my profiles, upload files, or generate images just to check. Once the available information is sufficient, proceed with the actual task without repeating a questionnaire.
 ```
 
 Or install from the command line:
@@ -54,6 +54,8 @@ npx skills add wildaxiang/wild-designer
 ```
 
 **2. Describe your idea. Share a reference if you have one.**
+
+After you choose a style, the assistant first reviews its six example types, then opens the original for your task. Borrowing a style does not automatically copy its example character. For a subtle edit, identify the original and what should change. The current source includes a labeled six-image preview for offline style calibration (the published v1.1.0 package still has opinion-only samples). The contact sheet is not an editing master: detailed inspection or subtle edits still require the corresponding full-size original online. If it cannot be viewed, the assistant should ask for it rather than call a text-only redraw a subtle edit.
 
 > I write a book column called Slow Reads. I’d like a cat avatar that feels friendly but not childish. What style would you suggest?
 

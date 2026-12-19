@@ -4,6 +4,7 @@ import hashlib
 from pathlib import Path
 import re
 import subprocess
+import sys
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,6 +37,8 @@ def main():
     if not re.fullmatch(VERSION, args.version):
         parser.error('版本必须为 v主版本.次版本.修订号，例如 v1.0.0')
 
+    # 打包前核对六图来源与成品，避免把过期预览纳入新包；不代表发布授权。
+    subprocess.run([sys.executable, '-I', str(ROOT / 'scripts/build-style-samples.py'), '--check'], check=True)
     names = package_files()
     archive = args.output_dir / f'wild-designer-{args.version}.zip'
     checksum = archive.with_suffix('.zip.sha256')

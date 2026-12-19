@@ -1,0 +1,1311 @@
+{
+  "generator": "710ab16a67ca2d7b5d6a4b8de212d933d16ac93d9cd1ef02fe3ee9f62b673fa7",
+  "size": [
+    1600,
+    1500
+  ],
+  "styles": {
+    "wild-sketch": {
+      "id": "01",
+      "name": "自由手绘",
+      "sources": {
+        "avatar": {
+          "path": "assets/wild-sketch/avatar.jpg",
+          "sha256": "6268fc6d140d39fb26d88387a4320bce1e0f0a4b8becdb024ae4e07dcf4f7fa2"
+        },
+        "banner": {
+          "path": "assets/wild-sketch/banner.webp",
+          "sha256": "ccceaa654984f7b1ce48b2e0cac521f0633eae74480642f3c529f4823dbc1b06"
+        },
+        "cover": {
+          "path": "assets/wild-sketch/cover.webp",
+          "sha256": "e75f2a2bb825f9b308275de4e64d37add982c7928f6f3cf5010894a5409bea08"
+        },
+        "wordless": {
+          "path": "assets/wild-sketch/wordless.webp",
+          "sha256": "96799993884559ffedfebef2711c3f357f232719cd46a9d8f9712bd875de207a"
+        },
+        "opinion": {
+          "path": "assets/wild-sketch/opinion.webp",
+          "sha256": "17724b0304b7e2a8ee4d5617239528c46d6dccf999a535849c69251cc6e363fc"
+        },
+        "process": {
+          "path": "assets/wild-sketch/process.webp",
+          "sha256": "232eb27888e6ee844e7e5c5719202c881301c3eed416fe1d5bef8a3fa85c24fd"
+        }
+      },
+      "sample": "4a8fa8c1f9eba553268dccfc4e54f82caa3b0dec29efa2110b38be2bc63ae195"
+    },
+    "minimal-ink": {
+      "id": "02",
+      "name": "极简黑白",
+      "sources": {
+        "avatar": {
+          "path": "assets/minimal-ink/avatar.jpg",
+          "sha256": "1beba5aff30cb5cabe14465b088a42baf98f5c42b29b4a83e4f1c8c3f8e98ab8"
+        },
+        "banner": {
+          "path": "assets/minimal-ink/banner.webp",
+          "sha256": "9d74b5d9f3415e7d0cf443c4255ab7381c6cc7fe09551e3ba8374f84161f3466"
+        },
+        "cover": {
+          "path": "assets/minimal-ink/matched/cover.webp",
+          "sha256": "12df73bc57906db5bbb0183a90eb8f5a738fb77fdeda73f66aede8c5a4716a15"
+        },
+        "wordless": {
+          "path": "assets/minimal-ink/wordless.webp",
+          "sha256": "13d0cd673bfd968024cb1a469105b4cfa8d40f8952b92e88ce426d1f96ec3158"
+        },
+        "opinion": {
+          "path": "assets/minimal-ink/opinion.webp",
+          "sha256": "1911afb9d90d80fc4990323c1b930951b97c220e723b6717a970c2d3c75120b6"
+        },
+        "process": {
+          "path": "assets/minimal-ink/process.webp",
+          "sha256": "d706e62ec17d58f4b08111471a7c5d28b6f65deb6c935580c7c57c40a64e3034"
+        }
+      },
+      "sample": "f510eab52cf5c454e72e7befa207cf170c647db874bdf07fb73352762f44ffb4"
+    },
+    "flat-geometry": {
+      "id": "03",
+      "name": "几何扁平",
+      "sources": {
+        "avatar": {
+          "path": "assets/flat-geometry/matched/avatar.webp",
+          "sha256": "2e55c039083cd1b6923e79d59b8b04cd6d6bfdfaa1efb66b25631902e5cc737b"
+        },
+        "banner": {
+          "path": "assets/flat-geometry/matched/banner.webp",
+          "sha256": "e53080b553db47827de0abf228d183815f6034db5b6c40f588b716b6fd8b6f61"
+        },
+        "cover": {
+          "path": "assets/flat-geometry/matched/cover.webp",
+          "sha256": "60e114f6958155617848cc2a57b61fd0c28052c48f66e1e423c26214b2802ab9"
+        },
+        "wordless": {
+          "path": "assets/flat-geometry/matched/wordless.webp",
+          "sha256": "635291323cc3c48c4fc75bffbd7034c3ce1b5b15eee94d37741fb697c20f8ecf"
+        },
+        "opinion": {
+          "path": "assets/flat-geometry/matched/opinion.webp",
+          "sha256": "811017918bd3af08caffd7c684b85b4d01e89702c50c61e2783dfb69ce1b8157"
+        },
+        "process": {
+          "path": "assets/flat-geometry/matched/process.webp",
+          "sha256": "be77e7d1f9de12e13e7d515abe6b1fb3e6df4563d7bbc8ab252d733573671dec"
+        }
+      },
+      "sample": "6fdeeacfd65c289e3c8dc3d34267c0584f25a36c588e92e5e7fe9f7d4e794248"
+    },
+    "retro-print": {
+      "id": "04",
+      "name": "复古套印",
+      "sources": {
+        "avatar": {
+          "path": "assets/retro-print/avatar.jpg",
+          "sha256": "65642eb22f3e1369d96d0e9b2dccf71ac217d2ac7af348bc347de8847cd9d682"
+        },
+        "banner": {
+          "path": "assets/retro-print/banner.webp",
+          "sha256": "73c3c545dd24db194080c9aeb495526efc9fec089c56a9ca89259c3b9712d701"
+        },
+        "cover": {
+          "path": "assets/retro-print/cover.webp",
+          "sha256": "8ad4ee8e429118a2822e22e4006a132aaec1ffed925e97550b6d7e558c4ad6cf"
+        },
+        "wordless": {
+          "path": "assets/retro-print/matched/wordless.webp",
+          "sha256": "e8e19aa3927202a3e36f049730ee4092895d7a42d456284ced8ba86eadd48ce1"
+        },
+        "opinion": {
+          "path": "assets/retro-print/matched/opinion.webp",
+          "sha256": "44c904f33efac19bcd2de4186e4899032b90bce9b70ce86fd76ba648443118ba"
+        },
+        "process": {
+          "path": "assets/retro-print/matched/process.webp",
+          "sha256": "8705277852a5049a5fca25343a1fa10fbcfcb037d8031ce27c8db2ff89701c3a"
+        }
+      },
+      "sample": "97273e9add5551b2eaf00d93b70148dec56543aef539044e2564639e7d1ec75a"
+    },
+    "warm-storybook": {
+      "id": "05",
+      "name": "温暖绘本",
+      "sources": {
+        "avatar": {
+          "path": "assets/warm-storybook/matched/avatar.webp",
+          "sha256": "b789a39d129fe21b68eccfb6c60673b0f246329771e71034e1475a0e92f04bcf"
+        },
+        "banner": {
+          "path": "assets/warm-storybook/matched/banner.webp",
+          "sha256": "f542e97e0196e97bd908ae73423c79be63e9bba56f8427ccba54d0c59c4c6448"
+        },
+        "cover": {
+          "path": "assets/warm-storybook/matched/cover.webp",
+          "sha256": "a49c203085aa863d1a63b99051da28fba536ac1d780177cf7d9cc35b70e6474c"
+        },
+        "wordless": {
+          "path": "assets/warm-storybook/matched/wordless.webp",
+          "sha256": "7c2d90787c94bdd8310dc800482de09f8bf3e40d32d997ec8e80053b734e466d"
+        },
+        "opinion": {
+          "path": "assets/warm-storybook/matched/opinion.webp",
+          "sha256": "b85cf610dc0e0a77a761bbc51122a9765f904b35755e805579524e4923ea85ec"
+        },
+        "process": {
+          "path": "assets/warm-storybook/matched/process.webp",
+          "sha256": "da7293e6bc78d580b5f81c25651ab6e02ca464cbddcb2b06dc70570331c0a443"
+        }
+      },
+      "sample": "fa881525a31134448de304bd317288c78b961770c860f0910735931b60d75e21"
+    },
+    "clay-world": {
+      "id": "06",
+      "name": "黏土立体",
+      "sources": {
+        "avatar": {
+          "path": "assets/clay-world/matched/avatar.webp",
+          "sha256": "7a98388a3c860c30c756af193f29cea68ad2a93d52af867bea4297451c71e032"
+        },
+        "banner": {
+          "path": "assets/clay-world/matched/banner.webp",
+          "sha256": "9d67b483f847208cb8f28e40fd9866d75b0713d62750d42d631cbad1a737d962"
+        },
+        "cover": {
+          "path": "assets/clay-world/matched/cover.webp",
+          "sha256": "403ce02a98c1dc7dcd886aa5fa960444db755f275299102a5b27f0b5c8b7e0d7"
+        },
+        "wordless": {
+          "path": "assets/clay-world/matched/wordless.webp",
+          "sha256": "89033f86f387434c358ac37bcdee7111df37b0033770004f0949f0541ad69e26"
+        },
+        "opinion": {
+          "path": "assets/clay-world/matched/opinion.webp",
+          "sha256": "6d04bbd26adc0266e40e90e8341960825afd8bde9a24fec7d704407b6f5abe3a"
+        },
+        "process": {
+          "path": "assets/clay-world/matched/process.webp",
+          "sha256": "0c44f37dca30e5ad11a099ac0060172d6f9d60da0aa1d1980caf78d40edad7ac"
+        }
+      },
+      "sample": "b6e29e4bfe954094cc7f70f6196a6db987e59c198d43ba067b7f1b69cb447110"
+    },
+    "type-journal": {
+      "id": "07",
+      "name": "编辑刊物",
+      "sources": {
+        "avatar": {
+          "path": "assets/type-journal/matched/avatar.webp",
+          "sha256": "bab6d696843575fa338ce9a27d759aef58656a59c8ac309ee72b492f8c289e70"
+        },
+        "banner": {
+          "path": "assets/type-journal/matched/banner.webp",
+          "sha256": "77ad5576e7cf7ae9ed4a4b15df37bb19f6bf248ba2fb1a1b2da5b578682fee4f"
+        },
+        "cover": {
+          "path": "assets/type-journal/matched/cover.webp",
+          "sha256": "52aecbb241db2212686aac0e67d621aeaa1b0646b95ac3e87a03e7f3b92dac21"
+        },
+        "wordless": {
+          "path": "assets/type-journal/matched/wordless.webp",
+          "sha256": "5966fb80e7d526763d22b2f07952af613b89b5113435a9859df20c52b1b28b08"
+        },
+        "opinion": {
+          "path": "assets/type-journal/matched/opinion.webp",
+          "sha256": "018110e8e17914611716db90888cec4e66ace28528fb069630f83278be730de3"
+        },
+        "process": {
+          "path": "assets/type-journal/matched/process.webp",
+          "sha256": "8e603dff13108901229ab62c39b00ebd5436f833545375a6edd572749cea842e"
+        }
+      },
+      "sample": "98f1991b3472153ae097d02a665f3c561c5811874863457e45d3595cf71573bc"
+    },
+    "technical-atlas": {
+      "id": "08",
+      "name": "工程蓝图",
+      "sources": {
+        "avatar": {
+          "path": "assets/technical-atlas/avatar.jpg",
+          "sha256": "ea7b5a3c620112e2a49875dbcdf855268a1fd19e9d89df026ac4f3268cc20bc6"
+        },
+        "banner": {
+          "path": "assets/technical-atlas/banner.webp",
+          "sha256": "529fa857d18d7a1650ee8b5896443121c11c1159fe47cdd9c85789dec4c6e69f"
+        },
+        "cover": {
+          "path": "assets/technical-atlas/cover.webp",
+          "sha256": "818deca58bbe8f16097a89f14ed168106fa181b56db2d7e43237910790c9ed2f"
+        },
+        "wordless": {
+          "path": "assets/technical-atlas/wordless.webp",
+          "sha256": "db971adaaf854fb5d11ba4bddc6a7c2048ae662163e9f12b0fd3651a686adb42"
+        },
+        "opinion": {
+          "path": "assets/technical-atlas/opinion.webp",
+          "sha256": "06586b4a3e2ef6beef789c580d1ddd2df9a7ed524b9119a957631bb42ad254eb"
+        },
+        "process": {
+          "path": "assets/technical-atlas/process.webp",
+          "sha256": "e4b0cc7f9bb4ab7ea1210c3b632ebccd7b2e0b4ebde5ede0c00bf47c909765c3"
+        }
+      },
+      "sample": "3a393d0f5245f9d730b578e49911bd87cc0f4e3d28bf354dc3410883b6dbb181"
+    },
+    "photo-notes": {
+      "id": "09",
+      "name": "摄影拼贴",
+      "sources": {
+        "avatar": {
+          "path": "assets/photo-notes/avatar.jpg",
+          "sha256": "4cd030630bcb3dd14455c30c39f64616733652c293303e26be722618662f970e"
+        },
+        "banner": {
+          "path": "assets/photo-notes/banner.webp",
+          "sha256": "0b6aac618e6f66fa6a70e6ce58923e6e3d3f6e9d16982fb351e129780ac246f5"
+        },
+        "cover": {
+          "path": "assets/photo-notes/cover.webp",
+          "sha256": "796a6877ee8c011a4c58b68c9b0cded0aa7a3b107b09a53c9d9dc976766898f0"
+        },
+        "wordless": {
+          "path": "assets/photo-notes/wordless.webp",
+          "sha256": "bd3a256d2a66d49c7849512e92b634d549d3747ad07fc445f36eb64d01aa324d"
+        },
+        "opinion": {
+          "path": "assets/photo-notes/opinion.webp",
+          "sha256": "19abf49e574338d9b51b94284ae3ea316f65d8706a1903b1bbd81f8ba337d9af"
+        },
+        "process": {
+          "path": "assets/photo-notes/process.webp",
+          "sha256": "db6927853c95af2ca27e523e63798f589003982b90e19d65e1f987a2dea06549"
+        }
+      },
+      "sample": "9384fea0ac2682d16b43f8ea5979047b5e6169b9eb0270e7874c2e8633331fda"
+    },
+    "ink-odyssey": {
+      "id": "10",
+      "name": "墨游",
+      "sources": {
+        "avatar": {
+          "path": "assets/ink-odyssey/avatar.jpg",
+          "sha256": "3cb3028bc6803b16832ca9347c0fa1deddabe3b8326b4cd8769f0269300aaa40"
+        },
+        "banner": {
+          "path": "assets/ink-odyssey/banner.webp",
+          "sha256": "db221b87c50c98bcdcf09a264e06d629cc240610ea86399defcdb10f0a11753d"
+        },
+        "cover": {
+          "path": "assets/ink-odyssey/cover.webp",
+          "sha256": "5f6039eb953366a1ecbe3a1d16e874786739bb39329fc5c2b3078f29a6d99d96"
+        },
+        "wordless": {
+          "path": "assets/ink-odyssey/wordless.webp",
+          "sha256": "6886d959391aff4480d268c4b3f01483ba1f19775765bd6bf8ee194e645c2c20"
+        },
+        "opinion": {
+          "path": "assets/ink-odyssey/opinion.webp",
+          "sha256": "891349be5025343bfeaca8cce045b76a85e9d99e36e6fcbfa77db056d37dc52b"
+        },
+        "process": {
+          "path": "assets/ink-odyssey/process.webp",
+          "sha256": "68cde9759bc3948f1b3de81de9b251f3bd19e54e76b919f02ec4799de5a40644"
+        }
+      },
+      "sample": "c2b24bf2a7db7b739c3ebf223ad555ec9ef73b0ec7e787462d0436693d78538b"
+    },
+    "midnight-engraving": {
+      "id": "11",
+      "name": "夜刻",
+      "sources": {
+        "avatar": {
+          "path": "assets/midnight-engraving/avatar.jpg",
+          "sha256": "f5897a9a4538db4ea68a17e714d079a79bc2095aabaa9c0716709e74de33d878"
+        },
+        "banner": {
+          "path": "assets/midnight-engraving/banner.webp",
+          "sha256": "1a99bd419679ae922c77f46901716a47a75d08dbe873f18daa59df0f498f25f0"
+        },
+        "cover": {
+          "path": "assets/midnight-engraving/cover.webp",
+          "sha256": "40607cbbf9398f6c6106def6a385adf066be3736f210ede61c06217b10d3fdc9"
+        },
+        "wordless": {
+          "path": "assets/midnight-engraving/wordless.webp",
+          "sha256": "bbd6d47fbab2fb045b8db9a387e7d826123f7e95720111a491ea007359084afa"
+        },
+        "opinion": {
+          "path": "assets/midnight-engraving/opinion.webp",
+          "sha256": "a05c24bef074e86351569f6a08b67d85fce32dcc17629c11a828db0c8dabef69"
+        },
+        "process": {
+          "path": "assets/midnight-engraving/process.webp",
+          "sha256": "48a9b5a235ecbde8a5c5e756c57a76a400e11c168de8b6da3a6b3d49b4d7ce98"
+        }
+      },
+      "sample": "cf5f9cf5a0895f603865fd99745b6158416050d2c6a26b35b663892c07f02884"
+    },
+    "paper-theatre": {
+      "id": "12",
+      "name": "纸境",
+      "sources": {
+        "avatar": {
+          "path": "assets/paper-theatre/avatar.jpg",
+          "sha256": "06e7b786ea3569b5f60755ef2e2d7244333f88e8c5af53533ad90cf067953547"
+        },
+        "banner": {
+          "path": "assets/paper-theatre/banner.webp",
+          "sha256": "27dae241c3ad2e853254d3a2f1a8b4eae25606d9ae445bd390a448ecb10f129e"
+        },
+        "cover": {
+          "path": "assets/paper-theatre/cover.webp",
+          "sha256": "bcfe00c6ec6ad21e7336cd049ddd45697134ab88d1d51a156d8314097b493490"
+        },
+        "wordless": {
+          "path": "assets/paper-theatre/wordless.webp",
+          "sha256": "1d89c683b7efbd6220365b9bf6b06ba1b02307f525ce8300679137ee5a63c3c4"
+        },
+        "opinion": {
+          "path": "assets/paper-theatre/opinion.webp",
+          "sha256": "8a1ac5866942bad40c194468399487d0f3c71b394caf0dc344b56cfdf8a1d66d"
+        },
+        "process": {
+          "path": "assets/paper-theatre/process.webp",
+          "sha256": "e0da01bd35323295f1338f51b859247d05eea4cd97b8c9c6d7b08d0d2a6adb8d"
+        }
+      },
+      "sample": "43c30cb1b66afc2369a8c69fe0e8d166288174e3628f8108685d7c2ab9551455"
+    },
+    "pixel-night": {
+      "id": "13",
+      "name": "像素夜航",
+      "sources": {
+        "avatar": {
+          "path": "assets/pixel-night/avatar.jpg",
+          "sha256": "8888a9759031f66d12b3f37af497e597435514493ab6d72fe88cb2107d9800b9"
+        },
+        "banner": {
+          "path": "assets/pixel-night/banner.webp",
+          "sha256": "8ed1e6c8d4f40834301618673bed496e689e3035c7873491fafca3337c776b9c"
+        },
+        "cover": {
+          "path": "assets/pixel-night/cover.webp",
+          "sha256": "51154e53970ca2b60c72f3aade3f081647c7e123ffa543e44ccadf44adc5c44f"
+        },
+        "wordless": {
+          "path": "assets/pixel-night/wordless.webp",
+          "sha256": "280f6303af1139a13369e066c95038bba20dde5d15ce7a5c5d23cee805a85fa2"
+        },
+        "opinion": {
+          "path": "assets/pixel-night/opinion.webp",
+          "sha256": "f7ef3947fa6320b07dfd18c9f5a9bd92812f00fab2105879e015933152c66a77"
+        },
+        "process": {
+          "path": "assets/pixel-night/process.webp",
+          "sha256": "d64b040a7b2fecc27f5ab4e4f5f69e60d8284df4f9513592ac08fd8e81db889a"
+        }
+      },
+      "sample": "64ff8747e105d1d8ed9c1b8ff69659a81b584e10ce1428252b7eefe14ae4204d"
+    },
+    "surreal-cinema": {
+      "id": "14",
+      "name": "失重片场",
+      "sources": {
+        "avatar": {
+          "path": "assets/surreal-cinema/avatar.jpg",
+          "sha256": "ab960dd2277a9489c0b09b4221700dc015f117885ad2b2e7b2de2273bd90f29b"
+        },
+        "banner": {
+          "path": "assets/surreal-cinema/banner.webp",
+          "sha256": "154fee83723abba1f1374598076b8a20c5fa71e2ded4ea32d11fc719c207b371"
+        },
+        "cover": {
+          "path": "assets/surreal-cinema/matched/cover.webp",
+          "sha256": "0fc2c2042935ec4b51db651ddbcd947d0f40c4211e74b3f41b3dd79d2c0dd5d7"
+        },
+        "wordless": {
+          "path": "assets/surreal-cinema/wordless.webp",
+          "sha256": "fc59d33bdce81ab2db7e205d45dba7dd6c30dc695e5dffc8a593063a05ac92f2"
+        },
+        "opinion": {
+          "path": "assets/surreal-cinema/opinion.webp",
+          "sha256": "32602e44521465e62e67887b2a26658f88a7e91e94eee31128adcd7f178b501d"
+        },
+        "process": {
+          "path": "assets/surreal-cinema/process.webp",
+          "sha256": "25df4c42fbe1e40fc24cb133cdffe3acd96fe75125fcbd0edcf9fde70060d241"
+        }
+      },
+      "sample": "efb8b7bc12fe21178ccde67ac95ed3c358a2eb7fd3cec075c1412c7f928302f7"
+    },
+    "comic-motion": {
+      "id": "15",
+      "name": "跳帧漫画",
+      "sources": {
+        "avatar": {
+          "path": "assets/comic-motion/avatar.jpg",
+          "sha256": "f1543d2b213e1b80b880c10944694e895264eedfe62ba674eac84040a6f87b0e"
+        },
+        "banner": {
+          "path": "assets/comic-motion/banner.webp",
+          "sha256": "906537912b13307258f746f5873407f3e21167b3db00f4fb04470342861804d9"
+        },
+        "cover": {
+          "path": "assets/comic-motion/cover.webp",
+          "sha256": "cb47ac9c3316be8cd2e7df076149caa8f34305f866eb70502f1e028d200d693a"
+        },
+        "wordless": {
+          "path": "assets/comic-motion/wordless.webp",
+          "sha256": "c4c3023042ba984846a66cc2206a7a7612c2f7160cbe06a2afbfd4e5cce25a86"
+        },
+        "opinion": {
+          "path": "assets/comic-motion/opinion.webp",
+          "sha256": "be62131a9bbffa54623d29752204be2ed1d0b05cedfd8bc712a48f519716e516"
+        },
+        "process": {
+          "path": "assets/comic-motion/matched/process.webp",
+          "sha256": "d70e70311141be6abed6f2e8a64c4a810764c6c74c9abc3db87186d6caa6b564"
+        }
+      },
+      "sample": "146c03c05ca7aa2bc5e0df2dd5df16c94d2642c809f46054a9e43874b32c7420"
+    },
+    "stained-glass": {
+      "id": "16",
+      "name": "彩窗",
+      "sources": {
+        "avatar": {
+          "path": "assets/stained-glass/matched/avatar.webp",
+          "sha256": "7898ee47b68bf0cdf1092499584e71ae64b6cdff7a61c033f5dc538899dd0fcc"
+        },
+        "banner": {
+          "path": "assets/stained-glass/banner.webp",
+          "sha256": "1c814fbd5738ddcd0fdcd025d7d6668f01758d6c6b947b946d6e492209354e28"
+        },
+        "cover": {
+          "path": "assets/stained-glass/cover.webp",
+          "sha256": "3be278e9bde32475ded6db2df28f21be04cab0ce8ad953c15c8e94ce77589d1f"
+        },
+        "wordless": {
+          "path": "assets/stained-glass/wordless.webp",
+          "sha256": "7038f739024c5687f8c728bd95f88c3a2eb9bdb4efdf3e0b2852234ad5516b36"
+        },
+        "opinion": {
+          "path": "assets/stained-glass/opinion.webp",
+          "sha256": "221eb904462e5844cc7a9b3cf7fa85486307c84d6fb4435d1d1bfbae3d9590e7"
+        },
+        "process": {
+          "path": "assets/stained-glass/process.webp",
+          "sha256": "eae201dcddc16d5310c678478f229e4140813a20b637699db2e720454caecab7"
+        }
+      },
+      "sample": "cbbaded17a36822d6cb3f1db0dd28e51b29352fd5361b3e64b577fd2b8a3e82e"
+    },
+    "thread-notes": {
+      "id": "17",
+      "name": "布绣",
+      "sources": {
+        "avatar": {
+          "path": "assets/thread-notes/avatar.jpg",
+          "sha256": "5c87f188b7115d67e0c32e897583658a688ac673b5b3b538888acf795ab9de2a"
+        },
+        "banner": {
+          "path": "assets/thread-notes/banner.webp",
+          "sha256": "08aa4bdead3871b95858d582627462fd1d9db7d22fdaa538677cd0c7a28a7f96"
+        },
+        "cover": {
+          "path": "assets/thread-notes/cover.webp",
+          "sha256": "cb384b4c468675cde766bbdc2e8e387ff8687bb7c334fe7eed2eeabe40158927"
+        },
+        "wordless": {
+          "path": "assets/thread-notes/wordless.webp",
+          "sha256": "e3cf8d418054a112290ae1bbb3d1ef358482cf09c98d39e944701c96d5948742"
+        },
+        "opinion": {
+          "path": "assets/thread-notes/opinion.webp",
+          "sha256": "ce23bdeb9f7bf5e6618d69be264926a2f4be09abd7d7451f17d13395732a6b38"
+        },
+        "process": {
+          "path": "assets/thread-notes/process.webp",
+          "sha256": "ee61c8ae839daa5c3ad81a168a1a5fbdc4720de8d3d069aa549c9fc1a4529a17"
+        }
+      },
+      "sample": "2c2be8bfa49ecb6d0fac579387ce55c7d883da06d4e355b9400174e4bb6fb5bf"
+    },
+    "iso-city": {
+      "id": "18",
+      "name": "等角微城",
+      "sources": {
+        "avatar": {
+          "path": "assets/iso-city/avatar.jpg",
+          "sha256": "e67d94583bfe118f52d7427bfa90a3f1060ac355ff931df95cf5b3e15b74653d"
+        },
+        "banner": {
+          "path": "assets/iso-city/banner.webp",
+          "sha256": "ba72e8380c6662d209d14d16c4357d90bd0fdc83bfef6cd927e1dc1088fc52f8"
+        },
+        "cover": {
+          "path": "assets/iso-city/cover.webp",
+          "sha256": "8505c0303fa245d1f998b57dfe394f9b4c392b34c196f3b1a932b09a01329ab8"
+        },
+        "wordless": {
+          "path": "assets/iso-city/matched/wordless.webp",
+          "sha256": "01e7760f56057379d0330b11709a8cd9af6cd01cec313a0eac888cb56dc94a4c"
+        },
+        "opinion": {
+          "path": "assets/iso-city/matched/opinion.webp",
+          "sha256": "0f801836c28030df71d94825f30998d9cbc0ae832c2fe029983fa69ba1323949"
+        },
+        "process": {
+          "path": "assets/iso-city/matched/process.webp",
+          "sha256": "4617c5116ecab1314303ea8d5cb5e77a6a9583b9eea151f8437a18ec720d26e0"
+        }
+      },
+      "sample": "ffbb6310613b89c4e87bb55b0857c90ab160536a20b1065e77d860a10a3b37e8"
+    },
+    "travel-poster": {
+      "id": "19",
+      "name": "旅行海报",
+      "sources": {
+        "avatar": {
+          "path": "assets/travel-poster/avatar.jpg",
+          "sha256": "43413fa3fd00429eb79ce49601361a7e9fe599296037a93c2b61987a5feac2f0"
+        },
+        "banner": {
+          "path": "assets/travel-poster/banner.webp",
+          "sha256": "6642d75bfe16a950891231f4e8e07e5049626cb556f26e198bcc31e784a21ae5"
+        },
+        "cover": {
+          "path": "assets/travel-poster/cover.webp",
+          "sha256": "a8c21f517b74ddae0f6a04122442d960a7e2162dfcbb412f84f435754a9386fa"
+        },
+        "wordless": {
+          "path": "assets/travel-poster/wordless.webp",
+          "sha256": "061d8088e97f72f740568f07115ef626f19c382892cb847038e5203a1d78fee5"
+        },
+        "opinion": {
+          "path": "assets/travel-poster/opinion.webp",
+          "sha256": "7c3916934207bf27e29c93a891fbc2d8e9d062c1c64adc6d3a4d90cba70af152"
+        },
+        "process": {
+          "path": "assets/travel-poster/process.webp",
+          "sha256": "6c5b636775e314e53621ad4ed39f419007268026f8843fbdfa321060440d413b"
+        }
+      },
+      "sample": "1aad2c1a68bbce089f147a7a4994c6e923cb5b4ab967e687cdddbdbd1bde3361"
+    },
+    "aurora-glass": {
+      "id": "20",
+      "name": "极光玻璃",
+      "sources": {
+        "avatar": {
+          "path": "assets/aurora-glass/avatar.jpg",
+          "sha256": "b9b9c63871a3a51e5ccf6aaeb0ffb266520ab614aac66ff61e241a7e9acc50ef"
+        },
+        "banner": {
+          "path": "assets/aurora-glass/banner.webp",
+          "sha256": "d3e1cf783b7883430b59481df1a4bd2993323c76ce22258d01590352821d752a"
+        },
+        "cover": {
+          "path": "assets/aurora-glass/cover.webp",
+          "sha256": "b149beecbaa6eecc1d9ab32db20960839bbb6f1564aae4a9484b94f960c5dd2d"
+        },
+        "wordless": {
+          "path": "assets/aurora-glass/wordless.webp",
+          "sha256": "5767a38dc2ce555e4cd3193f4a24ae245b5383383ac02e3077852c6316c38abd"
+        },
+        "opinion": {
+          "path": "assets/aurora-glass/opinion.webp",
+          "sha256": "40fa4ac927a2aebd795a9d950222b73c32a732b94640fe8686cd7b8fe1884eec"
+        },
+        "process": {
+          "path": "assets/aurora-glass/process.webp",
+          "sha256": "5ef70710cd89f616484799ff88d9cb0030e41734ab93e0ddc6f43e082de86874"
+        }
+      },
+      "sample": "f5cdc1e52ace09126f246a598f79085c741f4bd22d3c57648fc66d2cb5339341"
+    },
+    "field-journal": {
+      "id": "21",
+      "name": "自然手稿",
+      "sources": {
+        "avatar": {
+          "path": "assets/field-journal/avatar.jpg",
+          "sha256": "ab09a18e17e9b6bf51b61b7a9844ef5dc514160893c5413397bad287134353ec"
+        },
+        "banner": {
+          "path": "assets/field-journal/banner.webp",
+          "sha256": "87378b06887624323354fdd2d4fcbad5c2eee7f46d7314aa72ee41404661d032"
+        },
+        "cover": {
+          "path": "assets/field-journal/matched/cover.webp",
+          "sha256": "beeb14e80810ba7a9a29e263b4892a3899325cbaf4845e8218c88e04e648bfe8"
+        },
+        "wordless": {
+          "path": "assets/field-journal/wordless.webp",
+          "sha256": "dfd7ed89e1c0a6c2e9b13f2ccec743a7f13c0073c7c9a6711d27f5628fedd876"
+        },
+        "opinion": {
+          "path": "assets/field-journal/opinion.webp",
+          "sha256": "d4e3dfde7846b6a4024e03e504c382a7a7783d89e03f2c5de27d76a60d353ea6"
+        },
+        "process": {
+          "path": "assets/field-journal/process.webp",
+          "sha256": "a8a69eb17a223a483979c4386e23e05147f3da5626ff3a75094f4e8a8f0004ed"
+        }
+      },
+      "sample": "bb1a8e8adc03158e9aed7922e657d5d13d6139b9d9c495a8ae0107b2ccb681ac"
+    },
+    "cyanotype": {
+      "id": "22",
+      "name": "蓝晒",
+      "sources": {
+        "avatar": {
+          "path": "assets/cyanotype/avatar.jpg",
+          "sha256": "714249bc4ab446f5355216ea86ed05e4fcaa1640ee7d636903ab5ce99608c456"
+        },
+        "banner": {
+          "path": "assets/cyanotype/banner.webp",
+          "sha256": "25727c00625c2990f522f32a141ea634830512649a998cfa981c441e1ac8b658"
+        },
+        "cover": {
+          "path": "assets/cyanotype/cover.webp",
+          "sha256": "c604f0eead6649c8c7e49b7760b76f76b3a2e2c5320ccc0b2685c868a56b8400"
+        },
+        "wordless": {
+          "path": "assets/cyanotype/wordless.webp",
+          "sha256": "519f3b9dd52eb5997bf586f18e1f1bbde3014b4b4da3691fe998e643346b0433"
+        },
+        "opinion": {
+          "path": "assets/cyanotype/matched/opinion.webp",
+          "sha256": "fd296890c5fbcb951aff2b33cb5cc801e4ee59f4d8b4d64a344b31e4c13c5dd4"
+        },
+        "process": {
+          "path": "assets/cyanotype/matched/process.webp",
+          "sha256": "7020ae527b8e6f20b3c12028f57fb17b38d5303c0d257c53cd4ec3e5fb148bca"
+        }
+      },
+      "sample": "7d27d69b53f1d2253fd11d6d2c5a4da09f4f9d37515c9776168a86218aeb3b33"
+    },
+    "xerox-zine": {
+      "id": "23",
+      "name": "复印志",
+      "sources": {
+        "avatar": {
+          "path": "assets/xerox-zine/avatar.jpg",
+          "sha256": "470b498813b98f845dcf50f4be2452bf663ff68450970ebe3047e09453d086e7"
+        },
+        "banner": {
+          "path": "assets/xerox-zine/banner.webp",
+          "sha256": "d6e64141e4d71e2ef2bfdc0c70bdcc5d37aebd299b7ddef73a398f9f39dcd349"
+        },
+        "cover": {
+          "path": "assets/xerox-zine/cover.webp",
+          "sha256": "f7849b2f67576f944539ca741bd50fa5a56a08df23478c2347473ddacdc62583"
+        },
+        "wordless": {
+          "path": "assets/xerox-zine/wordless.webp",
+          "sha256": "5ab626bf9b097c65be0e9a5b5bec9352fa3befb958132bc4bb51508d85a16d52"
+        },
+        "opinion": {
+          "path": "assets/xerox-zine/opinion.webp",
+          "sha256": "2d75a2d92fd594e3c963892f6bdc4cceec9c321be937448144fc02a1af412ca1"
+        },
+        "process": {
+          "path": "assets/xerox-zine/process.webp",
+          "sha256": "b88926aa41f3a02d033dd2f0eea04d541f1c0ea8e76bda88edfd9a4ce581c091"
+        }
+      },
+      "sample": "348dd9459817184556d4c2a435e85f2a2e6af035b2009453704b2c169f2bed02"
+    },
+    "marble-study": {
+      "id": "24",
+      "name": "石中形",
+      "sources": {
+        "avatar": {
+          "path": "assets/marble-study/avatar.jpg",
+          "sha256": "fffe264924170fde12e8023906965031c1ebce74366e1872b82cb0ee743e7875"
+        },
+        "banner": {
+          "path": "assets/marble-study/banner.webp",
+          "sha256": "79133949eee99c8c78684927db68b54f6ed6b6d7611d8264159ab183ef55eb56"
+        },
+        "cover": {
+          "path": "assets/marble-study/cover.webp",
+          "sha256": "92fc16767365f9aa00f582f230a2a2c9d1c378a8b47a959e37d4911af53a747c"
+        },
+        "wordless": {
+          "path": "assets/marble-study/wordless.webp",
+          "sha256": "e28cc2a9cec34150697a1daa6b0ab9ea3836a328a18b37d69ab4ffded6f0ae95"
+        },
+        "opinion": {
+          "path": "assets/marble-study/opinion.webp",
+          "sha256": "c81c005620ad254d058d8c832ae2263e40ac75b0c947842c27143f5cd9bee947"
+        },
+        "process": {
+          "path": "assets/marble-study/process.webp",
+          "sha256": "ef110985184830eb33543199d586dd7414f16760bda73ada79505b602b815fab"
+        }
+      },
+      "sample": "9d03f33ae16ce296cff7db53315c92e212b8d96c7544a70cbdb26052d41a0cdd"
+    },
+    "folk-garden": {
+      "id": "25",
+      "name": "花园印记",
+      "sources": {
+        "avatar": {
+          "path": "assets/folk-garden/avatar.jpg",
+          "sha256": "d720ea48995f9f5cd92d725571e4fc3cec4e43ca1e9fb224ef0435bbff9228d3"
+        },
+        "banner": {
+          "path": "assets/folk-garden/banner.webp",
+          "sha256": "30afc922a16aa6b76072cf7f763ada6783e8844505a566d96e610398fb4ba6d6"
+        },
+        "cover": {
+          "path": "assets/folk-garden/cover.webp",
+          "sha256": "684a9562c9396b5556cad00f5b1087a00449ff00bbb03d9abe8806eb93a5ae92"
+        },
+        "wordless": {
+          "path": "assets/folk-garden/wordless.webp",
+          "sha256": "519dae935734cccffd1b913d94e6ab09ee36b8b34fd32b96c9e0c38d4245c0b6"
+        },
+        "opinion": {
+          "path": "assets/folk-garden/opinion.webp",
+          "sha256": "53daed4b82c90efdb5d941122e044904903c434ca85bfd6f8a49b46dbef8a157"
+        },
+        "process": {
+          "path": "assets/folk-garden/process.webp",
+          "sha256": "45b2e4cd8efbed4ebb948b7fcd4dbf00bb43cba4c826623cb301a74e41044f42"
+        }
+      },
+      "sample": "67b8767eeb6ef85ef79823c5de62f09946fdcadbda2079fdc6f907970df735ac"
+    },
+    "signal-mesh": {
+      "id": "26",
+      "name": "信号地形",
+      "sources": {
+        "avatar": {
+          "path": "assets/signal-mesh/avatar.jpg",
+          "sha256": "20ced16d8969448b291bab302ebff042fe2dabaf19b8612d02a6845a4802d52c"
+        },
+        "banner": {
+          "path": "assets/signal-mesh/banner.webp",
+          "sha256": "ea8b2e44c63809dec3aca2a0968a1e261f6034c883871651eb2364ca0432ac31"
+        },
+        "cover": {
+          "path": "assets/signal-mesh/cover.webp",
+          "sha256": "bae602921bf317784a94672cbd75fdc5020123d463417cc164daf6e597339e65"
+        },
+        "wordless": {
+          "path": "assets/signal-mesh/wordless.webp",
+          "sha256": "7846a21a597f359046ac193bbdbdade99e1776afe97444ca756fcf99a3aafde5"
+        },
+        "opinion": {
+          "path": "assets/signal-mesh/opinion.webp",
+          "sha256": "93cc2ca934d3d70da4f4a9957db19ab10b9199f0060f93b5374cdb7e1f129b49"
+        },
+        "process": {
+          "path": "assets/signal-mesh/process.webp",
+          "sha256": "882c19865529739e66f7a62d86a9b77f98ee6798df70024441dd97bab26194a4"
+        }
+      },
+      "sample": "1cae0a551fc4caeecd7507f034db50ed4ce029d473fd790ea3907fc330b895be"
+    },
+    "manga-cut": {
+      "id": "27",
+      "name": "黑白分镜",
+      "sources": {
+        "avatar": {
+          "path": "assets/manga-cut/avatar.jpg",
+          "sha256": "c752a636ad56357e9592ab68c611476fd8dfd1033145d3cf8d0c7611afd9b2f0"
+        },
+        "banner": {
+          "path": "assets/manga-cut/banner.webp",
+          "sha256": "2d03ee4ed86739ed463b14b064af8bc53be14bcdef25c42b58d39497bf6497b7"
+        },
+        "cover": {
+          "path": "assets/manga-cut/cover.webp",
+          "sha256": "53ba2db64fd0a1c5398a549b1aae73829a14b6a37af359f40ca680720eb0490c"
+        },
+        "wordless": {
+          "path": "assets/manga-cut/wordless.webp",
+          "sha256": "89ac63e93bb5778b2de07b00bc869632c4356792a64a66e7709a81417659eb8d"
+        },
+        "opinion": {
+          "path": "assets/manga-cut/opinion.webp",
+          "sha256": "7b65c69082859ee18c3cad1395241f767f34016ec587cdeb3882d1219c869ec9"
+        },
+        "process": {
+          "path": "assets/manga-cut/process.webp",
+          "sha256": "1dc118a2a08be8078464850ab2c52ae34aa1df41de9f41e6469f1da781e74fca"
+        }
+      },
+      "sample": "70d1f86fb26ae3a1a68128e1e0e08bbaffb25dabf25fcc48b9c489c1f83b0187"
+    },
+    "porcelain": {
+      "id": "28",
+      "name": "青花",
+      "sources": {
+        "avatar": {
+          "path": "assets/porcelain/avatar.jpg",
+          "sha256": "2220f5b2f73af3fd4d90fd77dd7b7198348f1d3410bd0ed10699776a88f07351"
+        },
+        "banner": {
+          "path": "assets/porcelain/banner.webp",
+          "sha256": "6cc2daed41f0ca11fdf286c7ccdcf8f2cafc4867d2b05b4267d789662580fd5d"
+        },
+        "cover": {
+          "path": "assets/porcelain/cover.webp",
+          "sha256": "2e7cc6e3ebc321604f3dbdb29e2c556f86bce10eea48c20fec90d06a05648632"
+        },
+        "wordless": {
+          "path": "assets/porcelain/matched/wordless.webp",
+          "sha256": "d6ed98636dc76c76385715d220e54b5ccaace63b59ab25b3450df07e28183ec2"
+        },
+        "opinion": {
+          "path": "assets/porcelain/matched/opinion.webp",
+          "sha256": "e08a23973217f77733617397eac7562a54f71bc7745ba2698e1ac41a1ca3b0cb"
+        },
+        "process": {
+          "path": "assets/porcelain/matched/process.webp",
+          "sha256": "4f70a7ce47da65d365dfd96723b598075db8b0b87c6947e0deecddbb7de4c36d"
+        }
+      },
+      "sample": "c3364515805a8b69e301ff7585b771d4a81d06a897d9cbc344c92cb47ad1b05f"
+    },
+    "optical-wave": {
+      "id": "29",
+      "name": "视错波纹",
+      "sources": {
+        "avatar": {
+          "path": "assets/optical-wave/avatar.jpg",
+          "sha256": "00ce2c2788afed29584b79775f46d833614d167c05aca74eae384584a7542bbc"
+        },
+        "banner": {
+          "path": "assets/optical-wave/banner.webp",
+          "sha256": "52b31567c13432199ef48d67146683f0e556d1d5fea02e58080fb5aaf3e29570"
+        },
+        "cover": {
+          "path": "assets/optical-wave/cover.webp",
+          "sha256": "5babec0fcc639653c26eb868eae2fde233feae925c67bf9ed4f908c15d8b8b21"
+        },
+        "wordless": {
+          "path": "assets/optical-wave/wordless.webp",
+          "sha256": "eca9d1ddc5ab470edc0abbe892ca4a6e7fc65005a0f2be1109b9fd43874eea72"
+        },
+        "opinion": {
+          "path": "assets/optical-wave/opinion.webp",
+          "sha256": "eeae38a8674b07da3559cdce6674617f3cc929e2cfb4ac5127ec1c668eafeb03"
+        },
+        "process": {
+          "path": "assets/optical-wave/process.webp",
+          "sha256": "04f34e309718cd309bde3af3b9ba94fb0b951639e0b8fbbad2ed911ffd1a8ad0"
+        }
+      },
+      "sample": "211ee2397167ba42d01ef1372abd51b8a70ff2f8d970d8f4050bd93595238808"
+    },
+    "after-dark": {
+      "id": "30",
+      "name": "雨夜黑片",
+      "sources": {
+        "avatar": {
+          "path": "assets/after-dark/avatar.jpg",
+          "sha256": "ae108afe0ea0fa97d99f8ff7c63f8f73d34b25d137709dbe5395fbbb0a601845"
+        },
+        "banner": {
+          "path": "assets/after-dark/banner.webp",
+          "sha256": "8305a7c7c0cf60f3e831fddb177ea5846074f8268285839d7f61d025bf6ab3f9"
+        },
+        "cover": {
+          "path": "assets/after-dark/cover.webp",
+          "sha256": "227c08892b39d1a32aed7a2fd25a60d9c1d8e95da8cc5e76a5ae97b933dbe7d9"
+        },
+        "wordless": {
+          "path": "assets/after-dark/wordless.webp",
+          "sha256": "240dd33afeb4e09b6198a6a805c0e84e1b5b975f08a8b98b6910c4b1fb620b73"
+        },
+        "opinion": {
+          "path": "assets/after-dark/opinion.webp",
+          "sha256": "ae7d7f86c2a8002d95d60704c265c0a19894bafbb24cfcb704c22461afc41408"
+        },
+        "process": {
+          "path": "assets/after-dark/process.webp",
+          "sha256": "0446af4208c83697e514bc895c63716995540d5f29a2a8ed0d1e5056866b7f1a"
+        }
+      },
+      "sample": "39385a72a7beac1fb3be8a5715769c0053d99b1286424abd3678fa8251020f11"
+    },
+    "modular-miniature": {
+      "id": "31",
+      "name": "积木世界",
+      "sources": {
+        "avatar": {
+          "path": "assets/modular-miniature/avatar.jpg",
+          "sha256": "7ad2f53d34841cd63bb3efe3b5add790c839d214c2cae0bc029c90e2394a8b62"
+        },
+        "banner": {
+          "path": "assets/modular-miniature/banner.webp",
+          "sha256": "f828e06f902ca35fdbeb8293917831931dc2f533d51a2b8348726eafa87b176a"
+        },
+        "cover": {
+          "path": "assets/modular-miniature/cover.webp",
+          "sha256": "221d5d311cc652fbeab71379d2cb42c680c51aa6f0ae25de42e4a169c45ac9a4"
+        },
+        "wordless": {
+          "path": "assets/modular-miniature/wordless.webp",
+          "sha256": "829e2ca414578d10d305538f0673393b77bb36820c1ecfa1338b18d04d0ef6e9"
+        },
+        "opinion": {
+          "path": "assets/modular-miniature/opinion.webp",
+          "sha256": "2174341284e00ca5e176a6b0dda8187b424377d3effc770975adde61b8eb6275"
+        },
+        "process": {
+          "path": "assets/modular-miniature/process.webp",
+          "sha256": "a01e99b3ba793933961e5c760876610396ca7446cdf5b473b45493f73f2c1638"
+        }
+      },
+      "sample": "4c16041856be4830554b4e5925f5f260477f6740d920fbc33d206eb91ca2b28c"
+    },
+    "collectible-character": {
+      "id": "32",
+      "name": "设计师潮玩",
+      "sources": {
+        "avatar": {
+          "path": "assets/collectible-character/avatar.jpg",
+          "sha256": "73eb2f36f3096b28cebc01f82a0b6d9f57e53458446deffe27532f456a5089e9"
+        },
+        "banner": {
+          "path": "assets/collectible-character/banner.webp",
+          "sha256": "8027ddf126f318440e6c579e72e5186fb79d64a38ba108abaa23fd105110c202"
+        },
+        "cover": {
+          "path": "assets/collectible-character/cover.webp",
+          "sha256": "9360f8a328d3c5e63b664b09c8b2e43fc244b8096c7327219b7b16afaa332784"
+        },
+        "wordless": {
+          "path": "assets/collectible-character/wordless.webp",
+          "sha256": "c43d546e05855eb488cade773cc27b7f690a247df29ccd319e6e7a8de6e13da9"
+        },
+        "opinion": {
+          "path": "assets/collectible-character/opinion.webp",
+          "sha256": "7facef113fd7d3faceddd052ee664e8826593ce08d41ebde718092a75a3ee406"
+        },
+        "process": {
+          "path": "assets/collectible-character/process.webp",
+          "sha256": "e39d0940da4f31a467941445b41915050a15ab2a8a0d1fce3c4545ca5188f93c"
+        }
+      },
+      "sample": "5e9feacfd89a3a4f2fd9eeddd2fbffcc5f5f8a918574626e157bff23e9bceb68"
+    },
+    "hard-surface-mecha": {
+      "id": "33",
+      "name": "硬表面机甲",
+      "sources": {
+        "avatar": {
+          "path": "assets/hard-surface-mecha/avatar.jpg",
+          "sha256": "046133211cc6c4cf7c6387be47c201bf6b4774f3a814590e1d151f5d073fc471"
+        },
+        "banner": {
+          "path": "assets/hard-surface-mecha/banner.webp",
+          "sha256": "d00725724f82ccd7eea533e62c6931d5d9f0ab77989cc9e7934092b001e1682e"
+        },
+        "cover": {
+          "path": "assets/hard-surface-mecha/cover.webp",
+          "sha256": "22dd58cdadedc0bbe68b90bbca12c03c4bedce666284466697ae5757e42c4712"
+        },
+        "wordless": {
+          "path": "assets/hard-surface-mecha/wordless.webp",
+          "sha256": "a28291026942449b1639523b04253e4b5de8817982137043b5bdcb7b3b0bce72"
+        },
+        "opinion": {
+          "path": "assets/hard-surface-mecha/opinion.webp",
+          "sha256": "804b10e104b37e09146a3ceafb716c2b61c940030e951ca6e6e51fe6010f6abc"
+        },
+        "process": {
+          "path": "assets/hard-surface-mecha/process.webp",
+          "sha256": "29b3b3f84ce41257569c00c872b034859278eca90fe291f4a8eb58caa5fa18d6"
+        }
+      },
+      "sample": "7dc610762cfcdc8b56b9a61048af3a71013ce0358dfa88eb415a3652ea396240"
+    },
+    "commercial-type": {
+      "id": "34",
+      "name": "商业字阶",
+      "sources": {
+        "avatar": {
+          "path": "assets/commercial-type/matched/avatar.webp",
+          "sha256": "3dcc5f9fee30f0973063872104df99a7c6e3ccb602aa81e0c4ebf7ca6cb103d3"
+        },
+        "banner": {
+          "path": "assets/commercial-type/banner.webp",
+          "sha256": "4987dd97b3067fb3796751af95b0d73d2ab275a15c5cac013932d178700c1470"
+        },
+        "cover": {
+          "path": "assets/commercial-type/cover.webp",
+          "sha256": "fa99f2822662649632d415fd58ba89ddb135cd32c2773fd086ef71accabf8a45"
+        },
+        "wordless": {
+          "path": "assets/commercial-type/wordless.webp",
+          "sha256": "f096245f166138cb85cf44be835294681f5f838f6a40feefa5fe9ea02ccb4c96"
+        },
+        "opinion": {
+          "path": "assets/commercial-type/opinion.webp",
+          "sha256": "f5ad1098f76f1eeb7063bea2665394c7eb09e18664fd506f6672d2ab6bbe1c05"
+        },
+        "process": {
+          "path": "assets/commercial-type/process.webp",
+          "sha256": "0ca5a8df7e25c96b93839d89bbadb10053ca97998d3d98dd23c144cd22519c1a"
+        }
+      },
+      "sample": "184291d39ac1cef10d8327cc489bf76d1a98fa7f43ffd268e83689e5e65e0594"
+    },
+    "playful-collage": {
+      "id": "35",
+      "name": "拼贴童画",
+      "sources": {
+        "avatar": {
+          "path": "assets/playful-collage/avatar.jpg",
+          "sha256": "44b0f7d1b022dd38c7fb42806a3fbac18a51a8b0b7c6f74fc92533591cf655c7"
+        },
+        "banner": {
+          "path": "assets/playful-collage/banner.webp",
+          "sha256": "5bd095d30978a1acfd57ff318630d3442b05235e8cac46bf0952db1604205078"
+        },
+        "cover": {
+          "path": "assets/playful-collage/cover.webp",
+          "sha256": "31b2fd10a2fab70d6e581ddb553cc276df5f6d5e2482475167e62739f6c66f0c"
+        },
+        "wordless": {
+          "path": "assets/playful-collage/wordless.webp",
+          "sha256": "32f221ccdf4fcfcbdfbe96df7e072f3a1ed7c7d13157f12ae299eecdba3a59af"
+        },
+        "opinion": {
+          "path": "assets/playful-collage/opinion.webp",
+          "sha256": "cb7992d1301a76c46a51a927d87ecb0bd04d4b5e43c73a47db876f018aa942d6"
+        },
+        "process": {
+          "path": "assets/playful-collage/process.webp",
+          "sha256": "45f84830fa5d495863368bd1cd968cd8085cb0e01eed802b1b2ae096cdfbbdee"
+        }
+      },
+      "sample": "6f0bf2fed6335efe359a12ca5fbc2dec98ce9ed65ff9d39032b2f071456d628d"
+    },
+    "naive-crayon": {
+      "id": "36",
+      "name": "稚拙蜡笔",
+      "sources": {
+        "avatar": {
+          "path": "assets/naive-crayon/avatar.jpg",
+          "sha256": "cc695256ae32936e624f8c421bcb939c2609dbfcb1b569113d4a0d0e33adf9f7"
+        },
+        "banner": {
+          "path": "assets/naive-crayon/banner.webp",
+          "sha256": "e4c58c9cf1b85cdc54460ac076bdaca8d9fbc29b8b37038dd01fe792a6c37e5c"
+        },
+        "cover": {
+          "path": "assets/naive-crayon/cover.webp",
+          "sha256": "e2494d4caceb25afda2b5a6db223761decc3a51aa69ed4ddc40eee8ed3f8978a"
+        },
+        "wordless": {
+          "path": "assets/naive-crayon/wordless.webp",
+          "sha256": "325ff7bed41b9d9410fdb64be7f90e444688bed1e0573df81093903ce68c85dd"
+        },
+        "opinion": {
+          "path": "assets/naive-crayon/opinion.webp",
+          "sha256": "f8a84fac6ed46e4a2bf93657f2c775ade1efac3f8b4786c369992438897d7deb"
+        },
+        "process": {
+          "path": "assets/naive-crayon/process.webp",
+          "sha256": "7291d572e4812d68fe0fc77d02601c61377c4f3c0f17abcd51c6324b5401b723"
+        }
+      },
+      "sample": "2acf4be0c5ae0d92aab5a0400989305305f7df51ed9ca5ea3cd759aa44ba5a1f"
+    },
+    "bold-eyes": {
+      "id": "37",
+      "name": "大眼撞色",
+      "sources": {
+        "avatar": {
+          "path": "assets/bold-eyes/matched/avatar.webp",
+          "sha256": "1461a5f39db5eaf2109351dbe39b36a797236172820e435e11a9759665322ce6"
+        },
+        "banner": {
+          "path": "assets/bold-eyes/matched/banner.webp",
+          "sha256": "ac1f5ba6a36ee27947e9969ff6cd932edaef6d0857d9ebc1a463b3cb0647851b"
+        },
+        "cover": {
+          "path": "assets/bold-eyes/matched/cover.webp",
+          "sha256": "5ea24c5b15526e54a43608b1e816c5fcc8261f4239415fcacf80ab95f39865c0"
+        },
+        "wordless": {
+          "path": "assets/bold-eyes/matched/wordless.webp",
+          "sha256": "6a022c89a3b143e3efd2bbce038e7b0cdcd812a2888c789029f81728e4aa05e0"
+        },
+        "opinion": {
+          "path": "assets/bold-eyes/matched/opinion.webp",
+          "sha256": "d711299c79affa7583d93ce8ad5cfcb031d340c79936c673d57d3ae782cafb15"
+        },
+        "process": {
+          "path": "assets/bold-eyes/matched/process.webp",
+          "sha256": "57bdbb8b0b966b87e8398bb1d49dd239cb4834794185d01a5de83ab0218744d9"
+        }
+      },
+      "sample": "1fb5d8b7ff7eb65b53bf588a6667bd21d4884956547d9ac5877db542e2836348"
+    },
+    "soft-doodle": {
+      "id": "38",
+      "name": "软萌简笔",
+      "sources": {
+        "avatar": {
+          "path": "assets/soft-doodle/avatar.jpg",
+          "sha256": "a5a18a4fca6a822d9e0494e2e510a30c0f36c1dbf256e892e6c35dd504bc27e5"
+        },
+        "banner": {
+          "path": "assets/soft-doodle/banner.webp",
+          "sha256": "94d166c8b2480d0c086a8def5d286e8e377812ab711568bd5b34660e9b65455f"
+        },
+        "cover": {
+          "path": "assets/soft-doodle/cover.webp",
+          "sha256": "e3b463ad4c23d79800a18e138249fd4325a1c75da99d2317d40d0d531baa8a72"
+        },
+        "wordless": {
+          "path": "assets/soft-doodle/wordless.webp",
+          "sha256": "c1a845d4f7431405bab07409dadcb45b752b73a557ae7fbedc4afe2a66bd1791"
+        },
+        "opinion": {
+          "path": "assets/soft-doodle/opinion.webp",
+          "sha256": "4d9ab8ed280d1b20433f714d103e09f8ba7fed71a841ca97a3c943af0f69d6e6"
+        },
+        "process": {
+          "path": "assets/soft-doodle/process.webp",
+          "sha256": "3e8884ac89221b3ffbb215bb8d6ca602accbb6c2b140b6c22f092abd44fda8f7"
+        }
+      },
+      "sample": "63ac1813bdfb2e410bc1bde2aec2924c31ffd0e57efe30d2e444792f800ba958"
+    },
+    "expressive-toon": {
+      "id": "39",
+      "name": "灵动动画",
+      "sources": {
+        "avatar": {
+          "path": "assets/expressive-toon/avatar.jpg",
+          "sha256": "3ac9c179f1b4e4077a8f2523bb07432b566818aea412dabbc7b3fa8faa741cd1"
+        },
+        "banner": {
+          "path": "assets/expressive-toon/banner.webp",
+          "sha256": "81ff4f7127a27dc3d1e6a06a66c3d291ad08b720f7e42995549e1a84c62d41fb"
+        },
+        "cover": {
+          "path": "assets/expressive-toon/cover.webp",
+          "sha256": "d8d3c13a1a7d1ac632cfc30a7f6a3beef6e0482c4d72649d1d9d2380ee3b5e90"
+        },
+        "wordless": {
+          "path": "assets/expressive-toon/wordless.webp",
+          "sha256": "5d18e375910a100bd8dcd2c6ecd6ddea4c418a695d229547f4c52165a3055fe3"
+        },
+        "opinion": {
+          "path": "assets/expressive-toon/opinion.webp",
+          "sha256": "d75e447e13b10a77d929df7075dbc33b07e45a8a537769e132e2c099a6627077"
+        },
+        "process": {
+          "path": "assets/expressive-toon/process.webp",
+          "sha256": "0828eee21ce233b6c5b5e3fca2f0a3462dcf1cb1257a73745c575f2dcdae3b3a"
+        }
+      },
+      "sample": "6a4d0cf65bc884a5b3ae8793c136d8504f48e8c02bdb898353f225282fb04360"
+    },
+    "deadpan-doodle": {
+      "id": "40",
+      "name": "冷面涂鸦",
+      "sources": {
+        "avatar": {
+          "path": "assets/deadpan-doodle/matched/avatar.webp",
+          "sha256": "216454c8cff1923dfbca2a4402572a693c40c2b6b157d1d6a66066bf597b6e98"
+        },
+        "banner": {
+          "path": "assets/deadpan-doodle/matched/banner.webp",
+          "sha256": "b40ad510f51f2a661eff1bfa4179b7d8a7db40d80b0f37abe07126eb9c86b74b"
+        },
+        "cover": {
+          "path": "assets/deadpan-doodle/matched/cover.webp",
+          "sha256": "1169948bd4e9dd82f210188e3d3f7b345fb2ef4e73ee70fc1b2afee29be013aa"
+        },
+        "wordless": {
+          "path": "assets/deadpan-doodle/matched/wordless.webp",
+          "sha256": "834525bdcf043e349d9d6f2cab6a8f4a61e2912f4bd0508ddd4156ffb1be8749"
+        },
+        "opinion": {
+          "path": "assets/deadpan-doodle/matched/opinion.webp",
+          "sha256": "23d9da87fb85159c8d33a01f2427bbbd011b4e29999aaea28946ec5f463f34e5"
+        },
+        "process": {
+          "path": "assets/deadpan-doodle/matched/process.webp",
+          "sha256": "d83b12fa43cebf324b6ed0a672988e0a399ef632c028b7219ada19dacfbb99be"
+        }
+      },
+      "sample": "551b83cb1632b517a2f7b9b697667ac1db38852ddbff924a7e75d713ee7686b3"
+    },
+    "rubber-hose": {
+      "id": "41",
+      "name": "复古橡皮管",
+      "sources": {
+        "avatar": {
+          "path": "assets/rubber-hose/avatar.jpg",
+          "sha256": "2ac444786d3f401efee291d975730209d17e0ed4ad8f342848cb6a8ea8d24692"
+        },
+        "banner": {
+          "path": "assets/rubber-hose/banner.webp",
+          "sha256": "2300d96bbd38fc12a11d11c24c14eb8e9bf0823ae5cd1fbcc47f2f8d58698397"
+        },
+        "cover": {
+          "path": "assets/rubber-hose/cover.webp",
+          "sha256": "aa2721340e1a19eb65c49e51ec4d546c1deb1690b10592c072f34de9894747c5"
+        },
+        "wordless": {
+          "path": "assets/rubber-hose/wordless.webp",
+          "sha256": "9da6bb55f337fad08d944c5db0b41296314e1748751f9bee692033e965ffefa3"
+        },
+        "opinion": {
+          "path": "assets/rubber-hose/opinion.webp",
+          "sha256": "906e4cb7de7587f0c319e4d4d7b183f463470e4a9a52ed949b5289a7b41ea4ac"
+        },
+        "process": {
+          "path": "assets/rubber-hose/process.webp",
+          "sha256": "6c1aba0b56c87194eb790d89e7ed92e32a5bb58faa0562039e291ba35e200fc6"
+        }
+      },
+      "sample": "83611f8676b5da9a4f95ad46f5b8b74eeb6771210218029f7277da003fa32f96"
+    },
+    "oil-pastel": {
+      "id": "42",
+      "name": "油棒厚彩",
+      "sources": {
+        "avatar": {
+          "path": "assets/oil-pastel/matched/avatar.webp",
+          "sha256": "61978c279c646beb3ba9668c5a186c57be570497ed747282bda745f4046059a5"
+        },
+        "banner": {
+          "path": "assets/oil-pastel/banner.webp",
+          "sha256": "e4662ca76091673614aa409bc61006ea73afb69772d28dc4fe6e5f670a39643a"
+        },
+        "cover": {
+          "path": "assets/oil-pastel/cover.webp",
+          "sha256": "59f00f0f6f774c56d7d9f4593fcab43d8743404e3286454cdb7665428f2d1562"
+        },
+        "wordless": {
+          "path": "assets/oil-pastel/wordless.webp",
+          "sha256": "6478c9a2a3ca4b0d523dd1861351bd4d764db72a9a245cae7bd6b9f1d38ffa76"
+        },
+        "opinion": {
+          "path": "assets/oil-pastel/opinion.webp",
+          "sha256": "761788175bdb02700172825295803d35101b8237b635b40cc54f269acaf8264a"
+        },
+        "process": {
+          "path": "assets/oil-pastel/process.webp",
+          "sha256": "52e0f21a390c4c175b2a243b203706c67996b2b3f8714f59d8190deeb63c1289"
+        }
+      },
+      "sample": "f9271f832e77cb43744afe600ddcb7dcf779a248f041ff14118b10d81a581a56"
+    }
+  }
+}
