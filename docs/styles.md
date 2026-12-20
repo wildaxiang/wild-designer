@@ -12,7 +12,7 @@
 
 Each entry links to the style notes and six full-size examples. Open the [live gallery](https://wildaxiang.github.io/wild-designer/) to browse sets, inspect individual images, or copy a design brief. [Get started](../README.en.md#quick-start).
 
-想试试这些风格？看[同一主题的三种风格](examples.md#同一个主题三种风格)、[42 套风格的使用示例](examples.md#42-套风格怎么用)或[不画角色的作品](examples.md#不画角色时怎么选)。09、14、30 的影像为 AI 合成，08、31–33 展示的是设计概念。
+想试试这些风格？看[同一主题的三种风格](examples.md#同一个主题三种风格)、[60 套风格的使用示例](examples.md#60-套风格怎么用)或[不画角色的作品](examples.md#不画角色时怎么选)。09、14、30、54、55 的影像为 AI 合成，08、31–33、48、59 展示的是设计概念。
 
 ## 01–06 · 起步六选 · Six starting points
 
@@ -293,3 +293,123 @@ Each entry links to the style notes and six full-size examples. Open the [live g
 用逆向叠擦的厚色块塑形，转折处刮出深色纸底。
 
 [头像 Avatar](../showcase/assets/oil-pastel/matched/avatar.webp) · [横幅 Banner](../showcase/assets/oil-pastel/banner.webp) · [封面 Cover](../showcase/assets/oil-pastel/cover.webp) · [无字 Wordless](../showcase/assets/oil-pastel/wordless.webp) · [观点 Idea](../showcase/assets/oil-pastel/opinion.webp) · [流程 Steps](../showcase/assets/oil-pastel/process.webp)
+
+## 43–48 · 情绪与角色 · Mood and character
+
+![乱线怪趣 / 光感粉彩 / 微光绘本 / 怪诞肖像 / 灵感手稿 / 霓虹雕塑](../showcase/assets/readme/styles-43-48.webp)
+
+### [43 乱线怪趣 · Scribble Creature](../skills/wild-designer/styles/scribble-creature/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#scribble-creature)
+
+黑线反复绕出体积，轮廓外留下几根游丝。
+
+[头像 Avatar](../showcase/assets/scribble-creature/avatar.jpg) · [横幅 Banner](../showcase/assets/scribble-creature/banner.webp) · [封面 Cover](../showcase/assets/scribble-creature/cover.webp) · [无字 Wordless](../showcase/assets/scribble-creature/wordless.webp) · [观点 Idea](../showcase/assets/scribble-creature/opinion.webp) · [流程 Steps](../showcase/assets/scribble-creature/process.webp)
+
+### [44 光感粉彩 · Luminous Pastel](../skills/wild-designer/styles/luminous-pastel/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#luminous-pastel)
+
+让冷暖色顺着物体的起伏过渡，用粉彩擦痕代替硬轮廓。
+
+[头像 Avatar](../showcase/assets/luminous-pastel/avatar.jpg) · [横幅 Banner](../showcase/assets/luminous-pastel/banner.webp) · [封面 Cover](../showcase/assets/luminous-pastel/cover.webp) · [无字 Wordless](../showcase/assets/luminous-pastel/wordless.webp) · [观点 Idea](../showcase/assets/luminous-pastel/opinion.webp) · [流程 Steps](../showcase/assets/luminous-pastel/process.webp)
+
+### [45 微光绘本 · Quiet Glow](../skills/wild-designer/styles/quiet-glow/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#quiet-glow)
+
+用灰蓝暗部围住小片暖光，靠遮挡与姿态讲情绪。
+
+[头像 Avatar](../showcase/assets/quiet-glow/avatar.jpg) · [横幅 Banner](../showcase/assets/quiet-glow/banner.webp) · [封面 Cover](../showcase/assets/quiet-glow/cover.webp) · [无字 Wordless](../showcase/assets/quiet-glow/wordless.webp) · [观点 Idea](../showcase/assets/quiet-glow/opinion.webp) · [流程 Steps](../showcase/assets/quiet-glow/process.webp)
+
+### [46 怪诞肖像 · Grotesque Portrait](../skills/wild-designer/styles/grotesque-portrait/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#grotesque-portrait)
+
+用不对称眼睑和顺着褶皱的排线放大反应。
+
+[头像 Avatar](../showcase/assets/grotesque-portrait/avatar.jpg) · [横幅 Banner](../showcase/assets/grotesque-portrait/banner.webp) · [封面 Cover](../showcase/assets/grotesque-portrait/cover.webp) · [无字 Wordless](../showcase/assets/grotesque-portrait/wordless.webp) · [观点 Idea](../showcase/assets/grotesque-portrait/opinion.webp) · [流程 Steps](../showcase/assets/grotesque-portrait/process.webp)
+
+### [47 灵感手稿 · Sketchbook Soul](../skills/wild-designer/styles/sketchbook-soul/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#sketchbook-soul)
+
+细画一个焦点，四周留下轻淡的构造线和试画痕迹。
+
+[头像 Avatar](../showcase/assets/sketchbook-soul/avatar.jpg) · [横幅 Banner](../showcase/assets/sketchbook-soul/banner.webp) · [封面 Cover](../showcase/assets/sketchbook-soul/cover.webp) · [无字 Wordless](../showcase/assets/sketchbook-soul/wordless.webp) · [观点 Idea](../showcase/assets/sketchbook-soul/opinion.webp) · [流程 Steps](../showcase/assets/sketchbook-soul/process.webp)
+
+### [48 霓虹雕塑 · Neon Classical](../skills/wild-designer/styles/neon-classical/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#neon-classical)
+
+浅灰白衬托深青铜，荧光黄点出视线与结构转折。
+
+[头像 Avatar](../showcase/assets/neon-classical/avatar.jpg) · [横幅 Banner](../showcase/assets/neon-classical/banner.webp) · [封面 Cover](../showcase/assets/neon-classical/cover.webp) · [无字 Wordless](../showcase/assets/neon-classical/wordless.webp) · [观点 Idea](../showcase/assets/neon-classical/opinion.webp) · [流程 Steps](../showcase/assets/neon-classical/process.webp)
+
+## 49–54 · 色光与数字影像 · Light and digital imagery
+
+![糖果蜡彩 / 炽光厚涂 / 数码黑潮 / 暗夜速写 / 酸性亮彩 / 故障现实](../showcase/assets/readme/styles-49-54.webp)
+
+### [49 糖果蜡彩 · Candy Crayon](../skills/wild-designer/styles/candy-crayon/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#candy-crayon)
+
+用蜡彩颗粒叠出橙红亮面与紫绿暗面，省掉黑边。
+
+[头像 Avatar](../showcase/assets/candy-crayon/avatar.jpg) · [横幅 Banner](../showcase/assets/candy-crayon/banner.webp) · [封面 Cover](../showcase/assets/candy-crayon/cover.webp) · [无字 Wordless](../showcase/assets/candy-crayon/wordless.webp) · [观点 Idea](../showcase/assets/candy-crayon/opinion.webp) · [流程 Steps](../showcase/assets/candy-crayon/process.webp)
+
+### [50 炽光厚涂 · Electric Gouache](../skills/wild-designer/styles/electric-gouache/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#electric-gouache)
+
+把光源放进故事里，以短促厚笔点亮向光边缘。
+
+[头像 Avatar](../showcase/assets/electric-gouache/avatar.jpg) · [横幅 Banner](../showcase/assets/electric-gouache/banner.webp) · [封面 Cover](../showcase/assets/electric-gouache/cover.webp) · [无字 Wordless](../showcase/assets/electric-gouache/wordless.webp) · [观点 Idea](../showcase/assets/electric-gouache/opinion.webp) · [流程 Steps](../showcase/assets/electric-gouache/process.webp)
+
+### [51 数码黑潮 · Digital Ink](../skills/wild-designer/styles/digital-ink/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#digital-ink)
+
+用锯齿剪影和小块抖动网点表现速度。
+
+[头像 Avatar](../showcase/assets/digital-ink/avatar.jpg) · [横幅 Banner](../showcase/assets/digital-ink/banner.webp) · [封面 Cover](../showcase/assets/digital-ink/cover.webp) · [无字 Wordless](../showcase/assets/digital-ink/wordless.webp) · [观点 Idea](../showcase/assets/digital-ink/opinion.webp) · [流程 Steps](../showcase/assets/digital-ink/process.webp)
+
+### [52 暗夜速写 · Midnight Sketch](../skills/wild-designer/styles/midnight-sketch/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#midnight-sketch)
+
+银白断线在黑底上试探轮廓，暗部不填灰。
+
+[头像 Avatar](../showcase/assets/midnight-sketch/matched/avatar.webp) · [横幅 Banner](../showcase/assets/midnight-sketch/banner.webp) · [封面 Cover](../showcase/assets/midnight-sketch/cover.webp) · [无字 Wordless](../showcase/assets/midnight-sketch/wordless.webp) · [观点 Idea](../showcase/assets/midnight-sketch/opinion.webp) · [流程 Steps](../showcase/assets/midnight-sketch/process.webp)
+
+### [53 酸性亮彩 · Acid Pop](../skills/wild-designer/styles/acid-pop/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#acid-pop)
+
+高纯度黄绿衬住橙色硬阴影，透明液滴负责高光。
+
+[头像 Avatar](../showcase/assets/acid-pop/avatar.jpg) · [横幅 Banner](../showcase/assets/acid-pop/banner.webp) · [封面 Cover](../showcase/assets/acid-pop/cover.webp) · [无字 Wordless](../showcase/assets/acid-pop/wordless.webp) · [观点 Idea](../showcase/assets/acid-pop/opinion.webp) · [流程 Steps](../showcase/assets/acid-pop/process.webp)
+
+### [54 故障现实 · Glitch Reality](../skills/wild-designer/styles/glitch-reality/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#glitch-reality)
+
+只替换影像的一条窄带，在接缝处留下横向错片。
+
+[头像 Avatar](../showcase/assets/glitch-reality/avatar.jpg) · [横幅 Banner](../showcase/assets/glitch-reality/banner.webp) · [封面 Cover](../showcase/assets/glitch-reality/cover.webp) · [无字 Wordless](../showcase/assets/glitch-reality/wordless.webp) · [观点 Idea](../showcase/assets/glitch-reality/opinion.webp) · [流程 Steps](../showcase/assets/glitch-reality/process.webp)
+
+## 55–60 · 材质与观念 · Materials and ideas
+
+![数码遮蔽 / 野性炭笔 / 梦境水彩 / 纸上朋克 / 怪趣软胶 / 荒诞梦游](../showcase/assets/readme/styles-55-60.webp)
+
+### [55 数码遮蔽 · Digital Mask](../skills/wild-designer/styles/digital-mask/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#digital-mask)
+
+把可见信息逐步块化，亮黄符号沿遮挡面转向。
+
+[头像 Avatar](../showcase/assets/digital-mask/avatar.jpg) · [横幅 Banner](../showcase/assets/digital-mask/banner.webp) · [封面 Cover](../showcase/assets/digital-mask/cover.webp) · [无字 Wordless](../showcase/assets/digital-mask/wordless.webp) · [观点 Idea](../showcase/assets/digital-mask/opinion.webp) · [流程 Steps](../showcase/assets/digital-mask/process.webp)
+
+### [56 野性炭笔 · Charcoal Wild](../skills/wild-designer/styles/charcoal-wild/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#charcoal-wild)
+
+用炭粉压出重量，再用擦出的亮面交代受力方向。
+
+[头像 Avatar](../showcase/assets/charcoal-wild/avatar.jpg) · [横幅 Banner](../showcase/assets/charcoal-wild/banner.webp) · [封面 Cover](../showcase/assets/charcoal-wild/cover.webp) · [无字 Wordless](../showcase/assets/charcoal-wild/wordless.webp) · [观点 Idea](../showcase/assets/charcoal-wild/opinion.webp) · [流程 Steps](../showcase/assets/charcoal-wild/process.webp)
+
+### [57 梦境水彩 · Dream Wash](../skills/wild-designer/styles/dream-wash/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#dream-wash)
+
+保留透明叠色和水痕，只在焦点收紧边缘。
+
+[头像 Avatar](../showcase/assets/dream-wash/avatar.jpg) · [横幅 Banner](../showcase/assets/dream-wash/banner.webp) · [封面 Cover](../showcase/assets/dream-wash/cover.webp) · [无字 Wordless](../showcase/assets/dream-wash/wordless.webp) · [观点 Idea](../showcase/assets/dream-wash/opinion.webp) · [流程 Steps](../showcase/assets/dream-wash/process.webp)
+
+### [58 纸上朋克 · Paper Punk](../skills/wild-designer/styles/paper-punk/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#paper-punk)
+
+把不同纸片拼成同一张脸，用错位改变神态。
+
+[头像 Avatar](../showcase/assets/paper-punk/avatar.jpg) · [横幅 Banner](../showcase/assets/paper-punk/banner.webp) · [封面 Cover](../showcase/assets/paper-punk/cover.webp) · [无字 Wordless](../showcase/assets/paper-punk/wordless.webp) · [观点 Idea](../showcase/assets/paper-punk/opinion.webp) · [流程 Steps](../showcase/assets/paper-punk/process.webp)
+
+### [59 怪趣软胶 · Odd Vinyl](../skills/wild-designer/styles/odd-vinyl/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#odd-vinyl)
+
+让重量压扁柔软形体，表情反而尽量不动。
+
+[头像 Avatar](../showcase/assets/odd-vinyl/avatar.jpg) · [横幅 Banner](../showcase/assets/odd-vinyl/banner.webp) · [封面 Cover](../showcase/assets/odd-vinyl/cover.webp) · [无字 Wordless](../showcase/assets/odd-vinyl/wordless.webp) · [观点 Idea](../showcase/assets/odd-vinyl/opinion.webp) · [流程 Steps](../showcase/assets/odd-vinyl/process.webp)
+
+### [60 荒诞梦游 · Absurd Dream](../skills/wild-designer/styles/absurd-dream/STYLE.md) · [查看套图](https://wildaxiang.github.io/wild-designer/#absurd-dream)
+
+让两件尺度悬殊的事物在一个可信的接触点相遇。
+
+[头像 Avatar](../showcase/assets/absurd-dream/avatar.jpg) · [横幅 Banner](../showcase/assets/absurd-dream/banner.webp) · [封面 Cover](../showcase/assets/absurd-dream/cover.webp) · [无字 Wordless](../showcase/assets/absurd-dream/wordless.webp) · [观点 Idea](../showcase/assets/absurd-dream/opinion.webp) · [流程 Steps](../showcase/assets/absurd-dream/process.webp)

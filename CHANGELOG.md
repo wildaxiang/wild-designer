@@ -2,6 +2,12 @@
 
 ## 未发布
 
+## 2026-12-20 · v1.3.0
+
+[下载独立安装包与 SHA256 校验文件](https://github.com/wildaxiang/wild-designer/releases/tag/v1.3.0)
+
+- 风格册从 42 套扩展到 60 套，共 360 张场景示例。新增 43–60，可按编号、气质或用途查找，从乱线怪趣、光感粉彩到纸上朋克、荒诞梦游。每套附六图离线预览；旧版安装包不含这些新风格，微调仍需对应单张原图。
+
 ## 2026-12-20 · v1.2.1
 
 [下载独立安装包与 SHA256 校验文件](https://github.com/wildaxiang/wild-designer/releases/tag/v1.2.1)

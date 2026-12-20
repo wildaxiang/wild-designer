@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/wildaxiang/wild-designer"><img src="docs/badges/star.svg" alt="Star on GitHub"></a>
   <a href="https://github.com/wildaxiang/wild-designer/releases/latest"><img src="https://img.shields.io/github/v/release/wildaxiang/wild-designer?style=flat-square&amp;label=release&amp;color=2563eb" alt="最新正式版"></a>
-  <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="42 套视觉风格"></a>
+  <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="60 套视觉风格"></a>
   <a href="LICENSE"><img src="docs/badges/license.svg" alt="代码与文字：MIT"></a>
 </p>
 
@@ -24,15 +24,17 @@
 | **图文与海报** | 参考喜欢的作品，结合你的内容重新设计与排版 |
 | **电商套图** | 参考商品详情页，结合你的商品特点设计整套商品图 |
 
-## 42 套视觉风格
+## 60 套视觉风格
 
 还没想好用什么风格？去 [在线风格册](https://wildaxiang.github.io/wild-designer/) 找找灵感。
 
-已经有喜欢的作品？直接把参考图发给 AI，不必从这 42 套风格里选。
+想看同一种情绪怎么画？对比 [45 微光绘本](skills/wild-designer/styles/quiet-glow/sample.jpg)与 [60 荒诞梦游](skills/wild-designer/styles/absurd-dream/sample.jpg)，一个靠雨夜里的一盏灯，一个靠鼻尖上的一片云。43–60 需使用包含这些风格的新版目录，v1.2.1 及更早的安装包不含这 18 套。
 
-[![42 套视觉风格总览：按 01–42 排列的文章封面、圆形头像与中文名称](showcase/assets/overview/styles-zh.webp)](https://wildaxiang.github.io/wild-designer/)
+已经有喜欢的作品？直接把参考图发给 AI，不必从这 60 套风格里选。
 
-**[浏览全部 252 张作品 →](https://wildaxiang.github.io/wild-designer/)**
+[![60 套视觉风格总览：按 01–60 排列的文章封面、圆形头像与中文名称](showcase/assets/overview/styles-zh.webp)](https://wildaxiang.github.io/wild-designer/)
+
+**[浏览全部 360 张作品 →](https://wildaxiang.github.io/wild-designer/)**
 
 喜欢这本风格册？在仓库顶部点一下 **Star**，下次创作时就能从收藏里找到它。
 
@@ -85,7 +87,7 @@ npx skills add wildaxiang/wild-designer
 | 做新品海报 | 我喜欢这张海报的大标题和简洁的排版。请用我的产品截图和这段介绍设计一张新品海报。 |
 | 设计商品套图 | 这是我的咖啡杯照片和尺寸。参考这张商品页截图，帮我设计一套商品图。主图突出杯子的外形，详情图展示尺寸和杯柄细节。每张图用哪张照片、配什么文字、怎么排版？ |
 
-[查看 42 套风格的使用示例](docs/examples.md)
+[查看 60 套风格的使用示例](docs/examples.md)
 
 ## 常见问题
 
@@ -95,7 +97,7 @@ npx skills add wildaxiang/wild-designer
 **我的 AI 助手不能生成图片，怎么办？**<br>
 可以先让它帮你想方案、写好提示词，再把提示词交给能生成图片的工具。使用前，先确认你有权使用这些素材，再了解工具会把哪些文件上传到哪里、怎么收费。
 
-**只能从这 42 套风格里选吗？**<br>
+**只能从这 60 套风格里选吗？**<br>
 不用。把喜欢的图片发给 AI，或者说说你想要的感觉，比如「像用彩铅画在纸上」。不需要知道风格叫什么。
 
 **示例里的小象可以换掉吗？**<br>

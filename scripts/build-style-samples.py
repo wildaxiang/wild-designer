@@ -1,4 +1,4 @@
-"""按网站实际选版生成 42 张带用途标签的六图离线预览；--check 不依赖 Pillow 或字体。"""
+"""按网站实际选版生成带用途标签的六图离线预览；--check 不依赖 Pillow 或字体。"""
 import argparse
 import importlib.util
 import json

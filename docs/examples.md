@@ -3,7 +3,7 @@
 把示例里的主题换成自己的，发给已加载 [Wild Designer](../skills/wild-designer/SKILL.md) 的助手。只想比较方案，就加一句「先不出图」。
 
 - **还没选风格**：先看[同一主题的三种方案](#同一个主题三种风格)，或去[作品索引](styles.md)看图。
-- **已有明确需求**：[按编号找示例](#42-套风格怎么用) · [保留自己的形象](#保留自己的形象) · [不画角色](#不画角色时怎么选) · [按用途定尺寸](#只说用途也能定尺寸)
+- **已有明确需求**：[按编号找示例](#60-套风格怎么用) · [保留自己的形象](#保留自己的形象) · [不画角色](#不画角色时怎么选) · [按用途定尺寸](#只说用途也能定尺寸)
 - **已有满意的设计**：[在新对话里沿用](#新对话继续上次的设计)，或[组合、回退已有版本](#同一个需求按手里的资料开始)。
 
 ## 同一个主题，三种风格
@@ -49,7 +49,7 @@
 
 带上你有权使用的原图。先核对身份再决定动作。如果只想参考示例的视觉风格，说明「这张图只参考线条，不参考角色」。
 
-## 42 套风格怎么用
+## 60 套风格怎么用
 
 点击风格名查看整套作品。中栏介绍现有作品，右栏是可以发给 AI 的新需求。使用时，把风格编号和名称一起发给助手。
 
@@ -130,7 +130,42 @@
 | [41 复古橡皮管](https://wildaxiang.github.io/wild-designer/#rubber-hose) | 弹簧先压紧再弹起，球离开底座 | 用弯曲的手风琴把球弹上天，让琴身显出回弹的力道。 |
 | [42 油棒厚彩](https://wildaxiang.github.io/wild-designer/#oil-pastel) | 暖黄灯光铺在蓝紫色的书页上 | 用厚油棒画夜航小船，在深蓝水面刮出几道灯影。 |
 
+### 43–48 · 情绪与角色
+
+| 风格 | 作品里看什么 | 换个主题试试 |
+| --- | --- | --- |
+| [43 乱线怪趣](https://wildaxiang.github.io/wild-designer/#scribble-creature) | 黑线卷成旋涡，最深处只有一粒亮白的种子 | 画一只在乱毛线中找线头的刺猬，只让线头跳出画面。 |
+| [44 光感粉彩](https://wildaxiang.github.io/wild-designer/#luminous-pastel) | 浅绿叶片投下蓝紫与粉红交织的影子 | 用薄荷绿和淡紫画窗帘投在白衬衣上的晨光。 |
+| [45 微光绘本](https://wildaxiang.github.io/wild-designer/#quiet-glow) | 两片落叶替雨中的火柴挡住了水滴 | 画夜班结束后的空站台，只有长椅下的一小块地面是暖的。 |
+| [46 怪诞肖像](https://wildaxiang.github.io/wild-designer/#grotesque-portrait) | 一只小咖啡杯坐在摇摇欲坠的碟子塔顶 | 给一只刚接到加班通知的鸵鸟画肖像，只有一边眉毛飞起来。 |
+| [47 灵感手稿](https://wildaxiang.github.io/wild-designer/#sketchbook-soul) | 铅笔的影子已经是一架飞机 | 在一墙淡淡的桥梁草图前，画一双刚搭完模型的手。 |
+| [48 霓虹雕塑](https://wildaxiang.github.io/wild-designer/#neon-classical) | 系着黄带的青铜球撑起断开的柱身 | 在浅灰白底画一把深青铜椅，用一道荧光黄标出坐面下的切线。 |
+
+### 49–54 · 色光与数字影像
+
+| 风格 | 作品里看什么 | 换个主题试试 |
+| --- | --- | --- |
+| [49 糖果蜡彩](https://wildaxiang.github.io/wild-designer/#candy-crayon) | 一根弯下去的草叶托住一颗巨大的彩色泡泡 | 让一颗桃子努力踮脚去够高处的叶子，背光面叠紫绿色。 |
+| [50 炽光厚涂](https://wildaxiang.github.io/wild-designer/#electric-gouache) | 摊开的书页间长出一棵火树 | 深夜打开冰箱，橙色光只照亮探头的猫和半个柠檬。 |
+| [51 数码黑潮](https://wildaxiang.github.io/wild-designer/#digital-ink) | 一块蓝色方块撞开整面黑墙 | 画一张正在逃出回收站的旧软盘，留下几颗蓝像素。 |
+| [52 暗夜速写](https://wildaxiang.github.io/wild-designer/#midnight-sketch) | 小凳子投下高背椅的影子 | 用白线画一件搭在椅背上快要滑下去的大衣，黑处不铺调子。 |
+| [53 酸性亮彩](https://wildaxiang.github.io/wild-designer/#acid-pop) | 一滴青柠色液体即将碰到橙色水面 | 让一只橙色球鞋踩进青柠色水洼，水珠停在最高点。 |
+| [54 故障现实](https://wildaxiang.github.io/wild-designer/#glitch-reality) | 城市穿过悬空的透明方块 | 用海面替换旧公寓中间的一层窗，标作合成概念图。 |
+
+### 55–60 · 材质与观念
+
+| 风格 | 作品里看什么 | 换个主题试试 |
+| --- | --- | --- |
+| [55 数码遮蔽](https://wildaxiang.github.io/wild-designer/#digital-mask) | 镜子里的细节变成方块，黄线却绕到了镜子外面 | 做一张关于离线的海报，让闹钟上半部变成不断散开的灰色方块。 |
+| [56 野性炭笔](https://wildaxiang.github.io/wild-designer/#charcoal-wild) | 一根白羽毛从沉重的黑色岩面里显出来 | 用一大块炭黑画逆流而上的船，橡皮只擦出船头和浪尖。 |
+| [57 梦境水彩](https://wildaxiang.github.io/wild-designer/#dream-wash) | 一滴水和一朵花共用一条洇开的边 | 让一封信的边缘洇成浅紫色雨云，只收紧信封的折角。 |
+| [58 纸上朋克](https://wildaxiang.github.io/wild-designer/#paper-punk) | 蓝色闪电沿撕口劈开纸墙，边上露出一点粉红 | 撕开一张整齐的课表，从缺口伸出一把电吉他，不出现小字。 |
+| [59 怪趣软胶](https://wildaxiang.github.io/wild-designer/#odd-vinyl) | 针尖抵住软胶，表面陷进一个小窝 | 画一颗被薄纸压扁的软糖，只有四角还鼓着气。 |
+| [60 荒诞梦游](https://wildaxiang.github.io/wild-designer/#absurd-dream) | 一朵乌云与一块小石头分占天平两端 | 让一根晾衣绳挂住一座山，山脚的影子落在空院子里。 |
+
 ## 不画角色时怎么选
+
+同样画「压力」，59 把软胶压出凹陷，60 则让一场雨只落进一只杯子。前者靠形变，后者靠尺度反差，都可以不画角色。
 
 对比 [01「折页」封面](../showcase/wild-sketch/fold-cover-hd.png)和 [34 商业字阶套图](https://wildaxiang.github.io/wild-designer/#commercial-type)：前者靠一枚橙色书签把目光引到书页，后者从头像到封面反复使用蓝纸和红折角。想留下手写感就借笔触，想让每一期都像同一栏目就固定字阶和折角。
 

@@ -95,6 +95,8 @@ async function run() {
   $('[data-filter="cover"]').dispatchEvent(new w.KeyboardEvent('keydown',{key:'ArrowRight', bubbles:true}));
   check($('.gallery').dataset.scene === 'avatar', '键盘切换');
   check($('#matches').textContent === `共 ${all} 张头像`, '单图数量');
+  search('60'); check(count() === 1 && $('.entry').dataset.slug === 'absurd-dream', '末套编号');
+  search('Scribble Creature'); check(count() === 1 && $('.entry').dataset.slug === 'scribble-creature', '新增风格英文检索');
   search('小圆点'); check($('.entry[data-slug="minimal-ink"]'), '搜索选用建议');
   search('');
   set('mood','温暖'); set('topic','生活成长');

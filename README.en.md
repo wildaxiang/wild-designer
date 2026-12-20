@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/wildaxiang/wild-designer"><img src="docs/badges/star.svg" alt="Star on GitHub"></a>
   <a href="https://github.com/wildaxiang/wild-designer/releases/latest"><img src="https://img.shields.io/github/v/release/wildaxiang/wild-designer?style=flat-square&amp;label=release&amp;color=2563eb" alt="Latest release"></a>
-  <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="42 styles"></a>
+  <a href="docs/styles.md"><img src="docs/badges/styles.svg" alt="60 styles"></a>
   <a href="LICENSE"><img src="docs/badges/license.svg" alt="Code and text: MIT"></a>
 </p>
 
@@ -24,15 +24,17 @@
 | **Social posts and posters** | Draw inspiration from designs you like to create original layouts for your content |
 | **Product image sets** | Use a product page as a reference to design a set of images that highlight your product’s features |
 
-## 42 visual styles
+## 60 visual styles
 
 Not sure which style to use? Browse the [online gallery](https://wildaxiang.github.io/wild-designer/) for inspiration.
 
-Already have a design you love? Send it to your AI assistant as a reference. You’re not limited to these 42 styles.
+Compare [45 Quiet Glow](skills/wild-designer/styles/quiet-glow/sample.jpg) and [60 Absurd Dream](skills/wild-designer/styles/absurd-dream/sample.jpg): one tells a story with a light in the rain, the other with a cloud balanced on a trunk. Use a copy that includes styles 43–60; packages through v1.2.1 do not include these 18 styles.
 
-[![42 visual styles, each with an article cover, circular avatar, number, and English name](showcase/assets/overview/styles-en.webp)](https://wildaxiang.github.io/wild-designer/)
+Already have a design you love? Send it to your AI assistant as a reference. You’re not limited to these 60 styles.
 
-**[Browse all 252 examples →](https://wildaxiang.github.io/wild-designer/)**
+[![60 visual styles, each with an article cover, circular avatar, number, and English name](showcase/assets/overview/styles-en.webp)](https://wildaxiang.github.io/wild-designer/)
+
+**[Browse all 360 examples →](https://wildaxiang.github.io/wild-designer/)**
 
 Found a style you like? **Star** this repository to find it again when you start your next project.
 
@@ -85,7 +87,7 @@ Use these examples as written or adapt them to your project. Attach any images o
 | Design a launch poster | I like this poster’s bold headline and simple layout. Design a launch poster using my product screenshot and this description. |
 | Design a set of product images | Here are photos of my mug and its dimensions. Use this product page screenshot as a reference. Highlight the mug’s shape in the main image and show its dimensions and handle details in the others. Which photos and text would you use for each image, and how would you lay them out? |
 
-[See examples for all 42 styles (in Chinese)](docs/examples.md)
+[See examples for all 60 styles (in Chinese)](docs/examples.md)
 
 ## FAQ
 
@@ -95,7 +97,7 @@ No. Just describe what you want in your own words: “I’d like a simple cat av
 **What if my AI assistant can’t generate images?**<br>
 Ask it for a design idea and a prompt you can use in an image generator. Before generating anything, check that you have permission to use the materials, which files will be shared with whom, and what it will cost.
 
-**Do I have to pick one of the 42 styles?**<br>
+**Do I have to pick one of the 60 styles?**<br>
 No. Share an image you like or describe the look you want, such as “colored pencil on paper.” You don’t need to know the name of the style.
 
 **Can I replace the elephant in the examples?**<br>

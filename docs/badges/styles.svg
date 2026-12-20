@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="75" height="20" viewBox="0 0 75 20" role="img" aria-label="42 styles">
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="20" viewBox="0 0 75 20" role="img" aria-label="60 styles">
   <rect width="75" height="20" fill="#555"/>
   <rect x="47" width="28" height="20" fill="#986020"/>
   <g fill="white" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle">
     <text x="23.5" y="14">styles</text>
-    <text x="61.0" y="14">42</text>
+    <text x="61.0" y="14">60</text>
   </g>
 </svg>

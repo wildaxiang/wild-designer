@@ -17,7 +17,10 @@ STYLES = ['wild-sketch', 'minimal-ink', 'flat-geometry', 'retro-print', 'warm-st
           'manga-cut', 'porcelain', 'optical-wave', 'after-dark',
           'modular-miniature', 'collectible-character', 'hard-surface-mecha', 'commercial-type',
           'playful-collage', 'naive-crayon', 'bold-eyes', 'soft-doodle',
-          'expressive-toon', 'deadpan-doodle', 'rubber-hose', 'oil-pastel']
+          'expressive-toon', 'deadpan-doodle', 'rubber-hose', 'oil-pastel',
+          'scribble-creature', 'luminous-pastel', 'quiet-glow', 'grotesque-portrait', 'sketchbook-soul', 'neon-classical',
+          'candy-crayon', 'electric-gouache', 'digital-ink', 'midnight-sketch', 'acid-pop', 'glitch-reality',
+          'digital-mask', 'charcoal-wild', 'dream-wash', 'paper-punk', 'odd-vinyl', 'absurd-dream']
 SCENES = ['avatar', 'banner', 'cover', 'wordless', 'opinion', 'process']
 errors = []
 
@@ -161,7 +164,7 @@ def audit():
           '图库编号或排序不一致')
     index = (ROOT / 'docs/styles.md').read_text(encoding='utf8')
     examples = (ROOT / 'docs/examples.md').read_text(encoding='utf8')
-    examples = examples.partition('## 42 套风格怎么用\n')[2]
+    examples = examples.partition('## 60 套风格怎么用\n')[2]
     links = re.findall(r'^\| \[(\d{2} [^\]]+)\]\(https://wildaxiang\.github\.io/wild-designer/#([a-z-]+)\) \|', examples, re.M)
     check(links == [(f'{n} {zh}', slug) for n, slug, zh, _ in styles], '使用示例编号、名称或详情链接与图库不符')
     sections = re.split(r'^### ', index, flags=re.M)[1:]
