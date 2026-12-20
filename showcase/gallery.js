@@ -1123,7 +1123,7 @@ async function copy(b) {
   const referenceKeys = ['avatar', 'banner', 'cover', 'wordless', 'opinion', 'process'];
   const references = referenceKeys.map(k => `${scenes[k][0]}：https://wildaxiang.github.io/wild-designer/${image(s, k)}`).join('\n');
   const text = `用 wild-designer 的 ${s.id} ${s.name}风格，帮我${task}${suffix}。
-先查看完整六图（安装目录含这套风格时可先看本地六图预览），辨认细节或微调时打开本次用途的单张原图，不把缩图拼版当编辑母版，不要仅凭风格名称或观点样张重新想象。
+先看整套六图，可用本地预览；核对细节或微调时打开对应单张原图，不用缩图拼版代替原图。
 套图：${gallery}
 ${references}
 先区分参考风格与沿用原图：只借风格时保留我的主体；我明确要微调某张作品时，以该原图为基准，只改指定部分。参考不可见请说明，不把文生图重画称为微调。上传参考图和可能收费的生成前，先说明并核实授权。`;

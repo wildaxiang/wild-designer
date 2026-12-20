@@ -26,11 +26,7 @@
 
 ## 60 visual styles
 
-Not sure which style to use? Browse the [online gallery](https://wildaxiang.github.io/wild-designer/) for inspiration.
-
-Compare [45 Quiet Glow](skills/wild-designer/styles/quiet-glow/sample.jpg) and [60 Absurd Dream](skills/wild-designer/styles/absurd-dream/sample.jpg): one tells a story with a light in the rain, the other with a cloud balanced on a trunk. Use a copy that includes styles 43–60; packages through v1.2.1 do not include these 18 styles.
-
-Already have a design you love? Send it to your AI assistant as a reference. You’re not limited to these 60 styles.
+Pick a style from the [online gallery](https://wildaxiang.github.io/wild-designer/), share a reference image, or describe the look you want.
 
 [![60 visual styles, each with an article cover, circular avatar, number, and English name](showcase/assets/overview/styles-en.webp)](https://wildaxiang.github.io/wild-designer/)
 
@@ -57,7 +53,7 @@ npx skills add wildaxiang/wild-designer
 
 **2. Describe your idea. Share a reference if you have one.**
 
-After you choose a style, the assistant first reviews its six example types, then opens the original for your task. Borrowing a style does not automatically copy its example character. For a subtle edit, identify the original and what should change. Starting with v1.2.0, the skill includes a labeled six-image preview for offline style calibration; v1.1.0 and earlier packages have opinion-only samples. The contact sheet is not an editing master: detailed inspection or subtle edits still require the corresponding full-size original online. If it cannot be viewed, the assistant should ask for it rather than call a text-only redraw a subtle edit.
+Each style includes a six-image preview you can view offline. Choosing a style doesn’t mean copying its character. For edits, tell the assistant what to change. If it can’t open the full-size original, share it directly.
 
 > I write a book column called Slow Reads. I’d like a cat avatar that feels friendly but not childish. What style would you suggest?
 
@@ -72,8 +68,6 @@ Once your assistant confirms the save, start a new chat in the same project fold
 > Design a cover for *A Bookshop in the Rain*. Use a dark background just this time.
 
 ## Examples
-
-Use these examples as written or adapt them to your project. Attach any images or text you want your assistant to use.
 
 | Goal | Try saying |
 | --- | --- |
@@ -97,14 +91,8 @@ No. Just describe what you want in your own words: “I’d like a simple cat av
 **What if my AI assistant can’t generate images?**<br>
 Ask it for a design idea and a prompt you can use in an image generator. Before generating anything, check that you have permission to use the materials, which files will be shared with whom, and what it will cost.
 
-**Do I have to pick one of the 60 styles?**<br>
-No. Share an image you like or describe the look you want, such as “colored pencil on paper.” You don’t need to know the name of the style.
-
 **Can I replace the elephant in the examples?**<br>
 Yes. Try a photo of yourself, your pet, or a character you designed. You can also use [just objects and text](showcase/wild-sketch/fold-cover-hd.png).
-
-**How do I keep the same style for future illustrations?**<br>
-Once you like the style, say, “Remember this style for future illustrations in my book column.” Wait for your assistant to confirm it’s saved. Next time, start a new chat in the same project folder on the same device and describe what you want to illustrate.
 
 **How do I keep my newsletter layout and just change the content?**
 
